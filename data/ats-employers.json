@@ -1,0 +1,3825 @@
+[
+  {
+    "company": "Domino's",
+    "ats_code": "sr",
+    "ats": "SmartRecruiters",
+    "domain": "",
+    "jobs": 25084,
+    "remote_jobs": 0,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-16",
+    "has_ai": false,
+    "tech_signals": []
+  },
+  {
+    "company": "CROSSMARK",
+    "ats_code": "sr",
+    "ats": "SmartRecruiters",
+    "domain": "",
+    "jobs": 21158,
+    "remote_jobs": 0,
+    "max_salary_usd": 0,
+    "last_posted": "2017-08-28",
+    "has_ai": false,
+    "tech_signals": []
+  },
+  {
+    "company": "O'Reilly Auto Parts",
+    "ats_code": "wd",
+    "ats": "Workday",
+    "domain": "oreillyauto.com",
+    "jobs": 19197,
+    "remote_jobs": 0,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-16",
+    "has_ai": false,
+    "tech_signals": []
+  },
+  {
+    "company": "Dollar Tree",
+    "ats_code": "wd",
+    "ats": "Workday",
+    "domain": "dollartree.com",
+    "jobs": 18662,
+    "remote_jobs": 0,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-16",
+    "has_ai": false,
+    "tech_signals": []
+  },
+  {
+    "company": "CVS Health",
+    "ats_code": "wd",
+    "ats": "Workday",
+    "domain": "cvshealth.com",
+    "jobs": 17977,
+    "remote_jobs": 0,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-16",
+    "has_ai": false,
+    "tech_signals": []
+  },
+  {
+    "company": "Myview",
+    "ats_code": "wd",
+    "ats": "Workday",
+    "domain": "",
+    "jobs": 15213,
+    "remote_jobs": 0,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-16",
+    "has_ai": false,
+    "tech_signals": []
+  },
+  {
+    "company": "Lowe's",
+    "ats_code": "wd",
+    "ats": "Workday",
+    "domain": "lowes.com",
+    "jobs": 12897,
+    "remote_jobs": 0,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-16",
+    "has_ai": false,
+    "tech_signals": []
+  },
+  {
+    "company": "TJX Companies",
+    "ats_code": "wd",
+    "ats": "Workday",
+    "domain": "tjx.com",
+    "jobs": 10408,
+    "remote_jobs": 0,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-16",
+    "has_ai": false,
+    "tech_signals": []
+  },
+  {
+    "company": "AECOM",
+    "ats_code": "sr",
+    "ats": "SmartRecruiters",
+    "domain": "",
+    "jobs": 5506,
+    "remote_jobs": 1,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-16",
+    "has_ai": false,
+    "tech_signals": []
+  },
+  {
+    "company": "Bosch Group",
+    "ats_code": "sr",
+    "ats": "SmartRecruiters",
+    "domain": "bosch.com",
+    "jobs": 5071,
+    "remote_jobs": 0,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-16",
+    "has_ai": false,
+    "tech_signals": []
+  },
+  {
+    "company": "SGS",
+    "ats_code": "sr",
+    "ats": "SmartRecruiters",
+    "domain": "",
+    "jobs": 4583,
+    "remote_jobs": 5,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-16",
+    "has_ai": false,
+    "tech_signals": []
+  },
+  {
+    "company": "RTX (Raytheon)",
+    "ats_code": "wd",
+    "ats": "Workday",
+    "domain": "rtx.com",
+    "jobs": 4550,
+    "remote_jobs": 0,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-16",
+    "has_ai": false,
+    "tech_signals": [
+      "SAP"
+    ]
+  },
+  {
+    "company": "Whataburger",
+    "ats_code": "wd",
+    "ats": "Workday",
+    "domain": "whataburger.com",
+    "jobs": 4287,
+    "remote_jobs": 0,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-16",
+    "has_ai": false,
+    "tech_signals": []
+  },
+  {
+    "company": "ProSidian Consulting, LLC",
+    "ats_code": "sr",
+    "ats": "SmartRecruiters",
+    "domain": "",
+    "jobs": 4084,
+    "remote_jobs": 3,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-11",
+    "has_ai": false,
+    "tech_signals": []
+  },
+  {
+    "company": "PwC",
+    "ats_code": "wd",
+    "ats": "Workday",
+    "domain": "pwc.com",
+    "jobs": 3721,
+    "remote_jobs": 0,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-16",
+    "has_ai": false,
+    "tech_signals": [
+      "SAP"
+    ]
+  },
+  {
+    "company": "Northrop Grumman",
+    "ats_code": "wd",
+    "ats": "Workday",
+    "domain": "northropgrumman.com",
+    "jobs": 3703,
+    "remote_jobs": 0,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-16",
+    "has_ai": false,
+    "tech_signals": []
+  },
+  {
+    "company": "Turner & Townsend",
+    "ats_code": "sr",
+    "ats": "SmartRecruiters",
+    "domain": "",
+    "jobs": 3572,
+    "remote_jobs": 6,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-16",
+    "has_ai": false,
+    "tech_signals": []
+  },
+  {
+    "company": "DaVita",
+    "ats_code": "wd",
+    "ats": "Workday",
+    "domain": "davita.com",
+    "jobs": 3306,
+    "remote_jobs": 0,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-15",
+    "has_ai": false,
+    "tech_signals": []
+  },
+  {
+    "company": "Thermo Fisher Scientific",
+    "ats_code": "wd",
+    "ats": "Workday",
+    "domain": "thermofisher.com",
+    "jobs": 3184,
+    "remote_jobs": 4,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-16",
+    "has_ai": false,
+    "tech_signals": []
+  },
+  {
+    "company": "Ghr",
+    "ats_code": "wd",
+    "ats": "Workday",
+    "domain": "",
+    "jobs": 3072,
+    "remote_jobs": 0,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-14",
+    "has_ai": false,
+    "tech_signals": []
+  },
+  {
+    "company": "Jobs for Humanity",
+    "ats_code": "sr",
+    "ats": "SmartRecruiters",
+    "domain": "",
+    "jobs": 3053,
+    "remote_jobs": 5,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-15",
+    "has_ai": false,
+    "tech_signals": [
+      "SAP"
+    ]
+  },
+  {
+    "company": "Micron Technology",
+    "ats_code": "wd",
+    "ats": "Workday",
+    "domain": "micron.com",
+    "jobs": 2906,
+    "remote_jobs": 0,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-16",
+    "has_ai": false,
+    "tech_signals": [
+      "SAP"
+    ]
+  },
+  {
+    "company": "Johnson Controls",
+    "ats_code": "wd",
+    "ats": "Workday",
+    "domain": "johnsoncontrols.com",
+    "jobs": 2841,
+    "remote_jobs": 1,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-16",
+    "has_ai": false,
+    "tech_signals": []
+  },
+  {
+    "company": "EōS Fitness",
+    "ats_code": "gh",
+    "ats": "Greenhouse",
+    "domain": "",
+    "jobs": 2828,
+    "remote_jobs": 0,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-13",
+    "has_ai": false,
+    "tech_signals": []
+  },
+  {
+    "company": "Panera Bread",
+    "ats_code": "wd",
+    "ats": "Workday",
+    "domain": "panerabread.com",
+    "jobs": 2825,
+    "remote_jobs": 0,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-16",
+    "has_ai": false,
+    "tech_signals": []
+  },
+  {
+    "company": "Pulse Healthcare",
+    "ats_code": "gh",
+    "ats": "Greenhouse",
+    "domain": "pulsejobs.com",
+    "jobs": 2805,
+    "remote_jobs": 19,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-13",
+    "has_ai": false,
+    "tech_signals": []
+  },
+  {
+    "company": "Amentum",
+    "ats_code": "wd",
+    "ats": "Workday",
+    "domain": "amentum.com",
+    "jobs": 2796,
+    "remote_jobs": 0,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-16",
+    "has_ai": false,
+    "tech_signals": []
+  },
+  {
+    "company": "SpaceX",
+    "ats_code": "gh",
+    "ats": "Greenhouse",
+    "domain": "spacex.com",
+    "jobs": 2753,
+    "remote_jobs": 16,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-16",
+    "has_ai": false,
+    "tech_signals": [
+      "Databricks",
+      "Salesforce",
+      "Stripe",
+      "NetSuite"
+    ]
+  },
+  {
+    "company": "Veolia Environnement SA",
+    "ats_code": "sr",
+    "ats": "SmartRecruiters",
+    "domain": "",
+    "jobs": 2689,
+    "remote_jobs": 0,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-15",
+    "has_ai": false,
+    "tech_signals": []
+  },
+  {
+    "company": "Anduril Industries",
+    "ats_code": "gh",
+    "ats": "Greenhouse",
+    "domain": "anduril.com",
+    "jobs": 2593,
+    "remote_jobs": 29,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-16",
+    "has_ai": false,
+    "tech_signals": [
+      "Python",
+      "Rust",
+      "C++",
+      "Jira"
+    ]
+  },
+  {
+    "company": "Eurofins",
+    "ats_code": "sr",
+    "ats": "SmartRecruiters",
+    "domain": "",
+    "jobs": 2583,
+    "remote_jobs": 1,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-16",
+    "has_ai": false,
+    "tech_signals": []
+  },
+  {
+    "company": "Cleveland Clinic",
+    "ats_code": "wd",
+    "ats": "Workday",
+    "domain": "clevelandclinic.org",
+    "jobs": 2375,
+    "remote_jobs": 0,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-16",
+    "has_ai": false,
+    "tech_signals": []
+  },
+  {
+    "company": "GE Vernova",
+    "ats_code": "wd",
+    "ats": "Workday",
+    "domain": "gevernova.com",
+    "jobs": 2360,
+    "remote_jobs": 0,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-13",
+    "has_ai": false,
+    "tech_signals": [
+      "Power BI"
+    ]
+  },
+  {
+    "company": "GE Vernova",
+    "ats_code": "wd",
+    "ats": "Workday",
+    "domain": "gevernova.com",
+    "jobs": 2141,
+    "remote_jobs": 0,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-16",
+    "has_ai": false,
+    "tech_signals": [
+      "Power BI",
+      "Python"
+    ]
+  },
+  {
+    "company": "Sopra Steria",
+    "ats_code": "sr",
+    "ats": "SmartRecruiters",
+    "domain": "",
+    "jobs": 2099,
+    "remote_jobs": 3,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-16",
+    "has_ai": false,
+    "tech_signals": [
+      "Java"
+    ]
+  },
+  {
+    "company": "Capital One",
+    "ats_code": "wd",
+    "ats": "Workday",
+    "domain": "capitalone.com",
+    "jobs": 2061,
+    "remote_jobs": 0,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-16",
+    "has_ai": false,
+    "tech_signals": [
+      "AWS",
+      "GCP",
+      "Azure",
+      "Kubernetes",
+      "Docker",
+      "Python",
+      "TypeScript",
+      "Rust"
+    ]
+  },
+  {
+    "company": "AbbVie",
+    "ats_code": "sr",
+    "ats": "SmartRecruiters",
+    "domain": "abbvie.com",
+    "jobs": 2053,
+    "remote_jobs": 12,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-16",
+    "has_ai": false,
+    "tech_signals": []
+  },
+  {
+    "company": "T-Mobile",
+    "ats_code": "wd",
+    "ats": "Workday",
+    "domain": "t-mobile.com",
+    "jobs": 2000,
+    "remote_jobs": 0,
+    "max_salary_usd": 100900,
+    "last_posted": "2026-11-16",
+    "has_ai": false,
+    "tech_signals": []
+  },
+  {
+    "company": "NVIDIA",
+    "ats_code": "wd",
+    "ats": "Workday",
+    "domain": "nvidia.com",
+    "jobs": 2000,
+    "remote_jobs": 3,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-16",
+    "has_ai": false,
+    "tech_signals": []
+  },
+  {
+    "company": "Accenture",
+    "ats_code": "wd",
+    "ats": "Workday",
+    "domain": "accenture.com",
+    "jobs": 2000,
+    "remote_jobs": 0,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-15",
+    "has_ai": false,
+    "tech_signals": [
+      "SAP",
+      "CrowdStrike"
+    ]
+  },
+  {
+    "company": "ABB",
+    "ats_code": "wd",
+    "ats": "Workday",
+    "domain": "abb.com",
+    "jobs": 2000,
+    "remote_jobs": 0,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-16",
+    "has_ai": false,
+    "tech_signals": []
+  },
+  {
+    "company": "Advance Auto Parts",
+    "ats_code": "wd",
+    "ats": "Workday",
+    "domain": "advanceautoparts.com",
+    "jobs": 2000,
+    "remote_jobs": 0,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-16",
+    "has_ai": false,
+    "tech_signals": []
+  },
+  {
+    "company": "Airbus",
+    "ats_code": "wd",
+    "ats": "Workday",
+    "domain": "airbus.com",
+    "jobs": 2000,
+    "remote_jobs": 0,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-16",
+    "has_ai": false,
+    "tech_signals": []
+  },
+  {
+    "company": "Jabil",
+    "ats_code": "wd",
+    "ats": "Workday",
+    "domain": "jabil.com",
+    "jobs": 2000,
+    "remote_jobs": 0,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-16",
+    "has_ai": false,
+    "tech_signals": []
+  },
+  {
+    "company": "Sanford Health",
+    "ats_code": "wd",
+    "ats": "Workday",
+    "domain": "sanfordhealth.org",
+    "jobs": 2000,
+    "remote_jobs": 0,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-16",
+    "has_ai": false,
+    "tech_signals": []
+  },
+  {
+    "company": "Target",
+    "ats_code": "wd",
+    "ats": "Workday",
+    "domain": "target.com",
+    "jobs": 2000,
+    "remote_jobs": 0,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-16",
+    "has_ai": false,
+    "tech_signals": []
+  },
+  {
+    "company": "Thales",
+    "ats_code": "wd",
+    "ats": "Workday",
+    "domain": "thalesgroup.com",
+    "jobs": 2000,
+    "remote_jobs": 0,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-16",
+    "has_ai": false,
+    "tech_signals": []
+  },
+  {
+    "company": "Walmart",
+    "ats_code": "wd",
+    "ats": "Workday",
+    "domain": "walmart.com",
+    "jobs": 2000,
+    "remote_jobs": 0,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-14",
+    "has_ai": false,
+    "tech_signals": []
+  },
+  {
+    "company": "Citi",
+    "ats_code": "wd",
+    "ats": "Workday",
+    "domain": "citigroup.com",
+    "jobs": 2000,
+    "remote_jobs": 0,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-16",
+    "has_ai": false,
+    "tech_signals": [
+      "AWS",
+      "Kubernetes",
+      "Docker",
+      "Terraform",
+      "Grafana",
+      "Prometheus",
+      "Kafka",
+      "TypeScript"
+    ]
+  },
+  {
+    "company": "Booz Allen Hamilton",
+    "ats_code": "wd",
+    "ats": "Workday",
+    "domain": "boozallen.com",
+    "jobs": 2000,
+    "remote_jobs": 0,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-14",
+    "has_ai": false,
+    "tech_signals": [
+      "AWS",
+      "GCP",
+      "Azure",
+      "Tableau",
+      "Power BI",
+      "ServiceNow"
+    ]
+  },
+  {
+    "company": "Walmart",
+    "ats_code": "wd",
+    "ats": "Workday",
+    "domain": "walmart.com",
+    "jobs": 2000,
+    "remote_jobs": 0,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-16",
+    "has_ai": false,
+    "tech_signals": [
+      "Grafana",
+      "Prometheus",
+      "Golang",
+      "Rust",
+      "Java"
+    ]
+  },
+  {
+    "company": "Hitachi",
+    "ats_code": "wd",
+    "ats": "Workday",
+    "domain": "hitachi.com",
+    "jobs": 2000,
+    "remote_jobs": 0,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-16",
+    "has_ai": false,
+    "tech_signals": [
+      "Azure",
+      "Databricks"
+    ]
+  },
+  {
+    "company": "Applied Materials",
+    "ats_code": "wd",
+    "ats": "Workday",
+    "domain": "appliedmaterials.com",
+    "jobs": 2000,
+    "remote_jobs": 0,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-13",
+    "has_ai": false,
+    "tech_signals": [
+      "Python",
+      "C++"
+    ]
+  },
+  {
+    "company": "Corewell Health",
+    "ats_code": "wd",
+    "ats": "Workday",
+    "domain": "corewellhealth.org",
+    "jobs": 2000,
+    "remote_jobs": 0,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-16",
+    "has_ai": false,
+    "tech_signals": [
+      "Workday"
+    ]
+  },
+  {
+    "company": "Abbott",
+    "ats_code": "wd",
+    "ats": "Workday",
+    "domain": "abbott.com",
+    "jobs": 2000,
+    "remote_jobs": 0,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-16",
+    "has_ai": false,
+    "tech_signals": []
+  },
+  {
+    "company": "Circle K",
+    "ats_code": "wd",
+    "ats": "Workday",
+    "domain": "circlek.com",
+    "jobs": 2000,
+    "remote_jobs": 0,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-16",
+    "has_ai": false,
+    "tech_signals": []
+  },
+  {
+    "company": "Cw",
+    "ats_code": "wd",
+    "ats": "Workday",
+    "domain": "",
+    "jobs": 2000,
+    "remote_jobs": 1,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-16",
+    "has_ai": false,
+    "tech_signals": []
+  },
+  {
+    "company": "Dick's Sporting Goods",
+    "ats_code": "wd",
+    "ats": "Workday",
+    "domain": "dickssportinggoods.com",
+    "jobs": 2000,
+    "remote_jobs": 0,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-16",
+    "has_ai": false,
+    "tech_signals": []
+  },
+  {
+    "company": "Four Seasons",
+    "ats_code": "wd",
+    "ats": "Workday",
+    "domain": "fourseasons.com",
+    "jobs": 2000,
+    "remote_jobs": 0,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-16",
+    "has_ai": false,
+    "tech_signals": []
+  },
+  {
+    "company": "Fresenius Medical Care",
+    "ats_code": "wd",
+    "ats": "Workday",
+    "domain": "freseniusmedicalcare.com",
+    "jobs": 2000,
+    "remote_jobs": 0,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-16",
+    "has_ai": false,
+    "tech_signals": []
+  },
+  {
+    "company": "Interpublic",
+    "ats_code": "wd",
+    "ats": "Workday",
+    "domain": "",
+    "jobs": 2000,
+    "remote_jobs": 0,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-16",
+    "has_ai": false,
+    "tech_signals": []
+  },
+  {
+    "company": "JLL",
+    "ats_code": "wd",
+    "ats": "Workday",
+    "domain": "jll.com",
+    "jobs": 2000,
+    "remote_jobs": 0,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-16",
+    "has_ai": false,
+    "tech_signals": []
+  },
+  {
+    "company": "Lifetime",
+    "ats_code": "wd",
+    "ats": "Workday",
+    "domain": "",
+    "jobs": 2000,
+    "remote_jobs": 0,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-16",
+    "has_ai": false,
+    "tech_signals": []
+  },
+  {
+    "company": "Tapestry",
+    "ats_code": "wd",
+    "ats": "Workday",
+    "domain": "tapestry.com",
+    "jobs": 2000,
+    "remote_jobs": 0,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-16",
+    "has_ai": false,
+    "tech_signals": []
+  },
+  {
+    "company": "U-Haul",
+    "ats_code": "wd",
+    "ats": "Workday",
+    "domain": "uhaul.com",
+    "jobs": 2000,
+    "remote_jobs": 0,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-16",
+    "has_ai": false,
+    "tech_signals": []
+  },
+  {
+    "company": "Wvumedicine",
+    "ats_code": "wd",
+    "ats": "Workday",
+    "domain": "",
+    "jobs": 2000,
+    "remote_jobs": 6,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-16",
+    "has_ai": false,
+    "tech_signals": []
+  },
+  {
+    "company": "Leidos",
+    "ats_code": "wd",
+    "ats": "Workday",
+    "domain": "leidos.com",
+    "jobs": 2000,
+    "remote_jobs": 2,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-15",
+    "has_ai": false,
+    "tech_signals": []
+  },
+  {
+    "company": "Mass General Brigham",
+    "ats_code": "wd",
+    "ats": "Workday",
+    "domain": "massgeneralbrigham.org",
+    "jobs": 2000,
+    "remote_jobs": 0,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-14",
+    "has_ai": false,
+    "tech_signals": []
+  },
+  {
+    "company": "Sentara",
+    "ats_code": "wd",
+    "ats": "Workday",
+    "domain": "",
+    "jobs": 2000,
+    "remote_jobs": 0,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-14",
+    "has_ai": false,
+    "tech_signals": []
+  },
+  {
+    "company": "Musc",
+    "ats_code": "wd",
+    "ats": "Workday",
+    "domain": "",
+    "jobs": 2000,
+    "remote_jobs": 0,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-13",
+    "has_ai": false,
+    "tech_signals": []
+  },
+  {
+    "company": "Drivenbrands",
+    "ats_code": "wd",
+    "ats": "Workday",
+    "domain": "",
+    "jobs": 2000,
+    "remote_jobs": 4,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-12",
+    "has_ai": false,
+    "tech_signals": []
+  },
+  {
+    "company": "Bilh",
+    "ats_code": "wd",
+    "ats": "Workday",
+    "domain": "",
+    "jobs": 2000,
+    "remote_jobs": 0,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-11",
+    "has_ai": false,
+    "tech_signals": []
+  },
+  {
+    "company": "Hcmportal",
+    "ats_code": "wd",
+    "ats": "Workday",
+    "domain": "",
+    "jobs": 1965,
+    "remote_jobs": 0,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-16",
+    "has_ai": false,
+    "tech_signals": []
+  },
+  {
+    "company": "Marsh McLennan",
+    "ats_code": "wd",
+    "ats": "Workday",
+    "domain": "marshmclennan.com",
+    "jobs": 1957,
+    "remote_jobs": 0,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-16",
+    "has_ai": false,
+    "tech_signals": []
+  },
+  {
+    "company": "Parsons",
+    "ats_code": "wd",
+    "ats": "Workday",
+    "domain": "parsons.com",
+    "jobs": 1946,
+    "remote_jobs": 0,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-16",
+    "has_ai": false,
+    "tech_signals": []
+  },
+  {
+    "company": "Cecentertainment",
+    "ats_code": "wd",
+    "ats": "Workday",
+    "domain": "",
+    "jobs": 1934,
+    "remote_jobs": 0,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-16",
+    "has_ai": false,
+    "tech_signals": []
+  },
+  {
+    "company": "Iqvia",
+    "ats_code": "wd",
+    "ats": "Workday",
+    "domain": "iqvia.com",
+    "jobs": 1921,
+    "remote_jobs": 0,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-16",
+    "has_ai": false,
+    "tech_signals": []
+  },
+  {
+    "company": "Highmarkhealth",
+    "ats_code": "wd",
+    "ats": "Workday",
+    "domain": "",
+    "jobs": 1899,
+    "remote_jobs": 0,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-14",
+    "has_ai": false,
+    "tech_signals": []
+  },
+  {
+    "company": "Pilot Company",
+    "ats_code": "sr",
+    "ats": "SmartRecruiters",
+    "domain": "",
+    "jobs": 1899,
+    "remote_jobs": 1,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-16",
+    "has_ai": false,
+    "tech_signals": []
+  },
+  {
+    "company": "Blueorigin",
+    "ats_code": "wd",
+    "ats": "Workday",
+    "domain": "",
+    "jobs": 1893,
+    "remote_jobs": 0,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-14",
+    "has_ai": false,
+    "tech_signals": []
+  },
+  {
+    "company": "Kbr",
+    "ats_code": "wd",
+    "ats": "Workday",
+    "domain": "",
+    "jobs": 1853,
+    "remote_jobs": 0,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-16",
+    "has_ai": false,
+    "tech_signals": []
+  },
+  {
+    "company": "Ochsner",
+    "ats_code": "wd",
+    "ats": "Workday",
+    "domain": "",
+    "jobs": 1838,
+    "remote_jobs": 0,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-12",
+    "has_ai": false,
+    "tech_signals": []
+  },
+  {
+    "company": "Collabera",
+    "ats_code": "sr",
+    "ats": "SmartRecruiters",
+    "domain": "",
+    "jobs": 1663,
+    "remote_jobs": 0,
+    "max_salary_usd": 0,
+    "last_posted": "2017-08-23",
+    "has_ai": false,
+    "tech_signals": [
+      "Java",
+      "SAP"
+    ]
+  },
+  {
+    "company": "Egis Group",
+    "ats_code": "sr",
+    "ats": "SmartRecruiters",
+    "domain": "",
+    "jobs": 1637,
+    "remote_jobs": 0,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-16",
+    "has_ai": false,
+    "tech_signals": []
+  },
+  {
+    "company": "Northwestern Memorial Healthcare",
+    "ats_code": "sr",
+    "ats": "SmartRecruiters",
+    "domain": "",
+    "jobs": 1394,
+    "remote_jobs": 2,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-16",
+    "has_ai": false,
+    "tech_signals": []
+  },
+  {
+    "company": "krg technology inc",
+    "ats_code": "sr",
+    "ats": "SmartRecruiters",
+    "domain": "",
+    "jobs": 1356,
+    "remote_jobs": 0,
+    "max_salary_usd": 0,
+    "last_posted": "2017-09-12",
+    "has_ai": false,
+    "tech_signals": [
+      "Java",
+      "C++",
+      "ServiceNow"
+    ]
+  },
+  {
+    "company": "Red Bull",
+    "ats_code": "sr",
+    "ats": "SmartRecruiters",
+    "domain": "",
+    "jobs": 1241,
+    "remote_jobs": 0,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-16",
+    "has_ai": false,
+    "tech_signals": []
+  },
+  {
+    "company": "ALTEN",
+    "ats_code": "sr",
+    "ats": "SmartRecruiters",
+    "domain": "alten.com",
+    "jobs": 1180,
+    "remote_jobs": 0,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-15",
+    "has_ai": false,
+    "tech_signals": [
+      "GCP",
+      "Kafka",
+      "Looker",
+      "Python",
+      "Java"
+    ]
+  },
+  {
+    "company": "Stem Xpert",
+    "ats_code": "sr",
+    "ats": "SmartRecruiters",
+    "domain": "",
+    "jobs": 1117,
+    "remote_jobs": 0,
+    "max_salary_usd": 0,
+    "last_posted": "2017-09-12",
+    "has_ai": false,
+    "tech_signals": []
+  },
+  {
+    "company": "ASSYSTEM",
+    "ats_code": "sr",
+    "ats": "SmartRecruiters",
+    "domain": "assystem.com",
+    "jobs": 1028,
+    "remote_jobs": 0,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-15",
+    "has_ai": false,
+    "tech_signals": []
+  },
+  {
+    "company": "Ramboll",
+    "ats_code": "sr",
+    "ats": "SmartRecruiters",
+    "domain": "ramboll.com",
+    "jobs": 1020,
+    "remote_jobs": 0,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-16",
+    "has_ai": false,
+    "tech_signals": []
+  },
+  {
+    "company": "Renesas Electronics",
+    "ats_code": "sr",
+    "ats": "SmartRecruiters",
+    "domain": "renesas.com",
+    "jobs": 996,
+    "remote_jobs": 1,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-16",
+    "has_ai": false,
+    "tech_signals": []
+  },
+  {
+    "company": "Devoteam",
+    "ats_code": "sr",
+    "ats": "SmartRecruiters",
+    "domain": "devoteam.com",
+    "jobs": 965,
+    "remote_jobs": 2,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-13",
+    "has_ai": false,
+    "tech_signals": [
+      "AWS",
+      "GCP",
+      "Azure",
+      "Snowflake",
+      "Java",
+      "Salesforce",
+      "ServiceNow"
+    ]
+  },
+  {
+    "company": "Bertelsmann-Jobs",
+    "ats_code": "sr",
+    "ats": "SmartRecruiters",
+    "domain": "",
+    "jobs": 964,
+    "remote_jobs": 0,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-15",
+    "has_ai": false,
+    "tech_signals": []
+  },
+  {
+    "company": "Databricks",
+    "ats_code": "gh",
+    "ats": "Greenhouse",
+    "domain": "databricks.com",
+    "jobs": 895,
+    "remote_jobs": 81,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-15",
+    "has_ai": false,
+    "tech_signals": [
+      "AWS",
+      "GCP",
+      "Azure",
+      "Databricks",
+      "Python",
+      "Salesforce"
+    ]
+  },
+  {
+    "company": "OpenAI",
+    "ats_code": "ab",
+    "ats": "Ashby",
+    "domain": "openai.com",
+    "jobs": 838,
+    "remote_jobs": 585,
+    "max_salary_usd": 850000,
+    "last_posted": "2026-11-15",
+    "has_ai": true,
+    "tech_signals": [
+      "OpenAI",
+      "Azure",
+      "Kubernetes",
+      "Terraform",
+      "Kafka",
+      "Airflow",
+      "Python",
+      "PostgreSQL"
+    ]
+  },
+  {
+    "company": "Meridial",
+    "ats_code": "gh",
+    "ats": "Greenhouse",
+    "domain": "",
+    "jobs": 827,
+    "remote_jobs": 209,
+    "max_salary_usd": 0,
+    "last_posted": "2026-10-01",
+    "has_ai": false,
+    "tech_signals": [
+      "Python",
+      "SAP"
+    ]
+  },
+  {
+    "company": "Stripe",
+    "ats_code": "gh",
+    "ats": "Greenhouse",
+    "domain": "stripe.com",
+    "jobs": 785,
+    "remote_jobs": 117,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-13",
+    "has_ai": true,
+    "tech_signals": [
+      "OpenAI",
+      "Anthropic",
+      "Stripe"
+    ]
+  },
+  {
+    "company": "PLS",
+    "ats_code": "gh",
+    "ats": "Greenhouse",
+    "domain": "",
+    "jobs": 781,
+    "remote_jobs": 0,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-09",
+    "has_ai": false,
+    "tech_signals": []
+  },
+  {
+    "company": "Accenture Federal Services",
+    "ats_code": "gh",
+    "ats": "Greenhouse",
+    "domain": "",
+    "jobs": 731,
+    "remote_jobs": 0,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-13",
+    "has_ai": false,
+    "tech_signals": [
+      "ServiceNow"
+    ]
+  },
+  {
+    "company": "Capco",
+    "ats_code": "gh",
+    "ats": "Greenhouse",
+    "domain": "",
+    "jobs": 700,
+    "remote_jobs": 0,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-15",
+    "has_ai": true,
+    "tech_signals": [
+      "LangChain",
+      "SAP"
+    ]
+  },
+  {
+    "company": "Anthropic",
+    "ats_code": "gh",
+    "ats": "Greenhouse",
+    "domain": "anthropic.com",
+    "jobs": 661,
+    "remote_jobs": 59,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-14",
+    "has_ai": true,
+    "tech_signals": [
+      "Anthropic",
+      "AWS",
+      "GCP",
+      "Azure"
+    ]
+  },
+  {
+    "company": "Rocket Lab Corporation",
+    "ats_code": "gh",
+    "ats": "Greenhouse",
+    "domain": "",
+    "jobs": 542,
+    "remote_jobs": 0,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-13",
+    "has_ai": false,
+    "tech_signals": [
+      "Python",
+      "SAP"
+    ]
+  },
+  {
+    "company": "ASM",
+    "ats_code": "gh",
+    "ats": "Greenhouse",
+    "domain": "",
+    "jobs": 530,
+    "remote_jobs": 0,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-16",
+    "has_ai": false,
+    "tech_signals": []
+  },
+  {
+    "company": "Axon",
+    "ats_code": "gh",
+    "ats": "Greenhouse",
+    "domain": "axon.com",
+    "jobs": 502,
+    "remote_jobs": 59,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-13",
+    "has_ai": false,
+    "tech_signals": [
+      "Salesforce"
+    ]
+  },
+  {
+    "company": "AirWallex",
+    "ats_code": "ab",
+    "ats": "Ashby",
+    "domain": "airwallex.com",
+    "jobs": 487,
+    "remote_jobs": 186,
+    "max_salary_usd": 475000,
+    "last_posted": "2026-11-16",
+    "has_ai": false,
+    "tech_signals": [
+      "Python",
+      "Java"
+    ]
+  },
+  {
+    "company": "Lucid Motors",
+    "ats_code": "gh",
+    "ats": "Greenhouse",
+    "domain": "",
+    "jobs": 480,
+    "remote_jobs": 0,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-15",
+    "has_ai": false,
+    "tech_signals": [
+      "Docker",
+      "Python",
+      "C++"
+    ]
+  },
+  {
+    "company": "Cloudflare",
+    "ats_code": "gh",
+    "ats": "Greenhouse",
+    "domain": "cloudflare.com",
+    "jobs": 478,
+    "remote_jobs": 0,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-13",
+    "has_ai": false,
+    "tech_signals": [
+      "Cloudflare"
+    ]
+  },
+  {
+    "company": "DoorDash USA",
+    "ats_code": "gh",
+    "ats": "Greenhouse",
+    "domain": "",
+    "jobs": 428,
+    "remote_jobs": 35,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-13",
+    "has_ai": false,
+    "tech_signals": [
+      "Snowflake"
+    ]
+  },
+  {
+    "company": "Elastic",
+    "ats_code": "gh",
+    "ats": "Greenhouse",
+    "domain": "elastic.co",
+    "jobs": 400,
+    "remote_jobs": 0,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-13",
+    "has_ai": false,
+    "tech_signals": [
+      "AWS"
+    ]
+  },
+  {
+    "company": "Relativity Space",
+    "ats_code": "gh",
+    "ats": "Greenhouse",
+    "domain": "",
+    "jobs": 395,
+    "remote_jobs": 0,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-14",
+    "has_ai": true,
+    "tech_signals": [
+      "Anthropic",
+      "AWS",
+      "Kubernetes",
+      "Terraform",
+      "Redshift",
+      "dbt",
+      "Python",
+      "TypeScript"
+    ]
+  },
+  {
+    "company": "DH Pace",
+    "ats_code": "gh",
+    "ats": "Greenhouse",
+    "domain": "",
+    "jobs": 395,
+    "remote_jobs": 0,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-13",
+    "has_ai": false,
+    "tech_signals": []
+  },
+  {
+    "company": "OKX",
+    "ats_code": "gh",
+    "ats": "Greenhouse",
+    "domain": "okx.com",
+    "jobs": 391,
+    "remote_jobs": 36,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-14",
+    "has_ai": false,
+    "tech_signals": []
+  },
+  {
+    "company": "Harvey",
+    "ats_code": "ab",
+    "ats": "Ashby",
+    "domain": "harvey.ai",
+    "jobs": 387,
+    "remote_jobs": 313,
+    "max_salary_usd": 450000,
+    "last_posted": "2026-11-14",
+    "has_ai": false,
+    "tech_signals": []
+  },
+  {
+    "company": "Datadog",
+    "ats_code": "gh",
+    "ats": "Greenhouse",
+    "domain": "datadoghq.com",
+    "jobs": 382,
+    "remote_jobs": 60,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-13",
+    "has_ai": true,
+    "tech_signals": [
+      "PyTorch",
+      "TensorFlow",
+      "Datadog",
+      "Python",
+      "Rust",
+      "C++"
+    ]
+  },
+  {
+    "company": "HelloFresh",
+    "ats_code": "gh",
+    "ats": "Greenhouse",
+    "domain": "hellofresh.com",
+    "jobs": 380,
+    "remote_jobs": 0,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-13",
+    "has_ai": false,
+    "tech_signals": []
+  },
+  {
+    "company": "Snowflake",
+    "ats_code": "ab",
+    "ats": "Ashby",
+    "domain": "snowflake.com",
+    "jobs": 377,
+    "remote_jobs": 172,
+    "max_salary_usd": 475000,
+    "last_posted": "2026-11-16",
+    "has_ai": false,
+    "tech_signals": [
+      "Snowflake",
+      "BigQuery",
+      "Redshift",
+      "Spark",
+      "Python",
+      "Java",
+      "C++",
+      "PostgreSQL"
+    ]
+  },
+  {
+    "company": "Everpure",
+    "ats_code": "gh",
+    "ats": "Greenhouse",
+    "domain": "purestorage.com",
+    "jobs": 377,
+    "remote_jobs": 56,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-15",
+    "has_ai": false,
+    "tech_signals": [
+      "Kubernetes"
+    ]
+  },
+  {
+    "company": "Zscaler",
+    "ats_code": "gh",
+    "ats": "Greenhouse",
+    "domain": "zscaler.com",
+    "jobs": 377,
+    "remote_jobs": 140,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-15",
+    "has_ai": false,
+    "tech_signals": [
+      "Salesforce"
+    ]
+  },
+  {
+    "company": "Hearst",
+    "ats_code": "gh",
+    "ats": "Greenhouse",
+    "domain": "hearstnp.com",
+    "jobs": 375,
+    "remote_jobs": 7,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-13",
+    "has_ai": false,
+    "tech_signals": []
+  },
+  {
+    "company": "Soho House & Co.",
+    "ats_code": "gh",
+    "ats": "Greenhouse",
+    "domain": "sohohouse.com",
+    "jobs": 372,
+    "remote_jobs": 1,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-15",
+    "has_ai": false,
+    "tech_signals": [
+      "SAP"
+    ]
+  },
+  {
+    "company": "Okta",
+    "ats_code": "gh",
+    "ats": "Greenhouse",
+    "domain": "okta.com",
+    "jobs": 360,
+    "remote_jobs": 0,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-13",
+    "has_ai": false,
+    "tech_signals": [
+      "AWS",
+      "GCP",
+      "Tableau",
+      "Power BI",
+      "Python",
+      "NetSuite",
+      "SAP",
+      "ServiceNow"
+    ]
+  },
+  {
+    "company": "MedElite Group, LLC.",
+    "ats_code": "gh",
+    "ats": "Greenhouse",
+    "domain": "",
+    "jobs": 360,
+    "remote_jobs": 0,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-12",
+    "has_ai": false,
+    "tech_signals": []
+  },
+  {
+    "company": "Agoda",
+    "ats_code": "gh",
+    "ats": "Greenhouse",
+    "domain": "careersatagoda.com",
+    "jobs": 354,
+    "remote_jobs": 0,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-15",
+    "has_ai": false,
+    "tech_signals": []
+  },
+  {
+    "company": "Toast",
+    "ats_code": "gh",
+    "ats": "Greenhouse",
+    "domain": "",
+    "jobs": 352,
+    "remote_jobs": 57,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-13",
+    "has_ai": true,
+    "tech_signals": [
+      "Anthropic",
+      "Java",
+      "PostgreSQL",
+      "GraphQL",
+      "Salesforce"
+    ]
+  },
+  {
+    "company": "Olsson",
+    "ats_code": "gh",
+    "ats": "Greenhouse",
+    "domain": "",
+    "jobs": 349,
+    "remote_jobs": 89,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-15",
+    "has_ai": false,
+    "tech_signals": []
+  },
+  {
+    "company": "ATOMS Careers page",
+    "ats_code": "gh",
+    "ats": "Greenhouse",
+    "domain": "",
+    "jobs": 346,
+    "remote_jobs": 0,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-13",
+    "has_ai": false,
+    "tech_signals": [
+      "Salesforce"
+    ]
+  },
+  {
+    "company": "Braze",
+    "ats_code": "gh",
+    "ats": "Greenhouse",
+    "domain": "",
+    "jobs": 346,
+    "remote_jobs": 2,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-15",
+    "has_ai": false,
+    "tech_signals": []
+  },
+  {
+    "company": "Legora",
+    "ats_code": "ab",
+    "ats": "Ashby",
+    "domain": "legora.com",
+    "jobs": 342,
+    "remote_jobs": 1,
+    "max_salary_usd": 508000,
+    "last_posted": "2026-11-16",
+    "has_ai": false,
+    "tech_signals": [
+      "AWS",
+      "GCP",
+      "Azure",
+      "Kubernetes",
+      "Terraform",
+      "Salesforce"
+    ]
+  },
+  {
+    "company": "Monks",
+    "ats_code": "gh",
+    "ats": "Greenhouse",
+    "domain": "monks.com",
+    "jobs": 338,
+    "remote_jobs": 9,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-13",
+    "has_ai": false,
+    "tech_signals": [
+      "NetSuite",
+      "SAP"
+    ]
+  },
+  {
+    "company": "Applied",
+    "ats_code": "ab",
+    "ats": "Ashby",
+    "domain": "applied.co",
+    "jobs": 325,
+    "remote_jobs": 1,
+    "max_salary_usd": 423000,
+    "last_posted": "2026-11-12",
+    "has_ai": true,
+    "tech_signals": [
+      "PyTorch",
+      "CUDA",
+      "C++",
+      "NetSuite"
+    ]
+  },
+  {
+    "company": "Samsara",
+    "ats_code": "gh",
+    "ats": "Greenhouse",
+    "domain": "samsara.com",
+    "jobs": 317,
+    "remote_jobs": 270,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-15",
+    "has_ai": false,
+    "tech_signals": [
+      "Salesforce"
+    ]
+  },
+  {
+    "company": "Canonical",
+    "ats_code": "gh",
+    "ats": "Greenhouse",
+    "domain": "canonical.com",
+    "jobs": 316,
+    "remote_jobs": 3,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-04",
+    "has_ai": false,
+    "tech_signals": [
+      "Golang",
+      "NetSuite"
+    ]
+  },
+  {
+    "company": "AvePoint",
+    "ats_code": "gh",
+    "ats": "Greenhouse",
+    "domain": "",
+    "jobs": 294,
+    "remote_jobs": 1,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-12",
+    "has_ai": false,
+    "tech_signals": [
+      "AWS",
+      "Python",
+      "Java"
+    ]
+  },
+  {
+    "company": "Brex",
+    "ats_code": "gh",
+    "ats": "Greenhouse",
+    "domain": "brex.com",
+    "jobs": 286,
+    "remote_jobs": 1,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-13",
+    "has_ai": false,
+    "tech_signals": []
+  },
+  {
+    "company": "TEGNA Inc.",
+    "ats_code": "gh",
+    "ats": "Greenhouse",
+    "domain": "tegna.com",
+    "jobs": 281,
+    "remote_jobs": 1,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-13",
+    "has_ai": false,
+    "tech_signals": []
+  },
+  {
+    "company": "Roblox",
+    "ats_code": "gh",
+    "ats": "Greenhouse",
+    "domain": "roblox.com",
+    "jobs": 269,
+    "remote_jobs": 4,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-13",
+    "has_ai": false,
+    "tech_signals": [
+      "Airflow",
+      "Python",
+      "Java",
+      "C++",
+      "Figma"
+    ]
+  },
+  {
+    "company": "Coinbase",
+    "ats_code": "gh",
+    "ats": "Greenhouse",
+    "domain": "coinbase.com",
+    "jobs": 265,
+    "remote_jobs": 211,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-13",
+    "has_ai": false,
+    "tech_signals": [
+      "Snowflake",
+      "Looker",
+      "NetSuite",
+      "SAP"
+    ]
+  },
+  {
+    "company": "Castelion Corporation",
+    "ats_code": "gh",
+    "ats": "Greenhouse",
+    "domain": "",
+    "jobs": 265,
+    "remote_jobs": 0,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-15",
+    "has_ai": false,
+    "tech_signals": []
+  },
+  {
+    "company": "Celonis",
+    "ats_code": "gh",
+    "ats": "Greenhouse",
+    "domain": "",
+    "jobs": 262,
+    "remote_jobs": 25,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-14",
+    "has_ai": false,
+    "tech_signals": []
+  },
+  {
+    "company": "Formlabs",
+    "ats_code": "gh",
+    "ats": "Greenhouse",
+    "domain": "formlabs.com",
+    "jobs": 259,
+    "remote_jobs": 1,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-13",
+    "has_ai": false,
+    "tech_signals": [
+      "Python"
+    ]
+  },
+  {
+    "company": "Sezzle",
+    "ats_code": "gh",
+    "ats": "Greenhouse",
+    "domain": "",
+    "jobs": 258,
+    "remote_jobs": 114,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-09",
+    "has_ai": true,
+    "tech_signals": [
+      "Anthropic"
+    ]
+  },
+  {
+    "company": "Power Digital",
+    "ats_code": "gh",
+    "ats": "Greenhouse",
+    "domain": "powerdigital.com",
+    "jobs": 257,
+    "remote_jobs": 256,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-15",
+    "has_ai": false,
+    "tech_signals": []
+  },
+  {
+    "company": "GitLab",
+    "ats_code": "gh",
+    "ats": "Greenhouse",
+    "domain": "gitlab.com",
+    "jobs": 255,
+    "remote_jobs": 227,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-16",
+    "has_ai": true,
+    "tech_signals": [
+      "LangChain",
+      "MCP",
+      "ClickHouse",
+      "Python",
+      "Rust",
+      "GraphQL"
+    ]
+  },
+  {
+    "company": "Fanatics Collectibles",
+    "ats_code": "gh",
+    "ats": "Greenhouse",
+    "domain": "",
+    "jobs": 249,
+    "remote_jobs": 0,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-15",
+    "has_ai": false,
+    "tech_signals": []
+  },
+  {
+    "company": "Adyen",
+    "ats_code": "gh",
+    "ats": "Greenhouse",
+    "domain": "adyen.com",
+    "jobs": 246,
+    "remote_jobs": 0,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-13",
+    "has_ai": false,
+    "tech_signals": []
+  },
+  {
+    "company": "K2 Space",
+    "ats_code": "gh",
+    "ats": "Greenhouse",
+    "domain": "",
+    "jobs": 244,
+    "remote_jobs": 27,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-11",
+    "has_ai": false,
+    "tech_signals": [
+      "NetSuite"
+    ]
+  },
+  {
+    "company": "PlayStation Global",
+    "ats_code": "gh",
+    "ats": "Greenhouse",
+    "domain": "playstation.com",
+    "jobs": 228,
+    "remote_jobs": 18,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-13",
+    "has_ai": true,
+    "tech_signals": [
+      "MCP",
+      "AWS",
+      "Python",
+      "Java",
+      "C++",
+      "SAP"
+    ]
+  },
+  {
+    "company": "ALTEN Technology USA",
+    "ats_code": "gh",
+    "ats": "Greenhouse",
+    "domain": "atlenusa.com",
+    "jobs": 226,
+    "remote_jobs": 3,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-15",
+    "has_ai": false,
+    "tech_signals": []
+  },
+  {
+    "company": "iCapital",
+    "ats_code": "gh",
+    "ats": "Greenhouse",
+    "domain": "",
+    "jobs": 225,
+    "remote_jobs": 4,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-13",
+    "has_ai": false,
+    "tech_signals": [
+      "Azure",
+      "Salesforce",
+      "Jira"
+    ]
+  },
+  {
+    "company": "Jane Street",
+    "ats_code": "gh",
+    "ats": "Greenhouse",
+    "domain": "janestreet.com",
+    "jobs": 217,
+    "remote_jobs": 0,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-10",
+    "has_ai": false,
+    "tech_signals": [
+      "Python",
+      "Java",
+      "C++"
+    ]
+  },
+  {
+    "company": "Affirm",
+    "ats_code": "gh",
+    "ats": "Greenhouse",
+    "domain": "affirm.com",
+    "jobs": 217,
+    "remote_jobs": 210,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-13",
+    "has_ai": false,
+    "tech_signals": [
+      "dbt",
+      "Python"
+    ]
+  },
+  {
+    "company": "Natera",
+    "ats_code": "gh",
+    "ats": "Greenhouse",
+    "domain": "",
+    "jobs": 212,
+    "remote_jobs": 42,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-14",
+    "has_ai": false,
+    "tech_signals": [
+      "Salesforce"
+    ]
+  },
+  {
+    "company": "Airbnb",
+    "ats_code": "gh",
+    "ats": "Greenhouse",
+    "domain": "airbnb.com",
+    "jobs": 211,
+    "remote_jobs": 22,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-13",
+    "has_ai": false,
+    "tech_signals": [
+      "Python",
+      "Salesforce",
+      "Gong"
+    ]
+  },
+  {
+    "company": "Qube Research & Technologies",
+    "ats_code": "gh",
+    "ats": "Greenhouse",
+    "domain": "",
+    "jobs": 209,
+    "remote_jobs": 1,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-15",
+    "has_ai": true,
+    "tech_signals": [
+      "PyTorch",
+      "AWS",
+      "Python",
+      "C++"
+    ]
+  },
+  {
+    "company": "Flexport",
+    "ats_code": "gh",
+    "ats": "Greenhouse",
+    "domain": "flexport.com",
+    "jobs": 204,
+    "remote_jobs": 7,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-13",
+    "has_ai": false,
+    "tech_signals": [
+      "Salesforce"
+    ]
+  },
+  {
+    "company": "Scout Motors",
+    "ats_code": "gh",
+    "ats": "Greenhouse",
+    "domain": "",
+    "jobs": 199,
+    "remote_jobs": 2,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-13",
+    "has_ai": false,
+    "tech_signals": [
+      "Databricks"
+    ]
+  },
+  {
+    "company": "Vast",
+    "ats_code": "gh",
+    "ats": "Greenhouse",
+    "domain": "",
+    "jobs": 199,
+    "remote_jobs": 0,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-14",
+    "has_ai": false,
+    "tech_signals": []
+  },
+  {
+    "company": "Veeam Software",
+    "ats_code": "gh",
+    "ats": "Greenhouse",
+    "domain": "veeam.com",
+    "jobs": 198,
+    "remote_jobs": 41,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-13",
+    "has_ai": false,
+    "tech_signals": [
+      "Salesforce"
+    ]
+  },
+  {
+    "company": "Point72",
+    "ats_code": "gh",
+    "ats": "Greenhouse",
+    "domain": "point72.com",
+    "jobs": 198,
+    "remote_jobs": 0,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-12",
+    "has_ai": false,
+    "tech_signals": [
+      "Workday"
+    ]
+  },
+  {
+    "company": "GRVTY",
+    "ats_code": "gh",
+    "ats": "Greenhouse",
+    "domain": "",
+    "jobs": 198,
+    "remote_jobs": 0,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-13",
+    "has_ai": false,
+    "tech_signals": [
+      "AWS",
+      "Docker",
+      "Python"
+    ]
+  },
+  {
+    "company": "Sierra",
+    "ats_code": "ab",
+    "ats": "Ashby",
+    "domain": "sierra.ai",
+    "jobs": 197,
+    "remote_jobs": 22,
+    "max_salary_usd": 520000,
+    "last_posted": "2026-11-11",
+    "has_ai": false,
+    "tech_signals": [
+      "TypeScript",
+      "React",
+      "Salesforce"
+    ]
+  },
+  {
+    "company": "Base Power",
+    "ats_code": "ab",
+    "ats": "Ashby",
+    "domain": "basepowercompany.com",
+    "jobs": 194,
+    "remote_jobs": 1,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-12",
+    "has_ai": false,
+    "tech_signals": [
+      "AWS",
+      "GCP",
+      "Azure",
+      "Kubernetes",
+      "Docker",
+      "Terraform",
+      "Python",
+      "Golang"
+    ]
+  },
+  {
+    "company": "Skydio",
+    "ats_code": "ab",
+    "ats": "Ashby",
+    "domain": "skydio.com",
+    "jobs": 189,
+    "remote_jobs": 138,
+    "max_salary_usd": 240000,
+    "last_posted": "2026-11-12",
+    "has_ai": true,
+    "tech_signals": [
+      "PyTorch",
+      "Python",
+      "C++"
+    ]
+  },
+  {
+    "company": "Ramp",
+    "ats_code": "ab",
+    "ats": "Ashby",
+    "domain": "ramp.com",
+    "jobs": 179,
+    "remote_jobs": 166,
+    "max_salary_usd": 620000,
+    "last_posted": "2026-11-13",
+    "has_ai": false,
+    "tech_signals": [
+      "AWS",
+      "GCP",
+      "Azure",
+      "Terraform",
+      "Looker",
+      "Python",
+      "TypeScript",
+      "React"
+    ]
+  },
+  {
+    "company": "Notion",
+    "ats_code": "ab",
+    "ats": "Ashby",
+    "domain": "notion.so",
+    "jobs": 165,
+    "remote_jobs": 94,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-13",
+    "has_ai": true,
+    "tech_signals": [
+      "OpenAI",
+      "MCP",
+      "TypeScript",
+      "Salesforce",
+      "Figma"
+    ]
+  },
+  {
+    "company": "Lumilens",
+    "ats_code": "ab",
+    "ats": "Ashby",
+    "domain": "lumilens.com",
+    "jobs": 163,
+    "remote_jobs": 3,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-02",
+    "has_ai": false,
+    "tech_signals": [
+      "Python"
+    ]
+  },
+  {
+    "company": "Legion Health",
+    "ats_code": "ab",
+    "ats": "Ashby",
+    "domain": "legionhealth.com",
+    "jobs": 158,
+    "remote_jobs": 146,
+    "max_salary_usd": 500000,
+    "last_posted": "2026-11-13",
+    "has_ai": false,
+    "tech_signals": []
+  },
+  {
+    "company": "Perplexity",
+    "ats_code": "ab",
+    "ats": "Ashby",
+    "domain": "perplexity.ai",
+    "jobs": 141,
+    "remote_jobs": 65,
+    "max_salary_usd": 485000,
+    "last_posted": "2026-11-15",
+    "has_ai": false,
+    "tech_signals": [
+      "AWS",
+      "Docker",
+      "Python",
+      "TypeScript",
+      "Rust",
+      "PostgreSQL",
+      "Stripe"
+    ]
+  },
+  {
+    "company": "Plaid",
+    "ats_code": "ab",
+    "ats": "Ashby",
+    "domain": "plaid.com",
+    "jobs": 141,
+    "remote_jobs": 129,
+    "max_salary_usd": 406800,
+    "last_posted": "2026-11-13",
+    "has_ai": false,
+    "tech_signals": [
+      "Tableau",
+      "Okta"
+    ]
+  },
+  {
+    "company": "Apex Technology Inc",
+    "ats_code": "ab",
+    "ats": "Ashby",
+    "domain": "",
+    "jobs": 138,
+    "remote_jobs": 6,
+    "max_salary_usd": 600000,
+    "last_posted": "2026-11-14",
+    "has_ai": false,
+    "tech_signals": [
+      "Python",
+      "Rust",
+      "C++",
+      "Jira"
+    ]
+  },
+  {
+    "company": "Decagon",
+    "ats_code": "ab",
+    "ats": "Ashby",
+    "domain": "decagon.ai",
+    "jobs": 124,
+    "remote_jobs": 11,
+    "max_salary_usd": 430000,
+    "last_posted": "2026-11-13",
+    "has_ai": false,
+    "tech_signals": [
+      "Python",
+      "Salesforce",
+      "HubSpot"
+    ]
+  },
+  {
+    "company": "ElevenLabs",
+    "ats_code": "ab",
+    "ats": "Ashby",
+    "domain": "elevenlabs.io",
+    "jobs": 124,
+    "remote_jobs": 106,
+    "max_salary_usd": 130000,
+    "last_posted": "2026-11-13",
+    "has_ai": false,
+    "tech_signals": []
+  },
+  {
+    "company": "42Dot",
+    "ats_code": "ab",
+    "ats": "Ashby",
+    "domain": "42dot.ai",
+    "jobs": 108,
+    "remote_jobs": 80,
+    "max_salary_usd": 254000,
+    "last_posted": "2026-11-14",
+    "has_ai": false,
+    "tech_signals": [
+      "AWS",
+      "Azure",
+      "Kubernetes",
+      "Python",
+      "Rust",
+      "C++",
+      "Jira"
+    ]
+  },
+  {
+    "company": "Baseten",
+    "ats_code": "ab",
+    "ats": "Ashby",
+    "domain": "baseten.co",
+    "jobs": 103,
+    "remote_jobs": 100,
+    "max_salary_usd": 400000,
+    "last_posted": "2026-11-16",
+    "has_ai": false,
+    "tech_signals": [
+      "Kubernetes",
+      "Docker",
+      "Terraform",
+      "Grafana",
+      "Prometheus",
+      "Python",
+      "React"
+    ]
+  },
+  {
+    "company": "LangChain",
+    "ats_code": "ab",
+    "ats": "Ashby",
+    "domain": "langchain.com",
+    "jobs": 103,
+    "remote_jobs": 34,
+    "max_salary_usd": 250000,
+    "last_posted": "2026-11-14",
+    "has_ai": true,
+    "tech_signals": [
+      "LangChain",
+      "ClickHouse",
+      "Python",
+      "TypeScript",
+      "React",
+      "PostgreSQL",
+      "Redis",
+      "Workday"
+    ]
+  },
+  {
+    "company": "1X",
+    "ats_code": "ab",
+    "ats": "Ashby",
+    "domain": "",
+    "jobs": 97,
+    "remote_jobs": 0,
+    "max_salary_usd": 350000,
+    "last_posted": "2026-11-12",
+    "has_ai": false,
+    "tech_signals": [
+      "AWS",
+      "Kubernetes",
+      "Terraform",
+      "Python",
+      "C++"
+    ]
+  },
+  {
+    "company": "Lambda",
+    "ats_code": "ab",
+    "ats": "Ashby",
+    "domain": "lambda.ai",
+    "jobs": 95,
+    "remote_jobs": 85,
+    "max_salary_usd": 500000,
+    "last_posted": "2026-11-14",
+    "has_ai": false,
+    "tech_signals": [
+      "AWS",
+      "GCP",
+      "Kubernetes",
+      "Terraform",
+      "Datadog",
+      "Grafana",
+      "Prometheus",
+      "ClickHouse"
+    ]
+  },
+  {
+    "company": "Mercor",
+    "ats_code": "ab",
+    "ats": "Ashby",
+    "domain": "mercor.com",
+    "jobs": 91,
+    "remote_jobs": 1,
+    "max_salary_usd": 600000,
+    "last_posted": "2026-11-14",
+    "has_ai": true,
+    "tech_signals": [
+      "LangChain",
+      "Kubernetes",
+      "Datadog",
+      "Snowflake",
+      "Python",
+      "TypeScript",
+      "React",
+      "Next.js"
+    ]
+  },
+  {
+    "company": "Profound",
+    "ats_code": "ab",
+    "ats": "Ashby",
+    "domain": "profound.com",
+    "jobs": 90,
+    "remote_jobs": 3,
+    "max_salary_usd": 300000,
+    "last_posted": "2026-11-12",
+    "has_ai": false,
+    "tech_signals": [
+      "AWS",
+      "Snowflake",
+      "ClickHouse",
+      "dbt",
+      "Airflow",
+      "Python",
+      "TypeScript",
+      "Rust"
+    ]
+  },
+  {
+    "company": "Antares",
+    "ats_code": "ab",
+    "ats": "Ashby",
+    "domain": "",
+    "jobs": 83,
+    "remote_jobs": 0,
+    "max_salary_usd": 300000,
+    "last_posted": "2026-11-12",
+    "has_ai": false,
+    "tech_signals": [
+      "Python"
+    ]
+  },
+  {
+    "company": "BillionToOne",
+    "ats_code": "ab",
+    "ats": "Ashby",
+    "domain": "billiontoone.com",
+    "jobs": 83,
+    "remote_jobs": 55,
+    "max_salary_usd": 228464,
+    "last_posted": "2026-11-12",
+    "has_ai": false,
+    "tech_signals": []
+  },
+  {
+    "company": "Aurora Operations Inc",
+    "ats_code": "ab",
+    "ats": "Ashby",
+    "domain": "aurora.tech",
+    "jobs": 82,
+    "remote_jobs": 61,
+    "max_salary_usd": 126000,
+    "last_posted": "2026-11-13",
+    "has_ai": false,
+    "tech_signals": [
+      "AWS",
+      "GCP",
+      "Kubernetes",
+      "Golang",
+      "C++"
+    ]
+  },
+  {
+    "company": "1Password",
+    "ats_code": "ab",
+    "ats": "Ashby",
+    "domain": "1password.com",
+    "jobs": 81,
+    "remote_jobs": 80,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-14",
+    "has_ai": false,
+    "tech_signals": []
+  },
+  {
+    "company": "Vanta",
+    "ats_code": "ab",
+    "ats": "Ashby",
+    "domain": "vanta.com",
+    "jobs": 80,
+    "remote_jobs": 76,
+    "max_salary_usd": 513000,
+    "last_posted": "2026-11-13",
+    "has_ai": true,
+    "tech_signals": [
+      "MCP",
+      "TypeScript",
+      "React",
+      "Node.js",
+      "Salesforce",
+      "Gong"
+    ]
+  },
+  {
+    "company": "Lovable",
+    "ats_code": "ab",
+    "ats": "Ashby",
+    "domain": "lovable.dev",
+    "jobs": 79,
+    "remote_jobs": 7,
+    "max_salary_usd": 390500,
+    "last_posted": "2026-11-13",
+    "has_ai": false,
+    "tech_signals": [
+      "AWS",
+      "GCP",
+      "Terraform",
+      "Cloudflare",
+      "Grafana",
+      "Snowflake",
+      "Databricks",
+      "BigQuery"
+    ]
+  },
+  {
+    "company": "Captivation Software",
+    "ats_code": "gh",
+    "ats": "Greenhouse",
+    "domain": "",
+    "jobs": 79,
+    "remote_jobs": 0,
+    "max_salary_usd": 270000,
+    "last_posted": "2026-11-05",
+    "has_ai": true,
+    "tech_signals": [
+      "PyTorch",
+      "TensorFlow",
+      "Hugging Face",
+      "AWS",
+      "Kubernetes",
+      "Docker",
+      "Terraform",
+      "Python"
+    ]
+  },
+  {
+    "company": "GenScript",
+    "ats_code": "gh",
+    "ats": "Greenhouse",
+    "domain": "",
+    "jobs": 79,
+    "remote_jobs": 1,
+    "max_salary_usd": 95000,
+    "last_posted": "2026-11-13",
+    "has_ai": true,
+    "tech_signals": [
+      "LangChain",
+      "Python",
+      "Java"
+    ]
+  },
+  {
+    "company": "Ashby",
+    "ats_code": "ab",
+    "ats": "Ashby",
+    "domain": "",
+    "jobs": 77,
+    "remote_jobs": 77,
+    "max_salary_usd": 407500,
+    "last_posted": "2026-11-15",
+    "has_ai": true,
+    "tech_signals": [
+      "OpenAI",
+      "Snowflake",
+      "Workday"
+    ]
+  },
+  {
+    "company": "Supabase",
+    "ats_code": "ab",
+    "ats": "Ashby",
+    "domain": "supabase.com",
+    "jobs": 77,
+    "remote_jobs": 76,
+    "max_salary_usd": 270000,
+    "last_posted": "2026-11-12",
+    "has_ai": false,
+    "tech_signals": [
+      "Supabase",
+      "React",
+      "Node.js",
+      "PostgreSQL"
+    ]
+  },
+  {
+    "company": "SambaNova",
+    "ats_code": "gh",
+    "ats": "Greenhouse",
+    "domain": "sambanova.ai",
+    "jobs": 75,
+    "remote_jobs": 4,
+    "max_salary_usd": 196800,
+    "last_posted": "2026-11-13",
+    "has_ai": true,
+    "tech_signals": [
+      "PyTorch",
+      "TensorFlow",
+      "CUDA",
+      "vLLM",
+      "AWS",
+      "GCP",
+      "Azure",
+      "Kubernetes"
+    ]
+  },
+  {
+    "company": "JFrog",
+    "ats_code": "gh",
+    "ats": "Greenhouse",
+    "domain": "jfrog.com",
+    "jobs": 75,
+    "remote_jobs": 9,
+    "max_salary_usd": 90000,
+    "last_posted": "2026-11-15",
+    "has_ai": true,
+    "tech_signals": [
+      "LangChain",
+      "AWS",
+      "GCP",
+      "Azure",
+      "Kubernetes",
+      "Tableau",
+      "Python",
+      "TypeScript"
+    ]
+  },
+  {
+    "company": "Faraday Future",
+    "ats_code": "gh",
+    "ats": "Greenhouse",
+    "domain": "",
+    "jobs": 74,
+    "remote_jobs": 0,
+    "max_salary_usd": 100000,
+    "last_posted": "2026-11-10",
+    "has_ai": true,
+    "tech_signals": [
+      "Anthropic",
+      "SAP"
+    ]
+  },
+  {
+    "company": "illumio",
+    "ats_code": "ab",
+    "ats": "Ashby",
+    "domain": "illumio.com",
+    "jobs": 72,
+    "remote_jobs": 25,
+    "max_salary_usd": 1400000,
+    "last_posted": "2026-11-16",
+    "has_ai": false,
+    "tech_signals": [
+      "AWS",
+      "GCP",
+      "Azure",
+      "Kubernetes",
+      "Grafana",
+      "Prometheus",
+      "Java",
+      "PostgreSQL"
+    ]
+  },
+  {
+    "company": "Serval",
+    "ats_code": "ab",
+    "ats": "Ashby",
+    "domain": "serval.com",
+    "jobs": 68,
+    "remote_jobs": 4,
+    "max_salary_usd": 450000,
+    "last_posted": "2026-11-13",
+    "has_ai": false,
+    "tech_signals": [
+      "AWS",
+      "Kubernetes",
+      "Terraform",
+      "TypeScript",
+      "React"
+    ]
+  },
+  {
+    "company": "Overview",
+    "ats_code": "ab",
+    "ats": "Ashby",
+    "domain": "overview.ai",
+    "jobs": 66,
+    "remote_jobs": 51,
+    "max_salary_usd": 190000,
+    "last_posted": "2026-11-13",
+    "has_ai": false,
+    "tech_signals": [
+      "Docker",
+      "Python",
+      "TypeScript",
+      "React",
+      "PostgreSQL",
+      "Playwright"
+    ]
+  },
+  {
+    "company": "Deepgram",
+    "ats_code": "ab",
+    "ats": "Ashby",
+    "domain": "",
+    "jobs": 64,
+    "remote_jobs": 56,
+    "max_salary_usd": 400000,
+    "last_posted": "2026-11-15",
+    "has_ai": false,
+    "tech_signals": [
+      "Cloudflare"
+    ]
+  },
+  {
+    "company": "More Driver Solutions",
+    "ats_code": "rc",
+    "ats": "Recruitee",
+    "domain": "",
+    "jobs": 63,
+    "remote_jobs": 0,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-13",
+    "has_ai": false,
+    "tech_signals": []
+  },
+  {
+    "company": "Cgsfederal",
+    "ats_code": "lv",
+    "ats": "Lever",
+    "domain": "",
+    "jobs": 60,
+    "remote_jobs": 0,
+    "max_salary_usd": 1794000,
+    "last_posted": "2026-08-11",
+    "has_ai": false,
+    "tech_signals": []
+  },
+  {
+    "company": "Thinkahead",
+    "ats_code": "lv",
+    "ats": "Lever",
+    "domain": "ahead.com",
+    "jobs": 60,
+    "remote_jobs": 32,
+    "max_salary_usd": 500000,
+    "last_posted": "2026-11-10",
+    "has_ai": false,
+    "tech_signals": [
+      "Azure"
+    ]
+  },
+  {
+    "company": "Crosscountry Consulting",
+    "ats_code": "lv",
+    "ats": "Lever",
+    "domain": "crosscountry-consulting.com",
+    "jobs": 60,
+    "remote_jobs": 19,
+    "max_salary_usd": 500000,
+    "last_posted": "2026-11-12",
+    "has_ai": false,
+    "tech_signals": []
+  },
+  {
+    "company": "Zoox",
+    "ats_code": "lv",
+    "ats": "Lever",
+    "domain": "zoox.com",
+    "jobs": 60,
+    "remote_jobs": 0,
+    "max_salary_usd": 492000,
+    "last_posted": "2026-11-14",
+    "has_ai": false,
+    "tech_signals": []
+  },
+  {
+    "company": "Crypto Jobs",
+    "ats_code": "lv",
+    "ats": "Lever",
+    "domain": "crypto.com",
+    "jobs": 60,
+    "remote_jobs": 2,
+    "max_salary_usd": 400000,
+    "last_posted": "2026-11-13",
+    "has_ai": false,
+    "tech_signals": [
+      "C++"
+    ]
+  },
+  {
+    "company": "Xcimer",
+    "ats_code": "lv",
+    "ats": "Lever",
+    "domain": "",
+    "jobs": 60,
+    "remote_jobs": 0,
+    "max_salary_usd": 391000,
+    "last_posted": "2026-11-12",
+    "has_ai": false,
+    "tech_signals": []
+  },
+  {
+    "company": "Sambatv",
+    "ats_code": "lv",
+    "ats": "Lever",
+    "domain": "",
+    "jobs": 60,
+    "remote_jobs": 3,
+    "max_salary_usd": 350000,
+    "last_posted": "2026-10-07",
+    "has_ai": true,
+    "tech_signals": [
+      "Anthropic",
+      "Snowflake",
+      "Salesforce",
+      "HubSpot",
+      "Gong"
+    ]
+  },
+  {
+    "company": "Sonar Source",
+    "ats_code": "lv",
+    "ats": "Lever",
+    "domain": "",
+    "jobs": 60,
+    "remote_jobs": 4,
+    "max_salary_usd": 348000,
+    "last_posted": "2026-11-09",
+    "has_ai": false,
+    "tech_signals": [
+      "ServiceNow"
+    ]
+  },
+  {
+    "company": "Pigment",
+    "ats_code": "lv",
+    "ats": "Lever",
+    "domain": "",
+    "jobs": 60,
+    "remote_jobs": 14,
+    "max_salary_usd": 320000,
+    "last_posted": "2026-11-06",
+    "has_ai": true,
+    "tech_signals": [
+      "Anthropic",
+      "Snowflake"
+    ]
+  },
+  {
+    "company": "Hermeus",
+    "ats_code": "lv",
+    "ats": "Lever",
+    "domain": "",
+    "jobs": 60,
+    "remote_jobs": 0,
+    "max_salary_usd": 312000,
+    "last_posted": "2026-11-11",
+    "has_ai": false,
+    "tech_signals": []
+  },
+  {
+    "company": "Distro",
+    "ats_code": "lv",
+    "ats": "Lever",
+    "domain": "virgilhr.com",
+    "jobs": 60,
+    "remote_jobs": 1,
+    "max_salary_usd": 300000,
+    "last_posted": "2026-11-12",
+    "has_ai": false,
+    "tech_signals": [
+      "Salesforce",
+      "HubSpot",
+      "Gong"
+    ]
+  },
+  {
+    "company": "Extremenetworks",
+    "ats_code": "lv",
+    "ats": "Lever",
+    "domain": "extremenetworks.com",
+    "jobs": 60,
+    "remote_jobs": 7,
+    "max_salary_usd": 300000,
+    "last_posted": "2026-10-12",
+    "has_ai": false,
+    "tech_signals": [
+      "Golang",
+      "Java"
+    ]
+  },
+  {
+    "company": "Matchgroup",
+    "ats_code": "lv",
+    "ats": "Lever",
+    "domain": "ustwogames.co.uk",
+    "jobs": 60,
+    "remote_jobs": 0,
+    "max_salary_usd": 300000,
+    "last_posted": "2026-11-14",
+    "has_ai": false,
+    "tech_signals": [
+      "Redis"
+    ]
+  },
+  {
+    "company": "Redhorse Corp",
+    "ats_code": "lv",
+    "ats": "Lever",
+    "domain": "",
+    "jobs": 60,
+    "remote_jobs": 6,
+    "max_salary_usd": 300000,
+    "last_posted": "2026-11-13",
+    "has_ai": false,
+    "tech_signals": [
+      "AWS"
+    ]
+  },
+  {
+    "company": "Cfsenergy",
+    "ats_code": "lv",
+    "ats": "Lever",
+    "domain": "",
+    "jobs": 60,
+    "remote_jobs": 2,
+    "max_salary_usd": 300000,
+    "last_posted": "2026-11-12",
+    "has_ai": false,
+    "tech_signals": []
+  },
+  {
+    "company": "Standtogether",
+    "ats_code": "lv",
+    "ats": "Lever",
+    "domain": "",
+    "jobs": 60,
+    "remote_jobs": 20,
+    "max_salary_usd": 300000,
+    "last_posted": "2026-11-06",
+    "has_ai": false,
+    "tech_signals": []
+  },
+  {
+    "company": "Field Ai",
+    "ats_code": "lv",
+    "ats": "Lever",
+    "domain": "",
+    "jobs": 60,
+    "remote_jobs": 3,
+    "max_salary_usd": 300000,
+    "last_posted": "2026-11-03",
+    "has_ai": false,
+    "tech_signals": []
+  },
+  {
+    "company": "Espace",
+    "ats_code": "lv",
+    "ats": "Lever",
+    "domain": "",
+    "jobs": 60,
+    "remote_jobs": 0,
+    "max_salary_usd": 290000,
+    "last_posted": "2026-11-10",
+    "has_ai": false,
+    "tech_signals": []
+  },
+  {
+    "company": "dun bradstreet",
+    "ats_code": "lv",
+    "ats": "Lever",
+    "domain": "dnb.co.in",
+    "jobs": 60,
+    "remote_jobs": 6,
+    "max_salary_usd": 288000,
+    "last_posted": "2026-11-11",
+    "has_ai": false,
+    "tech_signals": []
+  },
+  {
+    "company": "Loftorbital",
+    "ats_code": "lv",
+    "ats": "Lever",
+    "domain": "",
+    "jobs": 60,
+    "remote_jobs": 2,
+    "max_salary_usd": 275000,
+    "last_posted": "2026-11-13",
+    "has_ai": false,
+    "tech_signals": []
+  },
+  {
+    "company": "Wyetechllc",
+    "ats_code": "lv",
+    "ats": "Lever",
+    "domain": "wyetech.com",
+    "jobs": 60,
+    "remote_jobs": 0,
+    "max_salary_usd": 267321,
+    "last_posted": "2026-09-15",
+    "has_ai": false,
+    "tech_signals": []
+  },
+  {
+    "company": "Anavationllc",
+    "ats_code": "lv",
+    "ats": "Lever",
+    "domain": "anavationllc.com",
+    "jobs": 60,
+    "remote_jobs": 4,
+    "max_salary_usd": 243061,
+    "last_posted": "2026-11-12",
+    "has_ai": false,
+    "tech_signals": [
+      "AWS"
+    ]
+  },
+  {
+    "company": "Pointclickcare",
+    "ats_code": "lv",
+    "ats": "Lever",
+    "domain": "",
+    "jobs": 60,
+    "remote_jobs": 37,
+    "max_salary_usd": 242000,
+    "last_posted": "2026-11-12",
+    "has_ai": true,
+    "tech_signals": [
+      "OpenAI",
+      "Anthropic",
+      "Azure"
+    ]
+  },
+  {
+    "company": "Ion",
+    "ats_code": "lv",
+    "ats": "Lever",
+    "domain": "",
+    "jobs": 60,
+    "remote_jobs": 2,
+    "max_salary_usd": 240000,
+    "last_posted": "2026-11-04",
+    "has_ai": false,
+    "tech_signals": [
+      "Python",
+      "TypeScript",
+      "NetSuite",
+      "SAP",
+      "ServiceNow",
+      "Jira"
+    ]
+  },
+  {
+    "company": "Agile Defense",
+    "ats_code": "lv",
+    "ats": "Lever",
+    "domain": "",
+    "jobs": 60,
+    "remote_jobs": 4,
+    "max_salary_usd": 225000,
+    "last_posted": "2026-11-12",
+    "has_ai": false,
+    "tech_signals": []
+  },
+  {
+    "company": "Brillio 2",
+    "ats_code": "lv",
+    "ats": "Lever",
+    "domain": "brillio.com",
+    "jobs": 60,
+    "remote_jobs": 8,
+    "max_salary_usd": 197600,
+    "last_posted": "2026-11-13",
+    "has_ai": true,
+    "tech_signals": [
+      "Anthropic",
+      "Azure"
+    ]
+  },
+  {
+    "company": "Mimecast",
+    "ats_code": "wd",
+    "ats": "Workday",
+    "domain": "",
+    "jobs": 59,
+    "remote_jobs": 2,
+    "max_salary_usd": 168000,
+    "last_posted": "2026-11-16",
+    "has_ai": true,
+    "tech_signals": [
+      "Anthropic",
+      "Azure",
+      "Salesforce"
+    ]
+  },
+  {
+    "company": "Beghouconsulting",
+    "ats_code": "lv",
+    "ats": "Lever",
+    "domain": "",
+    "jobs": 58,
+    "remote_jobs": 2,
+    "max_salary_usd": 240000,
+    "last_posted": "2026-11-12",
+    "has_ai": true,
+    "tech_signals": [
+      "Anthropic",
+      "MCP",
+      "Snowflake"
+    ]
+  },
+  {
+    "company": "Avathon",
+    "ats_code": "gh",
+    "ats": "Greenhouse",
+    "domain": "avathon.com",
+    "jobs": 56,
+    "remote_jobs": 2,
+    "max_salary_usd": 240000,
+    "last_posted": "2026-11-13",
+    "has_ai": true,
+    "tech_signals": [
+      "PyTorch",
+      "Hugging Face",
+      "AWS",
+      "Databricks",
+      "Python",
+      "Salesforce",
+      "HubSpot"
+    ]
+  },
+  {
+    "company": "Fetch",
+    "ats_code": "gh",
+    "ats": "Greenhouse",
+    "domain": "",
+    "jobs": 56,
+    "remote_jobs": 7,
+    "max_salary_usd": 75000,
+    "last_posted": "2026-11-13",
+    "has_ai": true,
+    "tech_signals": [
+      "Anthropic",
+      "Tableau",
+      "Power BI"
+    ]
+  },
+  {
+    "company": "Tailor",
+    "ats_code": "ab",
+    "ats": "Ashby",
+    "domain": "tailor.tech",
+    "jobs": 54,
+    "remote_jobs": 34,
+    "max_salary_usd": 170000,
+    "last_posted": "2026-11-06",
+    "has_ai": true,
+    "tech_signals": [
+      "OpenAI",
+      "Anthropic",
+      "AWS",
+      "GCP",
+      "Azure",
+      "Kubernetes",
+      "Docker",
+      "Terraform"
+    ]
+  },
+  {
+    "company": "Benchling",
+    "ats_code": "ab",
+    "ats": "Ashby",
+    "domain": "benchling.com",
+    "jobs": 53,
+    "remote_jobs": 50,
+    "max_salary_usd": 366000,
+    "last_posted": "2026-11-15",
+    "has_ai": false,
+    "tech_signals": [
+      "Python"
+    ]
+  },
+  {
+    "company": "Campfire",
+    "ats_code": "ab",
+    "ats": "Ashby",
+    "domain": "campfire.ai",
+    "jobs": 51,
+    "remote_jobs": 4,
+    "max_salary_usd": 350000,
+    "last_posted": "2026-11-10",
+    "has_ai": false,
+    "tech_signals": [
+      "Python",
+      "HubSpot"
+    ]
+  },
+  {
+    "company": "Amplitude",
+    "ats_code": "ab",
+    "ats": "Ashby",
+    "domain": "amplitude.com",
+    "jobs": 48,
+    "remote_jobs": 37,
+    "max_salary_usd": 476000,
+    "last_posted": "2026-11-12",
+    "has_ai": true,
+    "tech_signals": [
+      "MCP",
+      "AWS",
+      "Snowflake",
+      "BigQuery",
+      "dbt",
+      "Looker",
+      "Tableau",
+      "Power BI"
+    ]
+  },
+  {
+    "company": "Gigs",
+    "ats_code": "ab",
+    "ats": "Ashby",
+    "domain": "gigs.com",
+    "jobs": 48,
+    "remote_jobs": 48,
+    "max_salary_usd": 350000,
+    "last_posted": "2026-11-12",
+    "has_ai": false,
+    "tech_signals": [
+      "TypeScript",
+      "React",
+      "Next.js",
+      "Stripe"
+    ]
+  },
+  {
+    "company": "ClickUp",
+    "ats_code": "ab",
+    "ats": "Ashby",
+    "domain": "clickup.com",
+    "jobs": 47,
+    "remote_jobs": 47,
+    "max_salary_usd": 300000,
+    "last_posted": "2026-11-15",
+    "has_ai": false,
+    "tech_signals": [
+      "AWS",
+      "Kubernetes",
+      "Docker",
+      "Kafka",
+      "Python",
+      "TypeScript",
+      "React",
+      "Node.js"
+    ]
+  },
+  {
+    "company": "voize",
+    "ats_code": "ab",
+    "ats": "Ashby",
+    "domain": "voize.de",
+    "jobs": 47,
+    "remote_jobs": 46,
+    "max_salary_usd": 200000,
+    "last_posted": "2026-11-13",
+    "has_ai": false,
+    "tech_signals": [
+      "Docker",
+      "HubSpot"
+    ]
+  },
+  {
+    "company": "KAYAK",
+    "ats_code": "ab",
+    "ats": "Ashby",
+    "domain": "kayak.com",
+    "jobs": 47,
+    "remote_jobs": 35,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-13",
+    "has_ai": false,
+    "tech_signals": [
+      "Docker",
+      "Redshift",
+      "Kafka",
+      "Airflow",
+      "Looker",
+      "Python",
+      "Java",
+      "PostgreSQL"
+    ]
+  },
+  {
+    "company": "Twenty",
+    "ats_code": "ab",
+    "ats": "Ashby",
+    "domain": "twenty.io",
+    "jobs": 46,
+    "remote_jobs": 0,
+    "max_salary_usd": 470000,
+    "last_posted": "2026-11-10",
+    "has_ai": true,
+    "tech_signals": [
+      "Anthropic",
+      "Python",
+      "TypeScript",
+      "Rust",
+      "React"
+    ]
+  },
+  {
+    "company": "Stepful",
+    "ats_code": "ab",
+    "ats": "Ashby",
+    "domain": "stepful.com",
+    "jobs": 46,
+    "remote_jobs": 32,
+    "max_salary_usd": 260000,
+    "last_posted": "2026-11-13",
+    "has_ai": false,
+    "tech_signals": []
+  },
+  {
+    "company": "Rain",
+    "ats_code": "ab",
+    "ats": "Ashby",
+    "domain": "rain.ai",
+    "jobs": 45,
+    "remote_jobs": 13,
+    "max_salary_usd": 450000,
+    "last_posted": "2026-11-13",
+    "has_ai": false,
+    "tech_signals": [
+      "Node.js",
+      "HubSpot"
+    ]
+  },
+  {
+    "company": "Apollo",
+    "ats_code": "ab",
+    "ats": "Ashby",
+    "domain": "",
+    "jobs": 45,
+    "remote_jobs": 2,
+    "max_salary_usd": 150000,
+    "last_posted": "2026-11-13",
+    "has_ai": true,
+    "tech_signals": [
+      "MCP",
+      "Salesforce"
+    ]
+  },
+  {
+    "company": "Reflection AI",
+    "ats_code": "ab",
+    "ats": "Ashby",
+    "domain": "reflection.ai",
+    "jobs": 45,
+    "remote_jobs": 0,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-05",
+    "has_ai": true,
+    "tech_signals": [
+      "MCP",
+      "PyTorch",
+      "vLLM",
+      "Kubernetes",
+      "Python"
+    ]
+  },
+  {
+    "company": "Assured",
+    "ats_code": "ab",
+    "ats": "Ashby",
+    "domain": "assured.com",
+    "jobs": 44,
+    "remote_jobs": 44,
+    "max_salary_usd": 330000,
+    "last_posted": "2026-11-03",
+    "has_ai": false,
+    "tech_signals": [
+      "AWS",
+      "Docker",
+      "Python",
+      "TypeScript",
+      "React",
+      "Node.js",
+      "PostgreSQL",
+      "GraphQL"
+    ]
+  },
+  {
+    "company": "Dash0",
+    "ats_code": "ab",
+    "ats": "Ashby",
+    "domain": "dash0.com",
+    "jobs": 44,
+    "remote_jobs": 31,
+    "max_salary_usd": 320000,
+    "last_posted": "2026-11-05",
+    "has_ai": false,
+    "tech_signals": [
+      "Kubernetes",
+      "Datadog",
+      "Salesforce",
+      "HubSpot"
+    ]
+  },
+  {
+    "company": "Astro Mechanica",
+    "ats_code": "ab",
+    "ats": "Ashby",
+    "domain": "astromecha.co",
+    "jobs": 43,
+    "remote_jobs": 2,
+    "max_salary_usd": 300000,
+    "last_posted": "2026-11-11",
+    "has_ai": false,
+    "tech_signals": [
+      "Python",
+      "Rust",
+      "C++"
+    ]
+  },
+  {
+    "company": "TensorWave",
+    "ats_code": "ab",
+    "ats": "Ashby",
+    "domain": "tensorwave.com",
+    "jobs": 43,
+    "remote_jobs": 17,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-14",
+    "has_ai": false,
+    "tech_signals": [
+      "Kubernetes",
+      "Docker",
+      "Datadog",
+      "Grafana",
+      "Prometheus",
+      "Python",
+      "Golang",
+      "React"
+    ]
+  },
+  {
+    "company": "AfterQuery",
+    "ats_code": "ab",
+    "ats": "Ashby",
+    "domain": "afterquery.com",
+    "jobs": 42,
+    "remote_jobs": 1,
+    "max_salary_usd": 550000,
+    "last_posted": "2026-11-11",
+    "has_ai": true,
+    "tech_signals": [
+      "OpenAI",
+      "Anthropic",
+      "AWS",
+      "GCP",
+      "Kafka",
+      "Python",
+      "Next.js",
+      "Node.js"
+    ]
+  },
+  {
+    "company": "Aerovect",
+    "ats_code": "ab",
+    "ats": "Ashby",
+    "domain": "aerovect.com",
+    "jobs": 42,
+    "remote_jobs": 33,
+    "max_salary_usd": 500000,
+    "last_posted": "2026-11-16",
+    "has_ai": false,
+    "tech_signals": [
+      "CUDA",
+      "AWS",
+      "Kubernetes",
+      "Docker",
+      "Terraform",
+      "Grafana",
+      "Prometheus",
+      "Kafka"
+    ]
+  },
+  {
+    "company": "Astera",
+    "ats_code": "ab",
+    "ats": "Ashby",
+    "domain": "astera.org",
+    "jobs": 42,
+    "remote_jobs": 9,
+    "max_salary_usd": 500000,
+    "last_posted": "2026-11-13",
+    "has_ai": true,
+    "tech_signals": [
+      "PyTorch",
+      "CUDA"
+    ]
+  },
+  {
+    "company": "Kalshi",
+    "ats_code": "ab",
+    "ats": "Ashby",
+    "domain": "kalshi.com",
+    "jobs": 42,
+    "remote_jobs": 3,
+    "max_salary_usd": 300000,
+    "last_posted": "2026-11-13",
+    "has_ai": false,
+    "tech_signals": [
+      "AWS",
+      "GCP",
+      "Azure",
+      "Kubernetes",
+      "Docker",
+      "Terraform",
+      "Datadog",
+      "Snowflake"
+    ]
+  },
+  {
+    "company": "Thatgamecompany",
+    "ats_code": "ab",
+    "ats": "Ashby",
+    "domain": "thatgamecompany.com",
+    "jobs": 41,
+    "remote_jobs": 20,
+    "max_salary_usd": 133000,
+    "last_posted": "2026-11-06",
+    "has_ai": true,
+    "tech_signals": [
+      "OpenAI",
+      "LangChain",
+      "AWS",
+      "GCP",
+      "Kubernetes",
+      "Kafka",
+      "Python",
+      "TypeScript"
+    ]
+  },
+  {
+    "company": "Sardine",
+    "ats_code": "ab",
+    "ats": "Ashby",
+    "domain": "sardine.ai",
+    "jobs": 40,
+    "remote_jobs": 36,
+    "max_salary_usd": 320000,
+    "last_posted": "2026-11-15",
+    "has_ai": false,
+    "tech_signals": [
+      "GCP",
+      "Kubernetes",
+      "Python",
+      "Golang",
+      "Salesforce"
+    ]
+  },
+  {
+    "company": "Framestore",
+    "ats_code": "rc",
+    "ats": "Recruitee",
+    "domain": "",
+    "jobs": 34,
+    "remote_jobs": 9,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-13",
+    "has_ai": false,
+    "tech_signals": [
+      "Redshift"
+    ]
+  },
+  {
+    "company": "Reality Games",
+    "ats_code": "rc",
+    "ats": "Recruitee",
+    "domain": "reality.co",
+    "jobs": 31,
+    "remote_jobs": 2,
+    "max_salary_usd": 0,
+    "last_posted": "2026-07-21",
+    "has_ai": false,
+    "tech_signals": [
+      "Kubernetes"
+    ]
+  },
+  {
+    "company": "HOKALI",
+    "ats_code": "wk",
+    "ats": "Workable",
+    "domain": "hokali.com",
+    "jobs": 24,
+    "remote_jobs": 0,
+    "max_salary_usd": 95000,
+    "last_posted": "2026-11-12",
+    "has_ai": false,
+    "tech_signals": []
+  },
+  {
+    "company": "bunq",
+    "ats_code": "rc",
+    "ats": "Recruitee",
+    "domain": "bunq.com",
+    "jobs": 23,
+    "remote_jobs": 1,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-11",
+    "has_ai": false,
+    "tech_signals": [
+      "Looker",
+      "Okta"
+    ]
+  },
+  {
+    "company": "Atlys",
+    "ats_code": "rc",
+    "ats": "Recruitee",
+    "domain": "atlys.com",
+    "jobs": 23,
+    "remote_jobs": 0,
+    "max_salary_usd": 0,
+    "last_posted": "2026-07-20",
+    "has_ai": false,
+    "tech_signals": [
+      "React"
+    ]
+  },
+  {
+    "company": "Chaos",
+    "ats_code": "rc",
+    "ats": "Recruitee",
+    "domain": "chaos.com",
+    "jobs": 16,
+    "remote_jobs": 12,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-13",
+    "has_ai": false,
+    "tech_signals": [
+      "TypeScript",
+      "React",
+      "Next.js",
+      "PostgreSQL",
+      "Salesforce",
+      "HubSpot",
+      "NetSuite"
+    ]
+  },
+  {
+    "company": "Gain",
+    "ats_code": "rc",
+    "ats": "Recruitee",
+    "domain": "gain.pro",
+    "jobs": 16,
+    "remote_jobs": 0,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-10",
+    "has_ai": false,
+    "tech_signals": []
+  },
+  {
+    "company": "Grayce",
+    "ats_code": "wk",
+    "ats": "Workable",
+    "domain": "",
+    "jobs": 12,
+    "remote_jobs": 0,
+    "max_salary_usd": 0,
+    "last_posted": "2026-10-28",
+    "has_ai": false,
+    "tech_signals": [
+      "ServiceNow"
+    ]
+  },
+  {
+    "company": "11 bit studios",
+    "ats_code": "rc",
+    "ats": "Recruitee",
+    "domain": "11bitstudios.com",
+    "jobs": 9,
+    "remote_jobs": 1,
+    "max_salary_usd": 0,
+    "last_posted": "2026-11-09",
+    "has_ai": true,
+    "tech_signals": [
+      "MCP",
+      "Python",
+      "C++"
+    ]
+  }
+]

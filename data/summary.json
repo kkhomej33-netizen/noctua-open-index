@@ -1,0 +1,5098 @@
+{
+  "generated_at_utc": "2026-12-29T18:07:32Z",
+  "snapshot_latest_date": "2026-11-16",
+  "license": "CC BY 4.0 (Data Insights & Aggregated Tables)",
+  "commerce": {
+    "total_stores": 68113,
+    "shopify_stores": 53259,
+    "shopify_pct": 78.19,
+    "woocommerce_stores": 14854,
+    "woocommerce_pct": 21.81,
+    "stores_with_apps": 24948,
+    "stores_with_apps_pct": 36.63,
+    "stores_with_email": 11263,
+    "stores_with_email_pct": 16.54,
+    "shopify_email_pct": 9.99,
+    "woocommerce_email_pct": 40.01,
+    "shopify_avg_apps": 0.87,
+    "woocommerce_avg_apps": 3.23,
+    "shopify_median_usd_price": 35.99,
+    "shopify_usd_price_sample_n": 2433,
+    "known_country_stores": 32862,
+    "unknown_country_stores": 35251,
+    "unique_countries": 150,
+    "unique_apps_normalized": 120,
+    "stores_with_theme": 14486,
+    "countries": [
+      {
+        "code": "US",
+        "name": "United States",
+        "total": 10222,
+        "share_of_known_pct": 31.11,
+        "share_of_all_pct": 15.01,
+        "shopify": 5819,
+        "woocommerce": 4403,
+        "shopify_share_pct": 56.9,
+        "email_pct": 33.0
+      },
+      {
+        "code": "GB",
+        "name": "United Kingdom",
+        "total": 4664,
+        "share_of_known_pct": 14.19,
+        "share_of_all_pct": 6.85,
+        "shopify": 3364,
+        "woocommerce": 1300,
+        "shopify_share_pct": 72.1,
+        "email_pct": 22.4
+      },
+      {
+        "code": "AU",
+        "name": "Australia",
+        "total": 2150,
+        "share_of_known_pct": 6.54,
+        "share_of_all_pct": 3.16,
+        "shopify": 1752,
+        "woocommerce": 398,
+        "shopify_share_pct": 81.5,
+        "email_pct": 23.3
+      },
+      {
+        "code": "DE",
+        "name": "Germany",
+        "total": 2054,
+        "share_of_known_pct": 6.25,
+        "share_of_all_pct": 3.02,
+        "shopify": 1665,
+        "woocommerce": 389,
+        "shopify_share_pct": 81.1,
+        "email_pct": 14.0
+      },
+      {
+        "code": "FR",
+        "name": "France",
+        "total": 1469,
+        "share_of_known_pct": 4.47,
+        "share_of_all_pct": 2.16,
+        "shopify": 861,
+        "woocommerce": 608,
+        "shopify_share_pct": 58.6,
+        "email_pct": 16.5
+      },
+      {
+        "code": "IN",
+        "name": "India",
+        "total": 1431,
+        "share_of_known_pct": 4.35,
+        "share_of_all_pct": 2.1,
+        "shopify": 866,
+        "woocommerce": 565,
+        "shopify_share_pct": 60.5,
+        "email_pct": 48.4
+      },
+      {
+        "code": "CA",
+        "name": "Canada",
+        "total": 1381,
+        "share_of_known_pct": 4.2,
+        "share_of_all_pct": 2.03,
+        "shopify": 1090,
+        "woocommerce": 291,
+        "shopify_share_pct": 78.9,
+        "email_pct": 26.6
+      },
+      {
+        "code": "IT",
+        "name": "Italy",
+        "total": 919,
+        "share_of_known_pct": 2.8,
+        "share_of_all_pct": 1.35,
+        "shopify": 430,
+        "woocommerce": 489,
+        "shopify_share_pct": 46.8,
+        "email_pct": 31.9
+      },
+      {
+        "code": "NL",
+        "name": "Netherlands",
+        "total": 846,
+        "share_of_known_pct": 2.57,
+        "share_of_all_pct": 1.24,
+        "shopify": 541,
+        "woocommerce": 305,
+        "shopify_share_pct": 63.9,
+        "email_pct": 22.7
+      },
+      {
+        "code": "ES",
+        "name": "Spain",
+        "total": 619,
+        "share_of_known_pct": 1.88,
+        "share_of_all_pct": 0.91,
+        "shopify": 274,
+        "woocommerce": 345,
+        "shopify_share_pct": 44.3,
+        "email_pct": 31.8
+      },
+      {
+        "code": "DK",
+        "name": "Denmark",
+        "total": 442,
+        "share_of_known_pct": 1.35,
+        "share_of_all_pct": 0.65,
+        "shopify": 340,
+        "woocommerce": 102,
+        "shopify_share_pct": 76.9,
+        "email_pct": 19.5
+      },
+      {
+        "code": "SG",
+        "name": "Singapore",
+        "total": 438,
+        "share_of_known_pct": 1.33,
+        "share_of_all_pct": 0.64,
+        "shopify": 369,
+        "woocommerce": 69,
+        "shopify_share_pct": 84.2,
+        "email_pct": 16.0
+      },
+      {
+        "code": "NZ",
+        "name": "New Zealand",
+        "total": 381,
+        "share_of_known_pct": 1.16,
+        "share_of_all_pct": 0.56,
+        "shopify": 313,
+        "woocommerce": 68,
+        "shopify_share_pct": 82.2,
+        "email_pct": 20.2
+      },
+      {
+        "code": "SE",
+        "name": "Sweden",
+        "total": 367,
+        "share_of_known_pct": 1.12,
+        "share_of_all_pct": 0.54,
+        "shopify": 243,
+        "woocommerce": 124,
+        "shopify_share_pct": 66.2,
+        "email_pct": 22.6
+      },
+      {
+        "code": "JP",
+        "name": "Japan",
+        "total": 363,
+        "share_of_known_pct": 1.1,
+        "share_of_all_pct": 0.53,
+        "shopify": 338,
+        "woocommerce": 25,
+        "shopify_share_pct": 93.1,
+        "email_pct": 22.3
+      },
+      {
+        "code": "EU",
+        "name": "EU",
+        "total": 350,
+        "share_of_known_pct": 1.07,
+        "share_of_all_pct": 0.51,
+        "shopify": 294,
+        "woocommerce": 56,
+        "shopify_share_pct": 84.0,
+        "email_pct": 3.7
+      },
+      {
+        "code": "ZA",
+        "name": "South Africa",
+        "total": 287,
+        "share_of_known_pct": 0.87,
+        "share_of_all_pct": 0.42,
+        "shopify": 183,
+        "woocommerce": 104,
+        "shopify_share_pct": 63.8,
+        "email_pct": 30.7
+      },
+      {
+        "code": "BR",
+        "name": "Brazil",
+        "total": 275,
+        "share_of_known_pct": 0.84,
+        "share_of_all_pct": 0.4,
+        "shopify": 127,
+        "woocommerce": 148,
+        "shopify_share_pct": 46.2,
+        "email_pct": 26.9
+      },
+      {
+        "code": "CH",
+        "name": "Switzerland",
+        "total": 257,
+        "share_of_known_pct": 0.78,
+        "share_of_all_pct": 0.38,
+        "shopify": 179,
+        "woocommerce": 78,
+        "shopify_share_pct": 69.6,
+        "email_pct": 24.1
+      },
+      {
+        "code": "PL",
+        "name": "Poland",
+        "total": 235,
+        "share_of_known_pct": 0.72,
+        "share_of_all_pct": 0.35,
+        "shopify": 96,
+        "woocommerce": 139,
+        "shopify_share_pct": 40.9,
+        "email_pct": 26.0
+      },
+      {
+        "code": "MX",
+        "name": "Mexico",
+        "total": 213,
+        "share_of_known_pct": 0.65,
+        "share_of_all_pct": 0.31,
+        "shopify": 143,
+        "woocommerce": 70,
+        "shopify_share_pct": 67.1,
+        "email_pct": 30.5
+      },
+      {
+        "code": "IE",
+        "name": "Ireland",
+        "total": 191,
+        "share_of_known_pct": 0.58,
+        "share_of_all_pct": 0.28,
+        "shopify": 112,
+        "woocommerce": 79,
+        "shopify_share_pct": 58.6,
+        "email_pct": 28.3
+      },
+      {
+        "code": "NO",
+        "name": "Norway",
+        "total": 185,
+        "share_of_known_pct": 0.56,
+        "share_of_all_pct": 0.27,
+        "shopify": 124,
+        "woocommerce": 61,
+        "shopify_share_pct": 67.0,
+        "email_pct": 17.8
+      },
+      {
+        "code": "AE",
+        "name": "United Arab Emirates",
+        "total": 176,
+        "share_of_known_pct": 0.54,
+        "share_of_all_pct": 0.26,
+        "shopify": 122,
+        "woocommerce": 54,
+        "shopify_share_pct": 69.3,
+        "email_pct": 36.9
+      },
+      {
+        "code": "FI",
+        "name": "Finland",
+        "total": 169,
+        "share_of_known_pct": 0.51,
+        "share_of_all_pct": 0.25,
+        "shopify": 88,
+        "woocommerce": 81,
+        "shopify_share_pct": 52.1,
+        "email_pct": 22.5
+      },
+      {
+        "code": "BE",
+        "name": "Belgium",
+        "total": 155,
+        "share_of_known_pct": 0.47,
+        "share_of_all_pct": 0.23,
+        "shopify": 96,
+        "woocommerce": 59,
+        "shopify_share_pct": 61.9,
+        "email_pct": 21.3
+      },
+      {
+        "code": "AT",
+        "name": "Austria",
+        "total": 154,
+        "share_of_known_pct": 0.47,
+        "share_of_all_pct": 0.23,
+        "shopify": 92,
+        "woocommerce": 62,
+        "shopify_share_pct": 59.7,
+        "email_pct": 26.6
+      },
+      {
+        "code": "HK",
+        "name": "Hong Kong",
+        "total": 147,
+        "share_of_known_pct": 0.45,
+        "share_of_all_pct": 0.22,
+        "shopify": 133,
+        "woocommerce": 14,
+        "shopify_share_pct": 90.5,
+        "email_pct": 22.4
+      },
+      {
+        "code": "PT",
+        "name": "Portugal",
+        "total": 140,
+        "share_of_known_pct": 0.43,
+        "share_of_all_pct": 0.21,
+        "shopify": 69,
+        "woocommerce": 71,
+        "shopify_share_pct": 49.3,
+        "email_pct": 36.4
+      },
+      {
+        "code": "IL",
+        "name": "Israel",
+        "total": 129,
+        "share_of_known_pct": 0.39,
+        "share_of_all_pct": 0.19,
+        "shopify": 45,
+        "woocommerce": 84,
+        "shopify_share_pct": 34.9,
+        "email_pct": 29.5
+      },
+      {
+        "code": "CN",
+        "name": "China",
+        "total": 124,
+        "share_of_known_pct": 0.38,
+        "share_of_all_pct": 0.18,
+        "shopify": 88,
+        "woocommerce": 36,
+        "shopify_share_pct": 71.0,
+        "email_pct": 54.8
+      },
+      {
+        "code": "ID",
+        "name": "Indonesia",
+        "total": 114,
+        "share_of_known_pct": 0.35,
+        "share_of_all_pct": 0.17,
+        "shopify": 83,
+        "woocommerce": 31,
+        "shopify_share_pct": 72.8,
+        "email_pct": 7.9
+      },
+      {
+        "code": "MY",
+        "name": "Malaysia",
+        "total": 103,
+        "share_of_known_pct": 0.31,
+        "share_of_all_pct": 0.15,
+        "shopify": 91,
+        "woocommerce": 12,
+        "shopify_share_pct": 88.3,
+        "email_pct": 9.7
+      },
+      {
+        "code": "EE",
+        "name": "Estonia",
+        "total": 101,
+        "share_of_known_pct": 0.31,
+        "share_of_all_pct": 0.15,
+        "shopify": 14,
+        "woocommerce": 87,
+        "shopify_share_pct": 13.9,
+        "email_pct": 51.5
+      },
+      {
+        "code": "CZ",
+        "name": "Czechia",
+        "total": 100,
+        "share_of_known_pct": 0.3,
+        "share_of_all_pct": 0.15,
+        "shopify": 59,
+        "woocommerce": 41,
+        "shopify_share_pct": 59.0,
+        "email_pct": 13.0
+      },
+      {
+        "code": "RO",
+        "name": "Romania",
+        "total": 84,
+        "share_of_known_pct": 0.26,
+        "share_of_all_pct": 0.12,
+        "shopify": 39,
+        "woocommerce": 45,
+        "shopify_share_pct": 46.4,
+        "email_pct": 14.3
+      },
+      {
+        "code": "PH",
+        "name": "Philippines",
+        "total": 79,
+        "share_of_known_pct": 0.24,
+        "share_of_all_pct": 0.12,
+        "shopify": 71,
+        "woocommerce": 8,
+        "shopify_share_pct": 89.9,
+        "email_pct": 8.9
+      },
+      {
+        "code": "GR",
+        "name": "Greece",
+        "total": 75,
+        "share_of_known_pct": 0.23,
+        "share_of_all_pct": 0.11,
+        "shopify": 20,
+        "woocommerce": 55,
+        "shopify_share_pct": 26.7,
+        "email_pct": 36.0
+      },
+      {
+        "code": "IR",
+        "name": "IR",
+        "total": 75,
+        "share_of_known_pct": 0.23,
+        "share_of_all_pct": 0.11,
+        "shopify": 1,
+        "woocommerce": 74,
+        "shopify_share_pct": 1.3,
+        "email_pct": 13.3
+      },
+      {
+        "code": "RU",
+        "name": "RU",
+        "total": 74,
+        "share_of_known_pct": 0.23,
+        "share_of_all_pct": 0.11,
+        "shopify": 4,
+        "woocommerce": 70,
+        "shopify_share_pct": 5.4,
+        "email_pct": 28.4
+      },
+      {
+        "code": "TW",
+        "name": "Taiwan",
+        "total": 70,
+        "share_of_known_pct": 0.21,
+        "share_of_all_pct": 0.1,
+        "shopify": 43,
+        "woocommerce": 27,
+        "shopify_share_pct": 61.4,
+        "email_pct": 11.4
+      },
+      {
+        "code": "PK",
+        "name": "Pakistan",
+        "total": 65,
+        "share_of_known_pct": 0.2,
+        "share_of_all_pct": 0.1,
+        "shopify": 54,
+        "woocommerce": 11,
+        "shopify_share_pct": 83.1,
+        "email_pct": 23.1
+      },
+      {
+        "code": "HU",
+        "name": "Hungary",
+        "total": 64,
+        "share_of_known_pct": 0.19,
+        "share_of_all_pct": 0.09,
+        "shopify": 20,
+        "woocommerce": 44,
+        "shopify_share_pct": 31.2,
+        "email_pct": 29.7
+      },
+      {
+        "code": "CL",
+        "name": "Chile",
+        "total": 62,
+        "share_of_known_pct": 0.19,
+        "share_of_all_pct": 0.09,
+        "shopify": 43,
+        "woocommerce": 19,
+        "shopify_share_pct": 69.4,
+        "email_pct": 16.1
+      },
+      {
+        "code": "TR",
+        "name": "Turkey",
+        "total": 48,
+        "share_of_known_pct": 0.15,
+        "share_of_all_pct": 0.07,
+        "shopify": 27,
+        "woocommerce": 21,
+        "shopify_share_pct": 56.2,
+        "email_pct": 25.0
+      },
+      {
+        "code": "VN",
+        "name": "Vietnam",
+        "total": 46,
+        "share_of_known_pct": 0.14,
+        "share_of_all_pct": 0.07,
+        "shopify": 17,
+        "woocommerce": 29,
+        "shopify_share_pct": 37.0,
+        "email_pct": 10.9
+      },
+      {
+        "code": "SI",
+        "name": "Slovenia",
+        "total": 41,
+        "share_of_known_pct": 0.12,
+        "share_of_all_pct": 0.06,
+        "shopify": 12,
+        "woocommerce": 29,
+        "shopify_share_pct": 29.3,
+        "email_pct": 41.5
+      },
+      {
+        "code": "BG",
+        "name": "Bulgaria",
+        "total": 40,
+        "share_of_known_pct": 0.12,
+        "share_of_all_pct": 0.06,
+        "shopify": 20,
+        "woocommerce": 20,
+        "shopify_share_pct": 50.0,
+        "email_pct": 15.0
+      },
+      {
+        "code": "LT",
+        "name": "Lithuania",
+        "total": 38,
+        "share_of_known_pct": 0.12,
+        "share_of_all_pct": 0.06,
+        "shopify": 15,
+        "woocommerce": 23,
+        "shopify_share_pct": 39.5,
+        "email_pct": 26.3
+      },
+      {
+        "code": "SK",
+        "name": "Slovakia",
+        "total": 37,
+        "share_of_known_pct": 0.11,
+        "share_of_all_pct": 0.05,
+        "shopify": 20,
+        "woocommerce": 17,
+        "shopify_share_pct": 54.1,
+        "email_pct": 16.2
+      },
+      {
+        "code": "KR",
+        "name": "South Korea",
+        "total": 34,
+        "share_of_known_pct": 0.1,
+        "share_of_all_pct": 0.05,
+        "shopify": 21,
+        "woocommerce": 13,
+        "shopify_share_pct": 61.8,
+        "email_pct": 11.8
+      },
+      {
+        "code": "IS",
+        "name": "IS",
+        "total": 34,
+        "share_of_known_pct": 0.1,
+        "share_of_all_pct": 0.05,
+        "shopify": 14,
+        "woocommerce": 20,
+        "shopify_share_pct": 41.2,
+        "email_pct": 29.4
+      },
+      {
+        "code": "RS",
+        "name": "RS",
+        "total": 31,
+        "share_of_known_pct": 0.09,
+        "share_of_all_pct": 0.05,
+        "shopify": 6,
+        "woocommerce": 25,
+        "shopify_share_pct": 19.4,
+        "email_pct": 16.1
+      },
+      {
+        "code": "TH",
+        "name": "Thailand",
+        "total": 30,
+        "share_of_known_pct": 0.09,
+        "share_of_all_pct": 0.04,
+        "shopify": 22,
+        "woocommerce": 8,
+        "shopify_share_pct": 73.3,
+        "email_pct": 13.3
+      },
+      {
+        "code": "HR",
+        "name": "Croatia",
+        "total": 27,
+        "share_of_known_pct": 0.08,
+        "share_of_all_pct": 0.04,
+        "shopify": 13,
+        "woocommerce": 14,
+        "shopify_share_pct": 48.1,
+        "email_pct": 14.8
+      },
+      {
+        "code": "UA",
+        "name": "Ukraine",
+        "total": 24,
+        "share_of_known_pct": 0.07,
+        "share_of_all_pct": 0.04,
+        "shopify": 11,
+        "woocommerce": 13,
+        "shopify_share_pct": 45.8,
+        "email_pct": 33.3
+      },
+      {
+        "code": "CO",
+        "name": "Colombia",
+        "total": 23,
+        "share_of_known_pct": 0.07,
+        "share_of_all_pct": 0.03,
+        "shopify": 19,
+        "woocommerce": 4,
+        "shopify_share_pct": 82.6,
+        "email_pct": 34.8
+      },
+      {
+        "code": "AR",
+        "name": "Argentina",
+        "total": 22,
+        "share_of_known_pct": 0.07,
+        "share_of_all_pct": 0.03,
+        "shopify": 6,
+        "woocommerce": 16,
+        "shopify_share_pct": 27.3,
+        "email_pct": 27.3
+      },
+      {
+        "code": "LV",
+        "name": "Latvia",
+        "total": 22,
+        "share_of_known_pct": 0.07,
+        "share_of_all_pct": 0.03,
+        "shopify": 13,
+        "woocommerce": 9,
+        "shopify_share_pct": 59.1,
+        "email_pct": 40.9
+      },
+      {
+        "code": "SA",
+        "name": "Saudi Arabia",
+        "total": 20,
+        "share_of_known_pct": 0.06,
+        "share_of_all_pct": 0.03,
+        "shopify": 17,
+        "woocommerce": 3,
+        "shopify_share_pct": 85.0,
+        "email_pct": 20.0
+      },
+      {
+        "code": "NG",
+        "name": "Nigeria",
+        "total": 18,
+        "share_of_known_pct": 0.05,
+        "share_of_all_pct": 0.03,
+        "shopify": 8,
+        "woocommerce": 10,
+        "shopify_share_pct": 44.4,
+        "email_pct": 22.2
+      },
+      {
+        "code": "PE",
+        "name": "PE",
+        "total": 17,
+        "share_of_known_pct": 0.05,
+        "share_of_all_pct": 0.02,
+        "shopify": 10,
+        "woocommerce": 7,
+        "shopify_share_pct": 58.8,
+        "email_pct": 11.8
+      },
+      {
+        "code": "KW",
+        "name": "KW",
+        "total": 17,
+        "share_of_known_pct": 0.05,
+        "share_of_all_pct": 0.02,
+        "shopify": 17,
+        "woocommerce": 0,
+        "shopify_share_pct": 100.0,
+        "email_pct": 17.6
+      },
+      {
+        "code": "GG",
+        "name": "GG",
+        "total": 15,
+        "share_of_known_pct": 0.05,
+        "share_of_all_pct": 0.02,
+        "shopify": 15,
+        "woocommerce": 0,
+        "shopify_share_pct": 100.0,
+        "email_pct": 6.7
+      },
+      {
+        "code": "EG",
+        "name": "EG",
+        "total": 14,
+        "share_of_known_pct": 0.04,
+        "share_of_all_pct": 0.02,
+        "shopify": 14,
+        "woocommerce": 0,
+        "shopify_share_pct": 100.0,
+        "email_pct": 35.7
+      },
+      {
+        "code": "MA",
+        "name": "MA",
+        "total": 12,
+        "share_of_known_pct": 0.04,
+        "share_of_all_pct": 0.02,
+        "shopify": 8,
+        "woocommerce": 4,
+        "shopify_share_pct": 66.7,
+        "email_pct": 8.3
+      },
+      {
+        "code": "BY",
+        "name": "BY",
+        "total": 12,
+        "share_of_known_pct": 0.04,
+        "share_of_all_pct": 0.02,
+        "shopify": 0,
+        "woocommerce": 12,
+        "shopify_share_pct": 0.0,
+        "email_pct": 33.3
+      },
+      {
+        "code": "QA",
+        "name": "QA",
+        "total": 11,
+        "share_of_known_pct": 0.03,
+        "share_of_all_pct": 0.02,
+        "shopify": 11,
+        "woocommerce": 0,
+        "shopify_share_pct": 100.0,
+        "email_pct": 0.0
+      },
+      {
+        "code": "KE",
+        "name": "KE",
+        "total": 11,
+        "share_of_known_pct": 0.03,
+        "share_of_all_pct": 0.02,
+        "shopify": 4,
+        "woocommerce": 7,
+        "shopify_share_pct": 36.4,
+        "email_pct": 27.3
+      },
+      {
+        "code": "CY",
+        "name": "CY",
+        "total": 10,
+        "share_of_known_pct": 0.03,
+        "share_of_all_pct": 0.01,
+        "shopify": 7,
+        "woocommerce": 3,
+        "shopify_share_pct": 70.0,
+        "email_pct": 30.0
+      },
+      {
+        "code": "EC",
+        "name": "EC",
+        "total": 9,
+        "share_of_known_pct": 0.03,
+        "share_of_all_pct": 0.01,
+        "shopify": 2,
+        "woocommerce": 7,
+        "shopify_share_pct": 22.2,
+        "email_pct": 22.2
+      },
+      {
+        "code": "MT",
+        "name": "MT",
+        "total": 9,
+        "share_of_known_pct": 0.03,
+        "share_of_all_pct": 0.01,
+        "shopify": 6,
+        "woocommerce": 3,
+        "shopify_share_pct": 66.7,
+        "email_pct": 44.4
+      },
+      {
+        "code": "LK",
+        "name": "LK",
+        "total": 8,
+        "share_of_known_pct": 0.02,
+        "share_of_all_pct": 0.01,
+        "shopify": 1,
+        "woocommerce": 7,
+        "shopify_share_pct": 12.5,
+        "email_pct": 12.5
+      },
+      {
+        "code": "UY",
+        "name": "UY",
+        "total": 7,
+        "share_of_known_pct": 0.02,
+        "share_of_all_pct": 0.01,
+        "shopify": 4,
+        "woocommerce": 3,
+        "shopify_share_pct": 57.1,
+        "email_pct": 0.0
+      },
+      {
+        "code": "BM",
+        "name": "BM",
+        "total": 7,
+        "share_of_known_pct": 0.02,
+        "share_of_all_pct": 0.01,
+        "shopify": 6,
+        "woocommerce": 1,
+        "shopify_share_pct": 85.7,
+        "email_pct": 0.0
+      },
+      {
+        "code": "LA",
+        "name": "LA",
+        "total": 6,
+        "share_of_known_pct": 0.02,
+        "share_of_all_pct": 0.01,
+        "shopify": 5,
+        "woocommerce": 1,
+        "shopify_share_pct": 83.3,
+        "email_pct": 0.0
+      },
+      {
+        "code": "BH",
+        "name": "BH",
+        "total": 6,
+        "share_of_known_pct": 0.02,
+        "share_of_all_pct": 0.01,
+        "shopify": 5,
+        "woocommerce": 1,
+        "shopify_share_pct": 83.3,
+        "email_pct": 50.0
+      },
+      {
+        "code": "LU",
+        "name": "LU",
+        "total": 6,
+        "share_of_known_pct": 0.02,
+        "share_of_all_pct": 0.01,
+        "shopify": 3,
+        "woocommerce": 3,
+        "shopify_share_pct": 50.0,
+        "email_pct": 33.3
+      },
+      {
+        "code": "DO",
+        "name": "DO",
+        "total": 6,
+        "share_of_known_pct": 0.02,
+        "share_of_all_pct": 0.01,
+        "shopify": 4,
+        "woocommerce": 2,
+        "shopify_share_pct": 66.7,
+        "email_pct": 16.7
+      },
+      {
+        "code": "CR",
+        "name": "CR",
+        "total": 5,
+        "share_of_known_pct": 0.02,
+        "share_of_all_pct": 0.01,
+        "shopify": 1,
+        "woocommerce": 4,
+        "shopify_share_pct": 20.0,
+        "email_pct": 20.0
+      },
+      {
+        "code": "OM",
+        "name": "OM",
+        "total": 5,
+        "share_of_known_pct": 0.02,
+        "share_of_all_pct": 0.01,
+        "shopify": 4,
+        "woocommerce": 1,
+        "shopify_share_pct": 80.0,
+        "email_pct": 0.0
+      },
+      {
+        "code": "KZ",
+        "name": "KZ",
+        "total": 5,
+        "share_of_known_pct": 0.02,
+        "share_of_all_pct": 0.01,
+        "shopify": 3,
+        "woocommerce": 2,
+        "shopify_share_pct": 60.0,
+        "email_pct": 20.0
+      },
+      {
+        "code": "MU",
+        "name": "MU",
+        "total": 5,
+        "share_of_known_pct": 0.02,
+        "share_of_all_pct": 0.01,
+        "shopify": 4,
+        "woocommerce": 1,
+        "shopify_share_pct": 80.0,
+        "email_pct": 0.0
+      },
+      {
+        "code": "LB",
+        "name": "LB",
+        "total": 5,
+        "share_of_known_pct": 0.02,
+        "share_of_all_pct": 0.01,
+        "shopify": 5,
+        "woocommerce": 0,
+        "shopify_share_pct": 100.0,
+        "email_pct": 40.0
+      },
+      {
+        "code": "GE",
+        "name": "GE",
+        "total": 5,
+        "share_of_known_pct": 0.02,
+        "share_of_all_pct": 0.01,
+        "shopify": 1,
+        "woocommerce": 4,
+        "shopify_share_pct": 20.0,
+        "email_pct": 0.0
+      },
+      {
+        "code": "AM",
+        "name": "AM",
+        "total": 5,
+        "share_of_known_pct": 0.02,
+        "share_of_all_pct": 0.01,
+        "shopify": 0,
+        "woocommerce": 5,
+        "shopify_share_pct": 0.0,
+        "email_pct": 20.0
+      },
+      {
+        "code": "JO",
+        "name": "JO",
+        "total": 4,
+        "share_of_known_pct": 0.01,
+        "share_of_all_pct": 0.01,
+        "shopify": 3,
+        "woocommerce": 1,
+        "shopify_share_pct": 75.0,
+        "email_pct": 0.0
+      },
+      {
+        "code": "MK",
+        "name": "MK",
+        "total": 4,
+        "share_of_known_pct": 0.01,
+        "share_of_all_pct": 0.01,
+        "shopify": 2,
+        "woocommerce": 2,
+        "shopify_share_pct": 50.0,
+        "email_pct": 0.0
+      },
+      {
+        "code": "PA",
+        "name": "PA",
+        "total": 4,
+        "share_of_known_pct": 0.01,
+        "share_of_all_pct": 0.01,
+        "shopify": 4,
+        "woocommerce": 0,
+        "shopify_share_pct": 100.0,
+        "email_pct": 100.0
+      },
+      {
+        "code": "DZ",
+        "name": "DZ",
+        "total": 3,
+        "share_of_known_pct": 0.01,
+        "share_of_all_pct": 0.0,
+        "shopify": 2,
+        "woocommerce": 1,
+        "shopify_share_pct": 66.7,
+        "email_pct": 0.0
+      },
+      {
+        "code": "PY",
+        "name": "PY",
+        "total": 3,
+        "share_of_known_pct": 0.01,
+        "share_of_all_pct": 0.0,
+        "shopify": 2,
+        "woocommerce": 1,
+        "shopify_share_pct": 66.7,
+        "email_pct": 33.3
+      },
+      {
+        "code": "NP",
+        "name": "NP",
+        "total": 3,
+        "share_of_known_pct": 0.01,
+        "share_of_all_pct": 0.0,
+        "shopify": 1,
+        "woocommerce": 2,
+        "shopify_share_pct": 33.3,
+        "email_pct": 33.3
+      },
+      {
+        "code": "RW",
+        "name": "RW",
+        "total": 3,
+        "share_of_known_pct": 0.01,
+        "share_of_all_pct": 0.0,
+        "shopify": 0,
+        "woocommerce": 3,
+        "shopify_share_pct": 0.0,
+        "email_pct": 0.0
+      },
+      {
+        "code": "WS",
+        "name": "WS",
+        "total": 3,
+        "share_of_known_pct": 0.01,
+        "share_of_all_pct": 0.0,
+        "shopify": 1,
+        "woocommerce": 2,
+        "shopify_share_pct": 33.3,
+        "email_pct": 100.0
+      },
+      {
+        "code": "TT",
+        "name": "TT",
+        "total": 3,
+        "share_of_known_pct": 0.01,
+        "share_of_all_pct": 0.0,
+        "shopify": 2,
+        "woocommerce": 1,
+        "shopify_share_pct": 66.7,
+        "email_pct": 66.7
+      },
+      {
+        "code": "GT",
+        "name": "GT",
+        "total": 3,
+        "share_of_known_pct": 0.01,
+        "share_of_all_pct": 0.0,
+        "shopify": 2,
+        "woocommerce": 1,
+        "shopify_share_pct": 66.7,
+        "email_pct": 33.3
+      },
+      {
+        "code": "JM",
+        "name": "JM",
+        "total": 3,
+        "share_of_known_pct": 0.01,
+        "share_of_all_pct": 0.0,
+        "shopify": 2,
+        "woocommerce": 1,
+        "shopify_share_pct": 66.7,
+        "email_pct": 0.0
+      },
+      {
+        "code": "NU",
+        "name": "NU",
+        "total": 3,
+        "share_of_known_pct": 0.01,
+        "share_of_all_pct": 0.0,
+        "shopify": 0,
+        "woocommerce": 3,
+        "shopify_share_pct": 0.0,
+        "email_pct": 33.3
+      },
+      {
+        "code": "RE",
+        "name": "RE",
+        "total": 2,
+        "share_of_known_pct": 0.01,
+        "share_of_all_pct": 0.0,
+        "shopify": 2,
+        "woocommerce": 0,
+        "shopify_share_pct": 100.0,
+        "email_pct": 50.0
+      },
+      {
+        "code": "VE",
+        "name": "VE",
+        "total": 2,
+        "share_of_known_pct": 0.01,
+        "share_of_all_pct": 0.0,
+        "shopify": 2,
+        "woocommerce": 0,
+        "shopify_share_pct": 100.0,
+        "email_pct": 0.0
+      },
+      {
+        "code": "AC",
+        "name": "AC",
+        "total": 2,
+        "share_of_known_pct": 0.01,
+        "share_of_all_pct": 0.0,
+        "shopify": 2,
+        "woocommerce": 0,
+        "shopify_share_pct": 100.0,
+        "email_pct": 0.0
+      },
+      {
+        "code": "BO",
+        "name": "BO",
+        "total": 2,
+        "share_of_known_pct": 0.01,
+        "share_of_all_pct": 0.0,
+        "shopify": 0,
+        "woocommerce": 2,
+        "shopify_share_pct": 0.0,
+        "email_pct": 0.0
+      },
+      {
+        "code": "CV",
+        "name": "CV",
+        "total": 2,
+        "share_of_known_pct": 0.01,
+        "share_of_all_pct": 0.0,
+        "shopify": 0,
+        "woocommerce": 2,
+        "shopify_share_pct": 0.0,
+        "email_pct": 0.0
+      },
+      {
+        "code": "AZ",
+        "name": "AZ",
+        "total": 2,
+        "share_of_known_pct": 0.01,
+        "share_of_all_pct": 0.0,
+        "shopify": 1,
+        "woocommerce": 1,
+        "shopify_share_pct": 50.0,
+        "email_pct": 0.0
+      },
+      {
+        "code": "TN",
+        "name": "TN",
+        "total": 2,
+        "share_of_known_pct": 0.01,
+        "share_of_all_pct": 0.0,
+        "shopify": 1,
+        "woocommerce": 1,
+        "shopify_share_pct": 50.0,
+        "email_pct": 0.0
+      },
+      {
+        "code": "FJ",
+        "name": "FJ",
+        "total": 2,
+        "share_of_known_pct": 0.01,
+        "share_of_all_pct": 0.0,
+        "shopify": 1,
+        "woocommerce": 1,
+        "shopify_share_pct": 50.0,
+        "email_pct": 50.0
+      },
+      {
+        "code": "LI",
+        "name": "LI",
+        "total": 2,
+        "share_of_known_pct": 0.01,
+        "share_of_all_pct": 0.0,
+        "shopify": 2,
+        "woocommerce": 0,
+        "shopify_share_pct": 100.0,
+        "email_pct": 50.0
+      },
+      {
+        "code": "GH",
+        "name": "GH",
+        "total": 2,
+        "share_of_known_pct": 0.01,
+        "share_of_all_pct": 0.0,
+        "shopify": 2,
+        "woocommerce": 0,
+        "shopify_share_pct": 100.0,
+        "email_pct": 50.0
+      },
+      {
+        "code": "MC",
+        "name": "MC",
+        "total": 2,
+        "share_of_known_pct": 0.01,
+        "share_of_all_pct": 0.0,
+        "shopify": 1,
+        "woocommerce": 1,
+        "shopify_share_pct": 50.0,
+        "email_pct": 0.0
+      },
+      {
+        "code": "KH",
+        "name": "KH",
+        "total": 2,
+        "share_of_known_pct": 0.01,
+        "share_of_all_pct": 0.0,
+        "shopify": 1,
+        "woocommerce": 1,
+        "shopify_share_pct": 50.0,
+        "email_pct": 50.0
+      },
+      {
+        "code": "AL",
+        "name": "AL",
+        "total": 2,
+        "share_of_known_pct": 0.01,
+        "share_of_all_pct": 0.0,
+        "shopify": 0,
+        "woocommerce": 2,
+        "shopify_share_pct": 0.0,
+        "email_pct": 100.0
+      },
+      {
+        "code": "IM",
+        "name": "IM",
+        "total": 2,
+        "share_of_known_pct": 0.01,
+        "share_of_all_pct": 0.0,
+        "shopify": 0,
+        "woocommerce": 2,
+        "shopify_share_pct": 0.0,
+        "email_pct": 50.0
+      },
+      {
+        "code": "SV",
+        "name": "SV",
+        "total": 2,
+        "share_of_known_pct": 0.01,
+        "share_of_all_pct": 0.0,
+        "shopify": 0,
+        "woocommerce": 2,
+        "shopify_share_pct": 0.0,
+        "email_pct": 0.0
+      },
+      {
+        "code": "BA",
+        "name": "BA",
+        "total": 2,
+        "share_of_known_pct": 0.01,
+        "share_of_all_pct": 0.0,
+        "shopify": 0,
+        "woocommerce": 2,
+        "shopify_share_pct": 0.0,
+        "email_pct": 0.0
+      },
+      {
+        "code": "AD",
+        "name": "AD",
+        "total": 2,
+        "share_of_known_pct": 0.01,
+        "share_of_all_pct": 0.0,
+        "shopify": 1,
+        "woocommerce": 1,
+        "shopify_share_pct": 50.0,
+        "email_pct": 0.0
+      },
+      {
+        "code": "AO",
+        "name": "AO",
+        "total": 2,
+        "share_of_known_pct": 0.01,
+        "share_of_all_pct": 0.0,
+        "shopify": 0,
+        "woocommerce": 2,
+        "shopify_share_pct": 0.0,
+        "email_pct": 0.0
+      },
+      {
+        "code": "MN",
+        "name": "MN",
+        "total": 2,
+        "share_of_known_pct": 0.01,
+        "share_of_all_pct": 0.0,
+        "shopify": 0,
+        "woocommerce": 2,
+        "shopify_share_pct": 0.0,
+        "email_pct": 0.0
+      },
+      {
+        "code": "SO",
+        "name": "SO",
+        "total": 1,
+        "share_of_known_pct": 0.0,
+        "share_of_all_pct": 0.0,
+        "shopify": 1,
+        "woocommerce": 0,
+        "shopify_share_pct": 100.0,
+        "email_pct": 0.0
+      },
+      {
+        "code": "BZ",
+        "name": "BZ",
+        "total": 1,
+        "share_of_known_pct": 0.0,
+        "share_of_all_pct": 0.0,
+        "shopify": 1,
+        "woocommerce": 0,
+        "shopify_share_pct": 100.0,
+        "email_pct": 0.0
+      },
+      {
+        "code": "BJ",
+        "name": "BJ",
+        "total": 1,
+        "share_of_known_pct": 0.0,
+        "share_of_all_pct": 0.0,
+        "shopify": 0,
+        "woocommerce": 1,
+        "shopify_share_pct": 0.0,
+        "email_pct": 0.0
+      },
+      {
+        "code": "NC",
+        "name": "NC",
+        "total": 1,
+        "share_of_known_pct": 0.0,
+        "share_of_all_pct": 0.0,
+        "shopify": 0,
+        "woocommerce": 1,
+        "shopify_share_pct": 0.0,
+        "email_pct": 0.0
+      },
+      {
+        "code": "BD",
+        "name": "BD",
+        "total": 1,
+        "share_of_known_pct": 0.0,
+        "share_of_all_pct": 0.0,
+        "shopify": 1,
+        "woocommerce": 0,
+        "shopify_share_pct": 100.0,
+        "email_pct": 0.0
+      },
+      {
+        "code": "ST",
+        "name": "ST",
+        "total": 1,
+        "share_of_known_pct": 0.0,
+        "share_of_all_pct": 0.0,
+        "shopify": 1,
+        "woocommerce": 0,
+        "shopify_share_pct": 100.0,
+        "email_pct": 0.0
+      },
+      {
+        "code": "EN",
+        "name": "EN",
+        "total": 1,
+        "share_of_known_pct": 0.0,
+        "share_of_all_pct": 0.0,
+        "shopify": 0,
+        "woocommerce": 1,
+        "shopify_share_pct": 0.0,
+        "email_pct": 100.0
+      },
+      {
+        "code": "SY",
+        "name": "SY",
+        "total": 1,
+        "share_of_known_pct": 0.0,
+        "share_of_all_pct": 0.0,
+        "shopify": 0,
+        "woocommerce": 1,
+        "shopify_share_pct": 0.0,
+        "email_pct": 0.0
+      },
+      {
+        "code": "HN",
+        "name": "HN",
+        "total": 1,
+        "share_of_known_pct": 0.0,
+        "share_of_all_pct": 0.0,
+        "shopify": 1,
+        "woocommerce": 0,
+        "shopify_share_pct": 100.0,
+        "email_pct": 100.0
+      },
+      {
+        "code": "YT",
+        "name": "YT",
+        "total": 1,
+        "share_of_known_pct": 0.0,
+        "share_of_all_pct": 0.0,
+        "shopify": 1,
+        "woocommerce": 0,
+        "shopify_share_pct": 100.0,
+        "email_pct": 0.0
+      },
+      {
+        "code": "CD",
+        "name": "CD",
+        "total": 1,
+        "share_of_known_pct": 0.0,
+        "share_of_all_pct": 0.0,
+        "shopify": 0,
+        "woocommerce": 1,
+        "shopify_share_pct": 0.0,
+        "email_pct": 100.0
+      },
+      {
+        "code": "PG",
+        "name": "PG",
+        "total": 1,
+        "share_of_known_pct": 0.0,
+        "share_of_all_pct": 0.0,
+        "shopify": 0,
+        "woocommerce": 1,
+        "shopify_share_pct": 0.0,
+        "email_pct": 100.0
+      },
+      {
+        "code": "ET",
+        "name": "ET",
+        "total": 1,
+        "share_of_known_pct": 0.0,
+        "share_of_all_pct": 0.0,
+        "shopify": 0,
+        "woocommerce": 1,
+        "shopify_share_pct": 0.0,
+        "email_pct": 100.0
+      },
+      {
+        "code": "GM",
+        "name": "GM",
+        "total": 1,
+        "share_of_known_pct": 0.0,
+        "share_of_all_pct": 0.0,
+        "shopify": 0,
+        "woocommerce": 1,
+        "shopify_share_pct": 0.0,
+        "email_pct": 100.0
+      },
+      {
+        "code": "JE",
+        "name": "JE",
+        "total": 1,
+        "share_of_known_pct": 0.0,
+        "share_of_all_pct": 0.0,
+        "shopify": 0,
+        "woocommerce": 1,
+        "shopify_share_pct": 0.0,
+        "email_pct": 100.0
+      },
+      {
+        "code": "ZW",
+        "name": "ZW",
+        "total": 1,
+        "share_of_known_pct": 0.0,
+        "share_of_all_pct": 0.0,
+        "shopify": 0,
+        "woocommerce": 1,
+        "shopify_share_pct": 0.0,
+        "email_pct": 0.0
+      },
+      {
+        "code": "UM",
+        "name": "UM",
+        "total": 1,
+        "share_of_known_pct": 0.0,
+        "share_of_all_pct": 0.0,
+        "shopify": 1,
+        "woocommerce": 0,
+        "shopify_share_pct": 100.0,
+        "email_pct": 0.0
+      },
+      {
+        "code": "MD",
+        "name": "MD",
+        "total": 1,
+        "share_of_known_pct": 0.0,
+        "share_of_all_pct": 0.0,
+        "shopify": 0,
+        "woocommerce": 1,
+        "shopify_share_pct": 0.0,
+        "email_pct": 0.0
+      },
+      {
+        "code": "GI",
+        "name": "GI",
+        "total": 1,
+        "share_of_known_pct": 0.0,
+        "share_of_all_pct": 0.0,
+        "shopify": 0,
+        "woocommerce": 1,
+        "shopify_share_pct": 0.0,
+        "email_pct": 0.0
+      },
+      {
+        "code": "MM",
+        "name": "MM",
+        "total": 1,
+        "share_of_known_pct": 0.0,
+        "share_of_all_pct": 0.0,
+        "shopify": 0,
+        "woocommerce": 1,
+        "shopify_share_pct": 0.0,
+        "email_pct": 0.0
+      },
+      {
+        "code": "FO",
+        "name": "FO",
+        "total": 1,
+        "share_of_known_pct": 0.0,
+        "share_of_all_pct": 0.0,
+        "shopify": 0,
+        "woocommerce": 1,
+        "shopify_share_pct": 0.0,
+        "email_pct": 0.0
+      },
+      {
+        "code": "SN",
+        "name": "SN",
+        "total": 1,
+        "share_of_known_pct": 0.0,
+        "share_of_all_pct": 0.0,
+        "shopify": 0,
+        "woocommerce": 1,
+        "shopify_share_pct": 0.0,
+        "email_pct": 0.0
+      },
+      {
+        "code": "NA",
+        "name": "NA",
+        "total": 1,
+        "share_of_known_pct": 0.0,
+        "share_of_all_pct": 0.0,
+        "shopify": 0,
+        "woocommerce": 1,
+        "shopify_share_pct": 0.0,
+        "email_pct": 0.0
+      },
+      {
+        "code": "UZ",
+        "name": "UZ",
+        "total": 1,
+        "share_of_known_pct": 0.0,
+        "share_of_all_pct": 0.0,
+        "shopify": 0,
+        "woocommerce": 1,
+        "shopify_share_pct": 0.0,
+        "email_pct": 0.0
+      },
+      {
+        "code": "TO",
+        "name": "TO",
+        "total": 1,
+        "share_of_known_pct": 0.0,
+        "share_of_all_pct": 0.0,
+        "shopify": 0,
+        "woocommerce": 1,
+        "shopify_share_pct": 0.0,
+        "email_pct": 0.0
+      },
+      {
+        "code": "PS",
+        "name": "PS",
+        "total": 1,
+        "share_of_known_pct": 0.0,
+        "share_of_all_pct": 0.0,
+        "shopify": 1,
+        "woocommerce": 0,
+        "shopify_share_pct": 100.0,
+        "email_pct": 0.0
+      },
+      {
+        "code": "KG",
+        "name": "KG",
+        "total": 1,
+        "share_of_known_pct": 0.0,
+        "share_of_all_pct": 0.0,
+        "shopify": 0,
+        "woocommerce": 1,
+        "shopify_share_pct": 0.0,
+        "email_pct": 0.0
+      },
+      {
+        "code": "BL",
+        "name": "BL",
+        "total": 1,
+        "share_of_known_pct": 0.0,
+        "share_of_all_pct": 0.0,
+        "shopify": 1,
+        "woocommerce": 0,
+        "shopify_share_pct": 100.0,
+        "email_pct": 0.0
+      },
+      {
+        "code": "NI",
+        "name": "NI",
+        "total": 1,
+        "share_of_known_pct": 0.0,
+        "share_of_all_pct": 0.0,
+        "shopify": 0,
+        "woocommerce": 1,
+        "shopify_share_pct": 0.0,
+        "email_pct": 0.0
+      },
+      {
+        "code": "TZ",
+        "name": "TZ",
+        "total": 1,
+        "share_of_known_pct": 0.0,
+        "share_of_all_pct": 0.0,
+        "shopify": 0,
+        "woocommerce": 1,
+        "shopify_share_pct": 0.0,
+        "email_pct": 0.0
+      },
+      {
+        "code": "MW",
+        "name": "MW",
+        "total": 1,
+        "share_of_known_pct": 0.0,
+        "share_of_all_pct": 0.0,
+        "shopify": 0,
+        "woocommerce": 1,
+        "shopify_share_pct": 0.0,
+        "email_pct": 0.0
+      },
+      {
+        "code": "MZ",
+        "name": "MZ",
+        "total": 1,
+        "share_of_known_pct": 0.0,
+        "share_of_all_pct": 0.0,
+        "shopify": 0,
+        "woocommerce": 1,
+        "shopify_share_pct": 0.0,
+        "email_pct": 0.0
+      },
+      {
+        "code": "UG",
+        "name": "UG",
+        "total": 1,
+        "share_of_known_pct": 0.0,
+        "share_of_all_pct": 0.0,
+        "shopify": 0,
+        "woocommerce": 1,
+        "shopify_share_pct": 0.0,
+        "email_pct": 0.0
+      }
+    ],
+    "currencies": [
+      {
+        "currency": "USD",
+        "count": 46406,
+        "pct": 68.13
+      },
+      {
+        "currency": "EUR",
+        "count": 6915,
+        "pct": 10.15
+      },
+      {
+        "currency": "GBP",
+        "count": 4649,
+        "pct": 6.83
+      },
+      {
+        "currency": "AUD",
+        "count": 2147,
+        "pct": 3.15
+      },
+      {
+        "currency": "INR",
+        "count": 1434,
+        "pct": 2.11
+      },
+      {
+        "currency": "CAD",
+        "count": 1339,
+        "pct": 1.97
+      },
+      {
+        "currency": "DKK",
+        "count": 439,
+        "pct": 0.64
+      },
+      {
+        "currency": "SGD",
+        "count": 425,
+        "pct": 0.62
+      },
+      {
+        "currency": "NZD",
+        "count": 384,
+        "pct": 0.56
+      },
+      {
+        "currency": "SEK",
+        "count": 362,
+        "pct": 0.53
+      },
+      {
+        "currency": "JPY",
+        "count": 359,
+        "pct": 0.53
+      },
+      {
+        "currency": "ZAR",
+        "count": 289,
+        "pct": 0.42
+      }
+    ],
+    "themes": [
+      {
+        "theme": "Dawn",
+        "count": 1132,
+        "pct_of_detected": 7.81
+      },
+      {
+        "theme": "astra",
+        "count": 977,
+        "pct_of_detected": 6.74
+      },
+      {
+        "theme": "hello-elementor",
+        "count": 595,
+        "pct_of_detected": 4.11
+      },
+      {
+        "theme": "Divi",
+        "count": 541,
+        "pct_of_detected": 3.73
+      },
+      {
+        "theme": "flatsome",
+        "count": 271,
+        "pct_of_detected": 1.87
+      },
+      {
+        "theme": "Horizon",
+        "count": 260,
+        "pct_of_detected": 1.79
+      },
+      {
+        "theme": "Debut",
+        "count": 259,
+        "pct_of_detected": 1.79
+      },
+      {
+        "theme": "Prestige",
+        "count": 258,
+        "pct_of_detected": 1.78
+      },
+      {
+        "theme": "Impulse",
+        "count": 201,
+        "pct_of_detected": 1.39
+      },
+      {
+        "theme": "Avada",
+        "count": 167,
+        "pct_of_detected": 1.15
+      },
+      {
+        "theme": "woodmart",
+        "count": 144,
+        "pct_of_detected": 0.99
+      },
+      {
+        "theme": "Impact",
+        "count": 124,
+        "pct_of_detected": 0.86
+      },
+      {
+        "theme": "generatepress",
+        "count": 114,
+        "pct_of_detected": 0.79
+      },
+      {
+        "theme": "salient",
+        "count": 109,
+        "pct_of_detected": 0.75
+      },
+      {
+        "theme": "kadence",
+        "count": 108,
+        "pct_of_detected": 0.75
+      }
+    ]
+  },
+  "hiring": {
+    "total_companies": 4064,
+    "total_jobs": 780757,
+    "total_remote_jobs": 18577,
+    "remote_jobs_pct": 2.38,
+    "domains_verified": 1651,
+    "domains_verified_pct": 40.62,
+    "salary_disclosed_companies": 914,
+    "salary_disclosed_pct": 22.49,
+    "ai_signal_companies": 478,
+    "ai_signal_pct": 11.76,
+    "unique_tech_signals": 64,
+    "ats_platforms": [
+      {
+        "code": "wd",
+        "name": "Workday",
+        "tier": "Enterprise",
+        "companies": 1534,
+        "companies_pct": 37.75,
+        "jobs": 560710,
+        "jobs_pct": 71.82,
+        "avg_jobs_per_company": 365.5,
+        "median_jobs_per_company": 105,
+        "remote_jobs": 1599,
+        "remote_pct": 0.29,
+        "salary_disclosed_companies": 96,
+        "salary_disclosed_pct": 6.26,
+        "median_disclosed_max_salary_usd": 137900,
+        "tech_detected_companies": 543,
+        "ai_signal_companies": 33,
+        "ai_signal_pct": 2.15,
+        "anthropic_companies": 20,
+        "openai_companies": 5,
+        "mcp_companies": 12
+      },
+      {
+        "code": "sr",
+        "name": "SmartRecruiters",
+        "tier": "Enterprise",
+        "companies": 434,
+        "companies_pct": 10.68,
+        "jobs": 130647,
+        "jobs_pct": 16.73,
+        "avg_jobs_per_company": 301.0,
+        "median_jobs_per_company": 9,
+        "remote_jobs": 924,
+        "remote_pct": 0.71,
+        "salary_disclosed_companies": 7,
+        "salary_disclosed_pct": 1.61,
+        "median_disclosed_max_salary_usd": 70000,
+        "tech_detected_companies": 175,
+        "ai_signal_companies": 9,
+        "ai_signal_pct": 2.07,
+        "anthropic_companies": 4,
+        "openai_companies": 1,
+        "mcp_companies": 1
+      },
+      {
+        "code": "gh",
+        "name": "Greenhouse",
+        "tier": "Growth & Tech",
+        "companies": 1110,
+        "companies_pct": 27.31,
+        "jobs": 67469,
+        "jobs_pct": 8.64,
+        "avg_jobs_per_company": 60.8,
+        "median_jobs_per_company": 18,
+        "remote_jobs": 7893,
+        "remote_pct": 11.7,
+        "salary_disclosed_companies": 216,
+        "salary_disclosed_pct": 19.46,
+        "median_disclosed_max_salary_usd": 146500,
+        "tech_detected_companies": 803,
+        "ai_signal_companies": 224,
+        "ai_signal_pct": 20.18,
+        "anthropic_companies": 141,
+        "openai_companies": 30,
+        "mcp_companies": 45
+      },
+      {
+        "code": "ab",
+        "name": "Ashby",
+        "tier": "AI & Modern Tech",
+        "companies": 502,
+        "companies_pct": 12.35,
+        "jobs": 11899,
+        "jobs_pct": 1.52,
+        "avg_jobs_per_company": 23.7,
+        "median_jobs_per_company": 8,
+        "remote_jobs": 6009,
+        "remote_pct": 50.5,
+        "salary_disclosed_companies": 325,
+        "salary_disclosed_pct": 64.74,
+        "median_disclosed_max_salary_usd": 280000,
+        "tech_detected_companies": 421,
+        "ai_signal_companies": 174,
+        "ai_signal_pct": 34.66,
+        "anthropic_companies": 101,
+        "openai_companies": 43,
+        "mcp_companies": 33
+      },
+      {
+        "code": "lv",
+        "name": "Lever",
+        "tier": "Mid-Market Tech",
+        "companies": 458,
+        "companies_pct": 11.27,
+        "jobs": 9715,
+        "jobs_pct": 1.24,
+        "avg_jobs_per_company": 21.2,
+        "median_jobs_per_company": 13,
+        "remote_jobs": 2111,
+        "remote_pct": 21.73,
+        "salary_disclosed_companies": 269,
+        "salary_disclosed_pct": 58.73,
+        "median_disclosed_max_salary_usd": 220000,
+        "tech_detected_companies": 158,
+        "ai_signal_companies": 35,
+        "ai_signal_pct": 7.64,
+        "anthropic_companies": 26,
+        "openai_companies": 6,
+        "mcp_companies": 3
+      },
+      {
+        "code": "rc",
+        "name": "Recruitee",
+        "tier": "SMB & EU Tech",
+        "companies": 24,
+        "companies_pct": 0.59,
+        "jobs": 281,
+        "jobs_pct": 0.04,
+        "avg_jobs_per_company": 11.7,
+        "median_jobs_per_company": 8,
+        "remote_jobs": 41,
+        "remote_pct": 14.59,
+        "salary_disclosed_companies": 0,
+        "salary_disclosed_pct": 0.0,
+        "median_disclosed_max_salary_usd": 0,
+        "tech_detected_companies": 15,
+        "ai_signal_companies": 3,
+        "ai_signal_pct": 12.5,
+        "anthropic_companies": 2,
+        "openai_companies": 0,
+        "mcp_companies": 1
+      },
+      {
+        "code": "wk",
+        "name": "Workable",
+        "tier": "SMB",
+        "companies": 2,
+        "companies_pct": 0.05,
+        "jobs": 36,
+        "jobs_pct": 0.0,
+        "avg_jobs_per_company": 18.0,
+        "median_jobs_per_company": 18,
+        "remote_jobs": 0,
+        "remote_pct": 0.0,
+        "salary_disclosed_companies": 1,
+        "salary_disclosed_pct": 50.0,
+        "median_disclosed_max_salary_usd": 95000,
+        "tech_detected_companies": 1,
+        "ai_signal_companies": 0,
+        "ai_signal_pct": 0.0,
+        "anthropic_companies": 0,
+        "openai_companies": 0,
+        "mcp_companies": 0
+      }
+    ],
+    "tech_signals": [
+      {
+        "tech": "Python",
+        "category": "Engineering",
+        "companies": 807,
+        "jobs_backing": 50683,
+        "ashby": 219,
+        "greenhouse": 388,
+        "workday": 101,
+        "companies_pct": 19.86
+      },
+      {
+        "tech": "AWS",
+        "category": "Cloud & Data",
+        "companies": 508,
+        "jobs_backing": 33131,
+        "ashby": 154,
+        "greenhouse": 215,
+        "workday": 62,
+        "companies_pct": 12.5
+      },
+      {
+        "tech": "Salesforce",
+        "category": "Enterprise SaaS",
+        "companies": 424,
+        "jobs_backing": 37063,
+        "ashby": 55,
+        "greenhouse": 239,
+        "workday": 93,
+        "companies_pct": 10.43
+      },
+      {
+        "tech": "React",
+        "category": "Engineering",
+        "companies": 326,
+        "jobs_backing": 16021,
+        "ashby": 167,
+        "greenhouse": 83,
+        "workday": 33,
+        "companies_pct": 8.02
+      },
+      {
+        "tech": "TypeScript",
+        "category": "Engineering",
+        "companies": 300,
+        "jobs_backing": 15038,
+        "ashby": 187,
+        "greenhouse": 66,
+        "workday": 25,
+        "companies_pct": 7.38
+      },
+      {
+        "tech": "Anthropic",
+        "category": "AI & LLM",
+        "companies": 294,
+        "jobs_backing": 11646,
+        "ashby": 101,
+        "greenhouse": 141,
+        "workday": 20,
+        "companies_pct": 7.23
+      },
+      {
+        "tech": "Java",
+        "category": "Engineering",
+        "companies": 284,
+        "jobs_backing": 39965,
+        "ashby": 36,
+        "greenhouse": 96,
+        "workday": 63,
+        "companies_pct": 6.99
+      },
+      {
+        "tech": "Azure",
+        "category": "Cloud & Data",
+        "companies": 280,
+        "jobs_backing": 24234,
+        "ashby": 48,
+        "greenhouse": 140,
+        "workday": 49,
+        "companies_pct": 6.89
+      },
+      {
+        "tech": "GCP",
+        "category": "Cloud & Data",
+        "companies": 268,
+        "jobs_backing": 20249,
+        "ashby": 85,
+        "greenhouse": 123,
+        "workday": 29,
+        "companies_pct": 6.59
+      },
+      {
+        "tech": "Kubernetes",
+        "category": "Cloud & Data",
+        "companies": 267,
+        "jobs_backing": 15241,
+        "ashby": 102,
+        "greenhouse": 123,
+        "workday": 19,
+        "companies_pct": 6.57
+      },
+      {
+        "tech": "C++",
+        "category": "Engineering",
+        "companies": 248,
+        "jobs_backing": 21012,
+        "ashby": 47,
+        "greenhouse": 127,
+        "workday": 39,
+        "companies_pct": 6.1
+      },
+      {
+        "tech": "PostgreSQL",
+        "category": "Engineering",
+        "companies": 188,
+        "jobs_backing": 9870,
+        "ashby": 96,
+        "greenhouse": 55,
+        "workday": 13,
+        "companies_pct": 4.63
+      },
+      {
+        "tech": "Docker",
+        "category": "Cloud & Data",
+        "companies": 180,
+        "jobs_backing": 11007,
+        "ashby": 62,
+        "greenhouse": 78,
+        "workday": 17,
+        "companies_pct": 4.43
+      },
+      {
+        "tech": "Terraform",
+        "category": "Cloud & Data",
+        "companies": 176,
+        "jobs_backing": 11075,
+        "ashby": 59,
+        "greenhouse": 94,
+        "workday": 13,
+        "companies_pct": 4.33
+      },
+      {
+        "tech": "Workday",
+        "category": "Enterprise SaaS",
+        "companies": 175,
+        "jobs_backing": 30171,
+        "ashby": 15,
+        "greenhouse": 33,
+        "workday": 116,
+        "companies_pct": 4.31
+      },
+      {
+        "tech": "SAP",
+        "category": "Enterprise SaaS",
+        "companies": 151,
+        "jobs_backing": 42575,
+        "ashby": 3,
+        "greenhouse": 43,
+        "workday": 82,
+        "companies_pct": 3.72
+      },
+      {
+        "tech": "HubSpot",
+        "category": "Enterprise SaaS",
+        "companies": 141,
+        "jobs_backing": 3244,
+        "ashby": 60,
+        "greenhouse": 69,
+        "workday": 0,
+        "companies_pct": 3.47
+      },
+      {
+        "tech": "Jira",
+        "category": "Enterprise SaaS",
+        "companies": 141,
+        "jobs_backing": 11935,
+        "ashby": 16,
+        "greenhouse": 72,
+        "workday": 26,
+        "companies_pct": 3.47
+      },
+      {
+        "tech": "Tableau",
+        "category": "Enterprise SaaS",
+        "companies": 119,
+        "jobs_backing": 11081,
+        "ashby": 11,
+        "greenhouse": 72,
+        "workday": 25,
+        "companies_pct": 2.93
+      },
+      {
+        "tech": "Snowflake",
+        "category": "Cloud & Data",
+        "companies": 113,
+        "jobs_backing": 8554,
+        "ashby": 29,
+        "greenhouse": 57,
+        "workday": 10,
+        "companies_pct": 2.78
+      },
+      {
+        "tech": "Node.js",
+        "category": "Engineering",
+        "companies": 110,
+        "jobs_backing": 5651,
+        "ashby": 57,
+        "greenhouse": 27,
+        "workday": 10,
+        "companies_pct": 2.71
+      },
+      {
+        "tech": "Power BI",
+        "category": "Enterprise SaaS",
+        "companies": 109,
+        "jobs_backing": 20425,
+        "ashby": 5,
+        "greenhouse": 42,
+        "workday": 46,
+        "companies_pct": 2.68
+      },
+      {
+        "tech": "Figma",
+        "category": "Enterprise SaaS",
+        "companies": 100,
+        "jobs_backing": 1906,
+        "ashby": 53,
+        "greenhouse": 37,
+        "workday": 2,
+        "companies_pct": 2.46
+      },
+      {
+        "tech": "PyTorch",
+        "category": "AI & LLM",
+        "companies": 99,
+        "jobs_backing": 3847,
+        "ashby": 40,
+        "greenhouse": 49,
+        "workday": 3,
+        "companies_pct": 2.44
+      },
+      {
+        "tech": "MCP",
+        "category": "AI & LLM",
+        "companies": 95,
+        "jobs_backing": 5158,
+        "ashby": 33,
+        "greenhouse": 45,
+        "workday": 12,
+        "companies_pct": 2.34
+      },
+      {
+        "tech": "NetSuite",
+        "category": "Enterprise SaaS",
+        "companies": 95,
+        "jobs_backing": 8860,
+        "ashby": 12,
+        "greenhouse": 67,
+        "workday": 9,
+        "companies_pct": 2.34
+      },
+      {
+        "tech": "Databricks",
+        "category": "Cloud & Data",
+        "companies": 91,
+        "jobs_backing": 10004,
+        "ashby": 20,
+        "greenhouse": 46,
+        "workday": 13,
+        "companies_pct": 2.24
+      },
+      {
+        "tech": "OpenAI",
+        "category": "AI & LLM",
+        "companies": 85,
+        "jobs_backing": 4330,
+        "ashby": 43,
+        "greenhouse": 30,
+        "workday": 5,
+        "companies_pct": 2.09
+      },
+      {
+        "tech": "Rust",
+        "category": "Engineering",
+        "companies": 80,
+        "jobs_backing": 9870,
+        "ashby": 39,
+        "greenhouse": 30,
+        "workday": 7,
+        "companies_pct": 1.97
+      },
+      {
+        "tech": "Kafka",
+        "category": "Cloud & Data",
+        "companies": 76,
+        "jobs_backing": 9152,
+        "ashby": 26,
+        "greenhouse": 37,
+        "workday": 6,
+        "companies_pct": 1.87
+      },
+      {
+        "tech": "Redis",
+        "category": "Cloud & Data",
+        "companies": 70,
+        "jobs_backing": 1707,
+        "ashby": 39,
+        "greenhouse": 22,
+        "workday": 3,
+        "companies_pct": 1.72
+      },
+      {
+        "tech": "Looker",
+        "category": "Enterprise SaaS",
+        "companies": 67,
+        "jobs_backing": 3330,
+        "ashby": 13,
+        "greenhouse": 41,
+        "workday": 4,
+        "companies_pct": 1.65
+      },
+      {
+        "tech": "dbt",
+        "category": "Cloud & Data",
+        "companies": 67,
+        "jobs_backing": 2816,
+        "ashby": 15,
+        "greenhouse": 48,
+        "workday": 1,
+        "companies_pct": 1.65
+      },
+      {
+        "tech": "Next.js",
+        "category": "Engineering",
+        "companies": 65,
+        "jobs_backing": 1286,
+        "ashby": 47,
+        "greenhouse": 16,
+        "workday": 1,
+        "companies_pct": 1.6
+      },
+      {
+        "tech": "Grafana",
+        "category": "Cloud & Data",
+        "companies": 63,
+        "jobs_backing": 6173,
+        "ashby": 22,
+        "greenhouse": 32,
+        "workday": 5,
+        "companies_pct": 1.55
+      },
+      {
+        "tech": "ServiceNow",
+        "category": "Enterprise SaaS",
+        "companies": 61,
+        "jobs_backing": 12001,
+        "ashby": 3,
+        "greenhouse": 18,
+        "workday": 28,
+        "companies_pct": 1.5
+      },
+      {
+        "tech": "Datadog",
+        "category": "Cloud & Data",
+        "companies": 60,
+        "jobs_backing": 2119,
+        "ashby": 33,
+        "greenhouse": 24,
+        "workday": 2,
+        "companies_pct": 1.48
+      },
+      {
+        "tech": "BigQuery",
+        "category": "Cloud & Data",
+        "companies": 56,
+        "jobs_backing": 3530,
+        "ashby": 13,
+        "greenhouse": 32,
+        "workday": 4,
+        "companies_pct": 1.38
+      },
+      {
+        "tech": "GraphQL",
+        "category": "Engineering",
+        "companies": 56,
+        "jobs_backing": 3611,
+        "ashby": 31,
+        "greenhouse": 16,
+        "workday": 3,
+        "companies_pct": 1.38
+      },
+      {
+        "tech": "Prometheus",
+        "category": "Cloud & Data",
+        "companies": 51,
+        "jobs_backing": 5812,
+        "ashby": 16,
+        "greenhouse": 26,
+        "workday": 4,
+        "companies_pct": 1.25
+      },
+      {
+        "tech": "TensorFlow",
+        "category": "AI & LLM",
+        "companies": 51,
+        "jobs_backing": 1815,
+        "ashby": 14,
+        "greenhouse": 28,
+        "workday": 2,
+        "companies_pct": 1.25
+      },
+      {
+        "tech": "Airflow",
+        "category": "Cloud & Data",
+        "companies": 49,
+        "jobs_backing": 2781,
+        "ashby": 10,
+        "greenhouse": 32,
+        "workday": 3,
+        "companies_pct": 1.21
+      },
+      {
+        "tech": "LangChain",
+        "category": "AI & LLM",
+        "companies": 46,
+        "jobs_backing": 2728,
+        "ashby": 12,
+        "greenhouse": 30,
+        "workday": 2,
+        "companies_pct": 1.13
+      },
+      {
+        "tech": "Golang",
+        "category": "Engineering",
+        "companies": 45,
+        "jobs_backing": 4789,
+        "ashby": 18,
+        "greenhouse": 16,
+        "workday": 5,
+        "companies_pct": 1.11
+      },
+      {
+        "tech": "Stripe",
+        "category": "Enterprise SaaS",
+        "companies": 43,
+        "jobs_backing": 4316,
+        "ashby": 29,
+        "greenhouse": 11,
+        "workday": 0,
+        "companies_pct": 1.06
+      },
+      {
+        "tech": "Zendesk",
+        "category": "Enterprise SaaS",
+        "companies": 41,
+        "jobs_backing": 1270,
+        "ashby": 15,
+        "greenhouse": 20,
+        "workday": 1,
+        "companies_pct": 1.01
+      },
+      {
+        "tech": "Redshift",
+        "category": "Cloud & Data",
+        "companies": 36,
+        "jobs_backing": 1714,
+        "ashby": 8,
+        "greenhouse": 21,
+        "workday": 1,
+        "companies_pct": 0.89
+      },
+      {
+        "tech": "Gong",
+        "category": "Enterprise SaaS",
+        "companies": 32,
+        "jobs_backing": 1842,
+        "ashby": 6,
+        "greenhouse": 19,
+        "workday": 1,
+        "companies_pct": 0.79
+      },
+      {
+        "tech": "Spark",
+        "category": "Cloud & Data",
+        "companies": 32,
+        "jobs_backing": 1264,
+        "ashby": 8,
+        "greenhouse": 16,
+        "workday": 4,
+        "companies_pct": 0.79
+      },
+      {
+        "tech": "Okta",
+        "category": "Cloud & Data",
+        "companies": 30,
+        "jobs_backing": 927,
+        "ashby": 11,
+        "greenhouse": 17,
+        "workday": 0,
+        "companies_pct": 0.74
+      },
+      {
+        "tech": "Vercel",
+        "category": "Other Stack",
+        "companies": 27,
+        "jobs_backing": 348,
+        "ashby": 22,
+        "greenhouse": 5,
+        "workday": 0,
+        "companies_pct": 0.66
+      },
+      {
+        "tech": "CUDA",
+        "category": "Other Stack",
+        "companies": 26,
+        "jobs_backing": 791,
+        "ashby": 19,
+        "greenhouse": 7,
+        "workday": 0,
+        "companies_pct": 0.64
+      },
+      {
+        "tech": "Cloudflare",
+        "category": "Other Stack",
+        "companies": 22,
+        "jobs_backing": 960,
+        "ashby": 13,
+        "greenhouse": 8,
+        "workday": 0,
+        "companies_pct": 0.54
+      },
+      {
+        "tech": "Intercom",
+        "category": "Other Stack",
+        "companies": 20,
+        "jobs_backing": 473,
+        "ashby": 12,
+        "greenhouse": 5,
+        "workday": 3,
+        "companies_pct": 0.49
+      },
+      {
+        "tech": "ClickHouse",
+        "category": "Other Stack",
+        "companies": 19,
+        "jobs_backing": 866,
+        "ashby": 9,
+        "greenhouse": 7,
+        "workday": 0,
+        "companies_pct": 0.47
+      },
+      {
+        "tech": "Hugging Face",
+        "category": "AI & LLM",
+        "companies": 19,
+        "jobs_backing": 384,
+        "ashby": 8,
+        "greenhouse": 9,
+        "workday": 1,
+        "companies_pct": 0.47
+      },
+      {
+        "tech": "Playwright",
+        "category": "Engineering",
+        "companies": 19,
+        "jobs_backing": 1091,
+        "ashby": 6,
+        "greenhouse": 8,
+        "workday": 4,
+        "companies_pct": 0.47
+      },
+      {
+        "tech": "vLLM",
+        "category": "Other Stack",
+        "companies": 15,
+        "jobs_backing": 391,
+        "ashby": 6,
+        "greenhouse": 8,
+        "workday": 1,
+        "companies_pct": 0.37
+      },
+      {
+        "tech": "Marketo",
+        "category": "Other Stack",
+        "companies": 11,
+        "jobs_backing": 371,
+        "ashby": 1,
+        "greenhouse": 8,
+        "workday": 1,
+        "companies_pct": 0.27
+      },
+      {
+        "tech": "LlamaIndex",
+        "category": "Other Stack",
+        "companies": 10,
+        "jobs_backing": 436,
+        "ashby": 3,
+        "greenhouse": 6,
+        "workday": 0,
+        "companies_pct": 0.25
+      },
+      {
+        "tech": "Supabase",
+        "category": "Other Stack",
+        "companies": 9,
+        "jobs_backing": 161,
+        "ashby": 9,
+        "greenhouse": 0,
+        "workday": 0,
+        "companies_pct": 0.22
+      },
+      {
+        "tech": "Snyk",
+        "category": "Other Stack",
+        "companies": 7,
+        "jobs_backing": 63,
+        "ashby": 3,
+        "greenhouse": 2,
+        "workday": 1,
+        "companies_pct": 0.17
+      },
+      {
+        "tech": "CrowdStrike",
+        "category": "Other Stack",
+        "companies": 5,
+        "jobs_backing": 2462,
+        "ashby": 2,
+        "greenhouse": 1,
+        "workday": 2,
+        "companies_pct": 0.12
+      },
+      {
+        "tech": "Outreach",
+        "category": "Other Stack",
+        "companies": 2,
+        "jobs_backing": 235,
+        "ashby": 0,
+        "greenhouse": 2,
+        "workday": 0,
+        "companies_pct": 0.05
+      }
+    ],
+    "workday_total_portals": 1514,
+    "workday_total_jobs": 554734,
+    "workday_clusters": [
+      {
+        "cluster": "wd1",
+        "portals": 626,
+        "pct": 41.35
+      },
+      {
+        "cluster": "wd5",
+        "portals": 442,
+        "pct": 29.19
+      },
+      {
+        "cluster": "wd3",
+        "portals": 238,
+        "pct": 15.72
+      },
+      {
+        "cluster": "wd12",
+        "portals": 67,
+        "pct": 4.43
+      },
+      {
+        "cluster": "wd108",
+        "portals": 38,
+        "pct": 2.51
+      },
+      {
+        "cluster": "wd501",
+        "portals": 33,
+        "pct": 2.18
+      },
+      {
+        "cluster": "wd503",
+        "portals": 29,
+        "pct": 1.92
+      },
+      {
+        "cluster": "wd103",
+        "portals": 20,
+        "pct": 1.32
+      },
+      {
+        "cluster": "wd10",
+        "portals": 15,
+        "pct": 0.99
+      },
+      {
+        "cluster": "wd504",
+        "portals": 2,
+        "pct": 0.13
+      }
+    ]
+  },
+  "comparisons": {
+    "klaviyo_vs_omnisend": {
+      "a": {
+        "name": "Klaviyo",
+        "total": 4441,
+        "overall_pct": 6.52,
+        "shopify_count": 4170,
+        "shopify_pct": 7.83,
+        "woocommerce_count": 271,
+        "woocommerce_pct": 1.82,
+        "shopify_share_of_app_pct": 93.9,
+        "email_count": 2455,
+        "email_pct": 55.3,
+        "median_usd_price": 37.0,
+        "usd_price_sample_n": 455,
+        "avg_detected_apps": 5.75,
+        "top_countries": [
+          {
+            "code": "US",
+            "name": "United States",
+            "count": 2179,
+            "share_of_known_pct": 55.1
+          },
+          {
+            "code": "GB",
+            "name": "United Kingdom",
+            "count": 521,
+            "share_of_known_pct": 13.2
+          },
+          {
+            "code": "AU",
+            "name": "Australia",
+            "count": 257,
+            "share_of_known_pct": 6.5
+          },
+          {
+            "code": "CA",
+            "name": "Canada",
+            "count": 145,
+            "share_of_known_pct": 3.7
+          },
+          {
+            "code": "FR",
+            "name": "France",
+            "count": 140,
+            "share_of_known_pct": 3.5
+          },
+          {
+            "code": "DE",
+            "name": "Germany",
+            "count": 119,
+            "share_of_known_pct": 3.0
+          }
+        ],
+        "top_companions": [
+          {
+            "app": "Meta Pixel",
+            "count": 2396,
+            "co_install_pct": 54.0
+          },
+          {
+            "app": "Google Analytics 4",
+            "count": 2038,
+            "co_install_pct": 45.9
+          },
+          {
+            "app": "Google Tag Manager",
+            "count": 1760,
+            "co_install_pct": 39.6
+          },
+          {
+            "app": "Shop Pay",
+            "count": 1534,
+            "co_install_pct": 34.5
+          },
+          {
+            "app": "Apple Pay",
+            "count": 1377,
+            "co_install_pct": 31.0
+          },
+          {
+            "app": "PayPal",
+            "count": 1230,
+            "co_install_pct": 27.7
+          },
+          {
+            "app": "WPML",
+            "count": 1093,
+            "co_install_pct": 24.6
+          },
+          {
+            "app": "Judge.me",
+            "count": 1041,
+            "co_install_pct": 23.4
+          }
+        ],
+        "sample_stores": [
+          {
+            "domain": "beadsofcambay.com",
+            "name": "Beadsofcambay.com",
+            "platform": "Shopify",
+            "country": "US",
+            "currency": "USD",
+            "has_email": true,
+            "apps": [
+              "Attentive",
+              "Google Analytics",
+              "Gorgias",
+              "Hotjar",
+              "Judge.me",
+              "Klaviyo"
+            ]
+          },
+          {
+            "domain": "geometry.house",
+            "name": "GEOMETRY",
+            "platform": "Shopify",
+            "country": "US",
+            "currency": "USD",
+            "has_email": true,
+            "apps": [
+              "Algolia",
+              "Google Analytics",
+              "Google Tag Manager",
+              "Gorgias",
+              "Judge.me",
+              "Klaviyo"
+            ]
+          },
+          {
+            "domain": "ozarke.com",
+            "name": "ozarke.com",
+            "platform": "Shopify",
+            "country": "US",
+            "currency": "USD",
+            "has_email": true,
+            "apps": [
+              "Google Analytics",
+              "Google Tag Manager",
+              "Gorgias",
+              "Hotjar",
+              "Judge.me",
+              "Klarna"
+            ]
+          },
+          {
+            "domain": "savoryspiceshop.com",
+            "name": "Savory Spice Shop, LLC",
+            "platform": "Shopify",
+            "country": "US",
+            "currency": "USD",
+            "has_email": true,
+            "apps": [
+              "Gorgias",
+              "Instafeed",
+              "Klaviyo",
+              "Rebuy",
+              "Searchanise",
+              "Swym Wishlist"
+            ]
+          },
+          {
+            "domain": "maxpedition.com",
+            "name": "MAXPEDITION",
+            "platform": "Shopify",
+            "country": "US",
+            "currency": "USD",
+            "has_email": true,
+            "apps": [
+              "Bold Subscriptions",
+              "Frequently Bought Together",
+              "Google Analytics",
+              "Google Tag Manager",
+              "Hotjar",
+              "Klaviyo"
+            ]
+          },
+          {
+            "domain": "kyliecosmetics.com",
+            "name": "Kylie Cosmetics by Kylie Jenner",
+            "platform": "Shopify",
+            "country": "US",
+            "currency": "USD",
+            "has_email": true,
+            "apps": [
+              "Klaviyo",
+              "Yotpo",
+              "TikTok Pixel",
+              "Google Tag Manager",
+              "Klarna",
+              "Afterpay"
+            ]
+          },
+          {
+            "domain": "realgoodfoods.com",
+            "name": "Real Good Foods",
+            "platform": "Shopify",
+            "country": "US",
+            "currency": "USD",
+            "has_email": true,
+            "apps": [
+              "Attentive",
+              "Instafeed",
+              "Judge.me",
+              "Klaviyo",
+              "Yotpo",
+              "Yotpo Loyalty"
+            ]
+          },
+          {
+            "domain": "medifyair.com",
+            "name": "New Balance",
+            "platform": "Shopify",
+            "country": "US",
+            "currency": "USD",
+            "has_email": true,
+            "apps": [
+              "Accessibe",
+              "Elevar",
+              "Google Tag Manager",
+              "Hotjar",
+              "Instafeed",
+              "Klaviyo"
+            ]
+          },
+          {
+            "domain": "alaskaglacial.com",
+            "name": "Alaska Glacial Essentials Skincare",
+            "platform": "Shopify",
+            "country": "US",
+            "currency": "USD",
+            "has_email": true,
+            "apps": [
+              "Afterpay",
+              "Frequently Bought Together",
+              "Google Analytics",
+              "Instafeed",
+              "Klaviyo",
+              "Meta Pixel"
+            ]
+          },
+          {
+            "domain": "alvarpet.com",
+            "name": "Alvar Pet",
+            "platform": "Shopify",
+            "country": "US",
+            "currency": "EUR",
+            "has_email": true,
+            "apps": [
+              "Klaviyo",
+              "Judge.me",
+              "Gorgias",
+              "Yotpo",
+              "TikTok Pixel",
+              "Google Tag Manager"
+            ]
+          }
+        ]
+      },
+      "b": {
+        "name": "Omnisend",
+        "total": 372,
+        "overall_pct": 0.55,
+        "shopify_count": 337,
+        "shopify_pct": 0.63,
+        "woocommerce_count": 35,
+        "woocommerce_pct": 0.24,
+        "shopify_share_of_app_pct": 90.6,
+        "email_count": 181,
+        "email_pct": 48.7,
+        "median_usd_price": 37.98,
+        "usd_price_sample_n": 45,
+        "avg_detected_apps": 5.48,
+        "top_countries": [
+          {
+            "code": "US",
+            "name": "United States",
+            "count": 154,
+            "share_of_known_pct": 46.8
+          },
+          {
+            "code": "GB",
+            "name": "United Kingdom",
+            "count": 42,
+            "share_of_known_pct": 12.8
+          },
+          {
+            "code": "FR",
+            "name": "France",
+            "count": 17,
+            "share_of_known_pct": 5.2
+          },
+          {
+            "code": "CA",
+            "name": "Canada",
+            "count": 15,
+            "share_of_known_pct": 4.6
+          },
+          {
+            "code": "AU",
+            "name": "Australia",
+            "count": 12,
+            "share_of_known_pct": 3.6
+          },
+          {
+            "code": "DE",
+            "name": "Germany",
+            "count": 11,
+            "share_of_known_pct": 3.3
+          }
+        ],
+        "top_companions": [
+          {
+            "app": "Meta Pixel",
+            "count": 202,
+            "co_install_pct": 54.3
+          },
+          {
+            "app": "Google Analytics 4",
+            "count": 175,
+            "co_install_pct": 47.0
+          },
+          {
+            "app": "Judge.me",
+            "count": 122,
+            "co_install_pct": 32.8
+          },
+          {
+            "app": "Shop Pay",
+            "count": 114,
+            "co_install_pct": 30.6
+          },
+          {
+            "app": "Google Tag Manager",
+            "count": 110,
+            "co_install_pct": 29.6
+          },
+          {
+            "app": "Apple Pay",
+            "count": 96,
+            "co_install_pct": 25.8
+          },
+          {
+            "app": "WPML",
+            "count": 94,
+            "co_install_pct": 25.3
+          },
+          {
+            "app": "PayPal",
+            "count": 87,
+            "co_install_pct": 23.4
+          }
+        ],
+        "sample_stores": [
+          {
+            "domain": "inchbug.com",
+            "name": "InchBug",
+            "platform": "Shopify",
+            "country": "US",
+            "currency": "USD",
+            "has_email": true,
+            "apps": [
+              "Klaviyo",
+              "Judge.me",
+              "Gorgias",
+              "Omnisend",
+              "PayPal",
+              "Apple Pay"
+            ]
+          },
+          {
+            "domain": "colormecarole.com",
+            "name": "ColorMeCarole",
+            "platform": "Shopify",
+            "country": "US",
+            "currency": "USD",
+            "has_email": true,
+            "apps": [
+              "Frequently Bought Together",
+              "Hotjar",
+              "Instafeed",
+              "Judge.me",
+              "LimeSpot",
+              "Mailchimp"
+            ]
+          },
+          {
+            "domain": "lastcrumb.com",
+            "name": "lastcrumb",
+            "platform": "Shopify",
+            "country": "US",
+            "currency": "USD",
+            "has_email": true,
+            "apps": [
+              "Klaviyo",
+              "Attentive",
+              "Omnisend",
+              "Recharge",
+              "HubSpot",
+              "Apple Pay"
+            ]
+          },
+          {
+            "domain": "philipstein.com",
+            "name": "Philip Stein",
+            "platform": "Shopify",
+            "country": "US",
+            "currency": "USD",
+            "has_email": true,
+            "apps": [
+              "Attentive",
+              "Omnisend",
+              "Stamped",
+              "PayPal",
+              "Apple Pay",
+              "Shop Pay"
+            ]
+          },
+          {
+            "domain": "terrapinridge.com",
+            "name": "terrapinridge.com",
+            "platform": "Shopify",
+            "country": "US",
+            "currency": "USD",
+            "has_email": true,
+            "apps": [
+              "Klaviyo",
+              "Judge.me",
+              "Omnisend",
+              "Apple Pay",
+              "Shop Pay",
+              "Meta Pixel"
+            ]
+          },
+          {
+            "domain": "chella.com",
+            "name": "Chella",
+            "platform": "Shopify",
+            "country": "US",
+            "currency": "USD",
+            "has_email": true,
+            "apps": [
+              "Klaviyo",
+              "Yotpo",
+              "Omnisend",
+              "PayPal",
+              "Apple Pay",
+              "Shop Pay"
+            ]
+          },
+          {
+            "domain": "lovelesscafe.com",
+            "name": "Loveless Cafe",
+            "platform": "Shopify",
+            "country": "US",
+            "currency": "USD",
+            "has_email": true,
+            "apps": [
+              "Judge.me",
+              "Omnisend",
+              "Stripe",
+              "PayPal",
+              "Apple Pay",
+              "Shop Pay"
+            ]
+          },
+          {
+            "domain": "negrinicases.com",
+            "name": "Negrini Cases",
+            "platform": "WooCommerce",
+            "country": "US",
+            "currency": "USD",
+            "has_email": true,
+            "apps": [
+              "Omnisend",
+              "PayPal",
+              "Meta Pixel",
+              "Google Tag Manager",
+              "Google Analytics 4",
+              "Microsoft Clarity"
+            ]
+          },
+          {
+            "domain": "aquatropicswim.com",
+            "name": "Aqua Tropic Swimwear",
+            "platform": "Shopify",
+            "country": "US",
+            "currency": "USD",
+            "has_email": true,
+            "apps": [
+              "Klaviyo",
+              "Omnisend",
+              "Loox",
+              "Klarna",
+              "PayPal",
+              "Apple Pay"
+            ]
+          },
+          {
+            "domain": "shinecosmetics.com",
+            "name": "Shinecosmetics",
+            "platform": "Shopify",
+            "country": "US",
+            "currency": "USD",
+            "has_email": true,
+            "apps": [
+              "Postscript",
+              "Omnisend",
+              "Recharge",
+              "PayPal",
+              "Apple Pay",
+              "Shop Pay"
+            ]
+          }
+        ]
+      },
+      "overlap_count": 78,
+      "overlap_pct_of_smaller": 21.0,
+      "lead_ratio": 11.94
+    },
+    "klaviyo_vs_mailchimp": {
+      "a": {
+        "name": "Klaviyo",
+        "total": 4441,
+        "overall_pct": 6.52,
+        "shopify_count": 4170,
+        "shopify_pct": 7.83,
+        "woocommerce_count": 271,
+        "woocommerce_pct": 1.82,
+        "shopify_share_of_app_pct": 93.9,
+        "email_count": 2455,
+        "email_pct": 55.3,
+        "median_usd_price": 37.0,
+        "usd_price_sample_n": 455,
+        "avg_detected_apps": 5.75,
+        "top_countries": [
+          {
+            "code": "US",
+            "name": "United States",
+            "count": 2179,
+            "share_of_known_pct": 55.1
+          },
+          {
+            "code": "GB",
+            "name": "United Kingdom",
+            "count": 521,
+            "share_of_known_pct": 13.2
+          },
+          {
+            "code": "AU",
+            "name": "Australia",
+            "count": 257,
+            "share_of_known_pct": 6.5
+          },
+          {
+            "code": "CA",
+            "name": "Canada",
+            "count": 145,
+            "share_of_known_pct": 3.7
+          },
+          {
+            "code": "FR",
+            "name": "France",
+            "count": 140,
+            "share_of_known_pct": 3.5
+          },
+          {
+            "code": "DE",
+            "name": "Germany",
+            "count": 119,
+            "share_of_known_pct": 3.0
+          }
+        ],
+        "top_companions": [
+          {
+            "app": "Meta Pixel",
+            "count": 2396,
+            "co_install_pct": 54.0
+          },
+          {
+            "app": "Google Analytics 4",
+            "count": 2038,
+            "co_install_pct": 45.9
+          },
+          {
+            "app": "Google Tag Manager",
+            "count": 1760,
+            "co_install_pct": 39.6
+          },
+          {
+            "app": "Shop Pay",
+            "count": 1534,
+            "co_install_pct": 34.5
+          },
+          {
+            "app": "Apple Pay",
+            "count": 1377,
+            "co_install_pct": 31.0
+          },
+          {
+            "app": "PayPal",
+            "count": 1230,
+            "co_install_pct": 27.7
+          },
+          {
+            "app": "WPML",
+            "count": 1093,
+            "co_install_pct": 24.6
+          },
+          {
+            "app": "Judge.me",
+            "count": 1041,
+            "co_install_pct": 23.4
+          }
+        ],
+        "sample_stores": [
+          {
+            "domain": "beadsofcambay.com",
+            "name": "Beadsofcambay.com",
+            "platform": "Shopify",
+            "country": "US",
+            "currency": "USD",
+            "has_email": true,
+            "apps": [
+              "Attentive",
+              "Google Analytics",
+              "Gorgias",
+              "Hotjar",
+              "Judge.me",
+              "Klaviyo"
+            ]
+          },
+          {
+            "domain": "geometry.house",
+            "name": "GEOMETRY",
+            "platform": "Shopify",
+            "country": "US",
+            "currency": "USD",
+            "has_email": true,
+            "apps": [
+              "Algolia",
+              "Google Analytics",
+              "Google Tag Manager",
+              "Gorgias",
+              "Judge.me",
+              "Klaviyo"
+            ]
+          },
+          {
+            "domain": "ozarke.com",
+            "name": "ozarke.com",
+            "platform": "Shopify",
+            "country": "US",
+            "currency": "USD",
+            "has_email": true,
+            "apps": [
+              "Google Analytics",
+              "Google Tag Manager",
+              "Gorgias",
+              "Hotjar",
+              "Judge.me",
+              "Klarna"
+            ]
+          },
+          {
+            "domain": "savoryspiceshop.com",
+            "name": "Savory Spice Shop, LLC",
+            "platform": "Shopify",
+            "country": "US",
+            "currency": "USD",
+            "has_email": true,
+            "apps": [
+              "Gorgias",
+              "Instafeed",
+              "Klaviyo",
+              "Rebuy",
+              "Searchanise",
+              "Swym Wishlist"
+            ]
+          },
+          {
+            "domain": "maxpedition.com",
+            "name": "MAXPEDITION",
+            "platform": "Shopify",
+            "country": "US",
+            "currency": "USD",
+            "has_email": true,
+            "apps": [
+              "Bold Subscriptions",
+              "Frequently Bought Together",
+              "Google Analytics",
+              "Google Tag Manager",
+              "Hotjar",
+              "Klaviyo"
+            ]
+          },
+          {
+            "domain": "kyliecosmetics.com",
+            "name": "Kylie Cosmetics by Kylie Jenner",
+            "platform": "Shopify",
+            "country": "US",
+            "currency": "USD",
+            "has_email": true,
+            "apps": [
+              "Klaviyo",
+              "Yotpo",
+              "TikTok Pixel",
+              "Google Tag Manager",
+              "Klarna",
+              "Afterpay"
+            ]
+          },
+          {
+            "domain": "realgoodfoods.com",
+            "name": "Real Good Foods",
+            "platform": "Shopify",
+            "country": "US",
+            "currency": "USD",
+            "has_email": true,
+            "apps": [
+              "Attentive",
+              "Instafeed",
+              "Judge.me",
+              "Klaviyo",
+              "Yotpo",
+              "Yotpo Loyalty"
+            ]
+          },
+          {
+            "domain": "medifyair.com",
+            "name": "New Balance",
+            "platform": "Shopify",
+            "country": "US",
+            "currency": "USD",
+            "has_email": true,
+            "apps": [
+              "Accessibe",
+              "Elevar",
+              "Google Tag Manager",
+              "Hotjar",
+              "Instafeed",
+              "Klaviyo"
+            ]
+          },
+          {
+            "domain": "alaskaglacial.com",
+            "name": "Alaska Glacial Essentials Skincare",
+            "platform": "Shopify",
+            "country": "US",
+            "currency": "USD",
+            "has_email": true,
+            "apps": [
+              "Afterpay",
+              "Frequently Bought Together",
+              "Google Analytics",
+              "Instafeed",
+              "Klaviyo",
+              "Meta Pixel"
+            ]
+          },
+          {
+            "domain": "alvarpet.com",
+            "name": "Alvar Pet",
+            "platform": "Shopify",
+            "country": "US",
+            "currency": "EUR",
+            "has_email": true,
+            "apps": [
+              "Klaviyo",
+              "Judge.me",
+              "Gorgias",
+              "Yotpo",
+              "TikTok Pixel",
+              "Google Tag Manager"
+            ]
+          }
+        ]
+      },
+      "b": {
+        "name": "Mailchimp",
+        "total": 3766,
+        "overall_pct": 5.53,
+        "shopify_count": 1765,
+        "shopify_pct": 3.31,
+        "woocommerce_count": 2001,
+        "woocommerce_pct": 13.47,
+        "shopify_share_of_app_pct": 46.9,
+        "email_count": 1813,
+        "email_pct": 48.1,
+        "median_usd_price": 34.95,
+        "usd_price_sample_n": 231,
+        "avg_detected_apps": 4.77,
+        "top_countries": [
+          {
+            "code": "US",
+            "name": "United States",
+            "count": 1383,
+            "share_of_known_pct": 45.0
+          },
+          {
+            "code": "GB",
+            "name": "United Kingdom",
+            "count": 493,
+            "share_of_known_pct": 16.1
+          },
+          {
+            "code": "CA",
+            "name": "Canada",
+            "count": 159,
+            "share_of_known_pct": 5.2
+          },
+          {
+            "code": "AU",
+            "name": "Australia",
+            "count": 151,
+            "share_of_known_pct": 4.9
+          },
+          {
+            "code": "FR",
+            "name": "France",
+            "count": 109,
+            "share_of_known_pct": 3.5
+          },
+          {
+            "code": "IT",
+            "name": "Italy",
+            "count": 84,
+            "share_of_known_pct": 2.7
+          }
+        ],
+        "top_companions": [
+          {
+            "app": "Google Analytics 4",
+            "count": 2183,
+            "co_install_pct": 58.0
+          },
+          {
+            "app": "Meta Pixel",
+            "count": 1496,
+            "co_install_pct": 39.7
+          },
+          {
+            "app": "Yoast SEO",
+            "count": 1274,
+            "co_install_pct": 33.8
+          },
+          {
+            "app": "Google Tag Manager",
+            "count": 1176,
+            "co_install_pct": 31.2
+          },
+          {
+            "app": "Contact Form 7",
+            "count": 910,
+            "co_install_pct": 24.2
+          },
+          {
+            "app": "PayPal",
+            "count": 661,
+            "co_install_pct": 17.6
+          },
+          {
+            "app": "WPML",
+            "count": 645,
+            "co_install_pct": 17.1
+          },
+          {
+            "app": "Shop Pay",
+            "count": 636,
+            "co_install_pct": 16.9
+          }
+        ],
+        "sample_stores": [
+          {
+            "domain": "neweracap.com",
+            "name": "New Era Cap",
+            "platform": "Shopify",
+            "country": "US",
+            "currency": "USD",
+            "has_email": true,
+            "apps": [
+              "Klaviyo",
+              "Gorgias",
+              "Yotpo",
+              "Mailchimp",
+              "Postscript",
+              "Zendesk"
+            ]
+          },
+          {
+            "domain": "mindbodygreen.com",
+            "name": "mindbodygreen",
+            "platform": "Shopify",
+            "country": "US",
+            "currency": "USD",
+            "has_email": true,
+            "apps": [
+              "Klaviyo",
+              "Mailchimp",
+              "HubSpot",
+              "Zendesk",
+              "Okendo",
+              "PayPal"
+            ]
+          },
+          {
+            "domain": "butcherbox.com",
+            "name": "ButcherBox",
+            "platform": "Shopify",
+            "country": "US",
+            "currency": "USD",
+            "has_email": true,
+            "apps": [
+              "Klaviyo",
+              "Mailchimp",
+              "Postscript",
+              "HubSpot",
+              "Zendesk",
+              "Stripe"
+            ]
+          },
+          {
+            "domain": "revo.com",
+            "name": "Revo",
+            "platform": "Shopify",
+            "country": "US",
+            "currency": "USD",
+            "has_email": true,
+            "apps": [
+              "Klaviyo",
+              "Mailchimp",
+              "Attentive",
+              "Okendo",
+              "PayPal",
+              "Apple Pay"
+            ]
+          },
+          {
+            "domain": "innbeautyproject.com",
+            "name": "InnBeauty Project",
+            "platform": "Shopify",
+            "country": "US",
+            "currency": "USD",
+            "has_email": true,
+            "apps": [
+              "Klaviyo",
+              "Gorgias",
+              "Yotpo",
+              "Mailchimp",
+              "Postscript",
+              "Recharge"
+            ]
+          },
+          {
+            "domain": "keepyourcadence.com",
+            "name": "Cadence",
+            "platform": "Shopify",
+            "country": "US",
+            "currency": "USD",
+            "has_email": true,
+            "apps": [
+              "Klaviyo",
+              "Gorgias",
+              "Mailchimp",
+              "Postscript",
+              "Affirm",
+              "PayPal"
+            ]
+          },
+          {
+            "domain": "traditionalmedicinals.com",
+            "name": "Traditional Medicinals",
+            "platform": "Shopify",
+            "country": "US",
+            "currency": "USD",
+            "has_email": true,
+            "apps": [
+              "Klaviyo",
+              "Gorgias",
+              "Mailchimp",
+              "Recharge",
+              "Zendesk",
+              "PayPal"
+            ]
+          },
+          {
+            "domain": "milacares.com",
+            "name": "milacares.com",
+            "platform": "Shopify",
+            "country": "US",
+            "currency": "USD",
+            "has_email": true,
+            "apps": [
+              "Klaviyo",
+              "Yotpo",
+              "Mailchimp",
+              "Zendesk",
+              "Stripe",
+              "Apple Pay"
+            ]
+          },
+          {
+            "domain": "armoire.style",
+            "name": "Armoire Style",
+            "platform": "Shopify",
+            "country": "US",
+            "currency": "USD",
+            "has_email": true,
+            "apps": [
+              "Klaviyo",
+              "Yotpo",
+              "Mailchimp",
+              "Intercom",
+              "Apple Pay",
+              "Shop Pay"
+            ]
+          },
+          {
+            "domain": "chagrinvalleysoapandsalve.com",
+            "name": "Chagrin Valley Soap",
+            "platform": "Shopify",
+            "country": "US",
+            "currency": "USD",
+            "has_email": true,
+            "apps": [
+              "Klaviyo",
+              "Gorgias",
+              "Yotpo",
+              "Mailchimp",
+              "Recharge",
+              "PayPal"
+            ]
+          }
+        ]
+      },
+      "overlap_count": 493,
+      "overlap_pct_of_smaller": 13.1,
+      "lead_ratio": 1.18
+    },
+    "judgeme_vs_yotpo": {
+      "a": {
+        "name": "Judge.me",
+        "total": 2556,
+        "overall_pct": 3.75,
+        "shopify_count": 2547,
+        "shopify_pct": 4.78,
+        "woocommerce_count": 9,
+        "woocommerce_pct": 0.06,
+        "shopify_share_of_app_pct": 99.6,
+        "email_count": 1346,
+        "email_pct": 52.7,
+        "median_usd_price": 35.0,
+        "usd_price_sample_n": 379,
+        "avg_detected_apps": 5.05,
+        "top_countries": [
+          {
+            "code": "US",
+            "name": "United States",
+            "count": 992,
+            "share_of_known_pct": 42.7
+          },
+          {
+            "code": "GB",
+            "name": "United Kingdom",
+            "count": 239,
+            "share_of_known_pct": 10.3
+          },
+          {
+            "code": "IN",
+            "name": "India",
+            "count": 232,
+            "share_of_known_pct": 10.0
+          },
+          {
+            "code": "AU",
+            "name": "Australia",
+            "count": 119,
+            "share_of_known_pct": 5.1
+          },
+          {
+            "code": "FR",
+            "name": "France",
+            "count": 114,
+            "share_of_known_pct": 4.9
+          },
+          {
+            "code": "CA",
+            "name": "Canada",
+            "count": 112,
+            "share_of_known_pct": 4.8
+          }
+        ],
+        "top_companions": [
+          {
+            "app": "Meta Pixel",
+            "count": 1280,
+            "co_install_pct": 50.1
+          },
+          {
+            "app": "Klaviyo",
+            "count": 1041,
+            "co_install_pct": 40.7
+          },
+          {
+            "app": "Google Analytics 4",
+            "count": 1002,
+            "co_install_pct": 39.2
+          },
+          {
+            "app": "Shop Pay",
+            "count": 716,
+            "co_install_pct": 28.0
+          },
+          {
+            "app": "Google Tag Manager",
+            "count": 698,
+            "co_install_pct": 27.3
+          },
+          {
+            "app": "Apple Pay",
+            "count": 632,
+            "co_install_pct": 24.7
+          },
+          {
+            "app": "WPML",
+            "count": 625,
+            "co_install_pct": 24.5
+          },
+          {
+            "app": "PayPal",
+            "count": 602,
+            "co_install_pct": 23.6
+          }
+        ],
+        "sample_stores": [
+          {
+            "domain": "beadsofcambay.com",
+            "name": "Beadsofcambay.com",
+            "platform": "Shopify",
+            "country": "US",
+            "currency": "USD",
+            "has_email": true,
+            "apps": [
+              "Attentive",
+              "Google Analytics",
+              "Gorgias",
+              "Hotjar",
+              "Judge.me",
+              "Klaviyo"
+            ]
+          },
+          {
+            "domain": "geometry.house",
+            "name": "GEOMETRY",
+            "platform": "Shopify",
+            "country": "US",
+            "currency": "USD",
+            "has_email": true,
+            "apps": [
+              "Algolia",
+              "Google Analytics",
+              "Google Tag Manager",
+              "Gorgias",
+              "Judge.me",
+              "Klaviyo"
+            ]
+          },
+          {
+            "domain": "ozarke.com",
+            "name": "ozarke.com",
+            "platform": "Shopify",
+            "country": "US",
+            "currency": "USD",
+            "has_email": true,
+            "apps": [
+              "Google Analytics",
+              "Google Tag Manager",
+              "Gorgias",
+              "Hotjar",
+              "Judge.me",
+              "Klarna"
+            ]
+          },
+          {
+            "domain": "haydenla.com",
+            "name": "Hayden Los Angeles D2C",
+            "platform": "Shopify",
+            "country": "US",
+            "currency": "USD",
+            "has_email": true,
+            "apps": [
+              "Afterpay",
+              "Judge.me",
+              "PageFly",
+              "Trustpilot",
+              "HubSpot",
+              "PayPal"
+            ]
+          },
+          {
+            "domain": "painttube.tv",
+            "name": "PaintTube.tv",
+            "platform": "Shopify",
+            "country": "US",
+            "currency": "USD",
+            "has_email": true,
+            "apps": [
+              "Boost Commerce",
+              "Elfsight",
+              "Frequently Bought Together",
+              "GemPages",
+              "Google Analytics",
+              "Google Tag Manager"
+            ]
+          },
+          {
+            "domain": "realgoodfoods.com",
+            "name": "Real Good Foods",
+            "platform": "Shopify",
+            "country": "US",
+            "currency": "USD",
+            "has_email": true,
+            "apps": [
+              "Attentive",
+              "Instafeed",
+              "Judge.me",
+              "Klaviyo",
+              "Yotpo",
+              "Yotpo Loyalty"
+            ]
+          },
+          {
+            "domain": "alvarpet.com",
+            "name": "Alvar Pet",
+            "platform": "Shopify",
+            "country": "US",
+            "currency": "EUR",
+            "has_email": true,
+            "apps": [
+              "Klaviyo",
+              "Judge.me",
+              "Gorgias",
+              "Yotpo",
+              "TikTok Pixel",
+              "Google Tag Manager"
+            ]
+          },
+          {
+            "domain": "appaman.com",
+            "name": "Appaman",
+            "platform": "Shopify",
+            "country": "US",
+            "currency": "USD",
+            "has_email": true,
+            "apps": [
+              "Klaviyo",
+              "Judge.me",
+              "Gorgias",
+              "Postscript",
+              "Zendesk",
+              "PayPal"
+            ]
+          },
+          {
+            "domain": "driftaway.coffee",
+            "name": "DRIFTAWAY",
+            "platform": "Shopify",
+            "country": "US",
+            "currency": "USD",
+            "has_email": true,
+            "apps": [
+              "Judge.me",
+              "Gorgias",
+              "Mailchimp",
+              "Stripe",
+              "PayPal",
+              "Apple Pay"
+            ]
+          },
+          {
+            "domain": "sprinly.com",
+            "name": "Sprinly",
+            "platform": "Shopify",
+            "country": "US",
+            "currency": "USD",
+            "has_email": true,
+            "apps": [
+              "Klaviyo",
+              "Judge.me",
+              "Gorgias",
+              "Recharge",
+              "PayPal",
+              "Apple Pay"
+            ]
+          }
+        ]
+      },
+      "b": {
+        "name": "Yotpo",
+        "total": 798,
+        "overall_pct": 1.17,
+        "shopify_count": 782,
+        "shopify_pct": 1.47,
+        "woocommerce_count": 16,
+        "woocommerce_pct": 0.11,
+        "shopify_share_of_app_pct": 98.0,
+        "email_count": 434,
+        "email_pct": 54.4,
+        "median_usd_price": 37.0,
+        "usd_price_sample_n": 117,
+        "avg_detected_apps": 6.97,
+        "top_countries": [
+          {
+            "code": "US",
+            "name": "United States",
+            "count": 442,
+            "share_of_known_pct": 63.8
+          },
+          {
+            "code": "GB",
+            "name": "United Kingdom",
+            "count": 72,
+            "share_of_known_pct": 10.4
+          },
+          {
+            "code": "AU",
+            "name": "Australia",
+            "count": 44,
+            "share_of_known_pct": 6.3
+          },
+          {
+            "code": "FR",
+            "name": "France",
+            "count": 25,
+            "share_of_known_pct": 3.6
+          },
+          {
+            "code": "CA",
+            "name": "Canada",
+            "count": 24,
+            "share_of_known_pct": 3.5
+          },
+          {
+            "code": "DE",
+            "name": "Germany",
+            "count": 12,
+            "share_of_known_pct": 1.7
+          }
+        ],
+        "top_companions": [
+          {
+            "app": "Klaviyo",
+            "count": 549,
+            "co_install_pct": 68.8
+          },
+          {
+            "app": "Meta Pixel",
+            "count": 469,
+            "co_install_pct": 58.8
+          },
+          {
+            "app": "Google Analytics 4",
+            "count": 396,
+            "co_install_pct": 49.6
+          },
+          {
+            "app": "Google Tag Manager",
+            "count": 369,
+            "co_install_pct": 46.2
+          },
+          {
+            "app": "Shop Pay",
+            "count": 334,
+            "co_install_pct": 41.9
+          },
+          {
+            "app": "Apple Pay",
+            "count": 292,
+            "co_install_pct": 36.6
+          },
+          {
+            "app": "PayPal",
+            "count": 280,
+            "co_install_pct": 35.1
+          },
+          {
+            "app": "WPML",
+            "count": 206,
+            "co_install_pct": 25.8
+          }
+        ],
+        "sample_stores": [
+          {
+            "domain": "ozarke.com",
+            "name": "ozarke.com",
+            "platform": "Shopify",
+            "country": "US",
+            "currency": "USD",
+            "has_email": true,
+            "apps": [
+              "Google Analytics",
+              "Google Tag Manager",
+              "Gorgias",
+              "Hotjar",
+              "Judge.me",
+              "Klarna"
+            ]
+          },
+          {
+            "domain": "savoryspiceshop.com",
+            "name": "Savory Spice Shop, LLC",
+            "platform": "Shopify",
+            "country": "US",
+            "currency": "USD",
+            "has_email": true,
+            "apps": [
+              "Gorgias",
+              "Instafeed",
+              "Klaviyo",
+              "Rebuy",
+              "Searchanise",
+              "Swym Wishlist"
+            ]
+          },
+          {
+            "domain": "kyliecosmetics.com",
+            "name": "Kylie Cosmetics by Kylie Jenner",
+            "platform": "Shopify",
+            "country": "US",
+            "currency": "USD",
+            "has_email": true,
+            "apps": [
+              "Klaviyo",
+              "Yotpo",
+              "TikTok Pixel",
+              "Google Tag Manager",
+              "Klarna",
+              "Afterpay"
+            ]
+          },
+          {
+            "domain": "realgoodfoods.com",
+            "name": "Real Good Foods",
+            "platform": "Shopify",
+            "country": "US",
+            "currency": "USD",
+            "has_email": true,
+            "apps": [
+              "Attentive",
+              "Instafeed",
+              "Judge.me",
+              "Klaviyo",
+              "Yotpo",
+              "Yotpo Loyalty"
+            ]
+          },
+          {
+            "domain": "medifyair.com",
+            "name": "New Balance",
+            "platform": "Shopify",
+            "country": "US",
+            "currency": "USD",
+            "has_email": true,
+            "apps": [
+              "Accessibe",
+              "Elevar",
+              "Google Tag Manager",
+              "Hotjar",
+              "Instafeed",
+              "Klaviyo"
+            ]
+          },
+          {
+            "domain": "alaskaglacial.com",
+            "name": "Alaska Glacial Essentials Skincare",
+            "platform": "Shopify",
+            "country": "US",
+            "currency": "USD",
+            "has_email": true,
+            "apps": [
+              "Afterpay",
+              "Frequently Bought Together",
+              "Google Analytics",
+              "Instafeed",
+              "Klaviyo",
+              "Meta Pixel"
+            ]
+          },
+          {
+            "domain": "alvarpet.com",
+            "name": "Alvar Pet",
+            "platform": "Shopify",
+            "country": "US",
+            "currency": "EUR",
+            "has_email": true,
+            "apps": [
+              "Klaviyo",
+              "Judge.me",
+              "Gorgias",
+              "Yotpo",
+              "TikTok Pixel",
+              "Google Tag Manager"
+            ]
+          },
+          {
+            "domain": "neweracap.com",
+            "name": "New Era Cap",
+            "platform": "Shopify",
+            "country": "US",
+            "currency": "USD",
+            "has_email": true,
+            "apps": [
+              "Klaviyo",
+              "Gorgias",
+              "Yotpo",
+              "Mailchimp",
+              "Postscript",
+              "Zendesk"
+            ]
+          },
+          {
+            "domain": "bareminerals.com",
+            "name": "bareMinerals",
+            "platform": "Shopify",
+            "country": "US",
+            "currency": "USD",
+            "has_email": true,
+            "apps": [
+              "Klaviyo",
+              "Gorgias",
+              "Yotpo",
+              "Okendo",
+              "PayPal",
+              "Apple Pay"
+            ]
+          },
+          {
+            "domain": "bearpaw.com",
+            "name": "Bearpaw.com",
+            "platform": "Shopify",
+            "country": "US",
+            "currency": "USD",
+            "has_email": true,
+            "apps": [
+              "Klaviyo",
+              "Yotpo",
+              "Attentive",
+              "Postscript",
+              "Zendesk",
+              "Loox"
+            ]
+          }
+        ]
+      },
+      "overlap_count": 78,
+      "overlap_pct_of_smaller": 9.8,
+      "lead_ratio": 3.2
+    },
+    "shopify_vs_woocommerce": {
+      "shopify": {
+        "total": 53259,
+        "share_pct": 78.19,
+        "with_apps": 10787,
+        "with_apps_pct": 20.3,
+        "avg_apps": 0.87,
+        "email_count": 5320,
+        "email_pct": 10.0,
+        "median_usd_price": 35.99,
+        "usd_price_sample_n": 2433,
+        "top_apps": [
+          {
+            "app": "Meta Pixel",
+            "category": "Analytics & Pixels",
+            "total": 7848,
+            "overall_pct": 11.52,
+            "shopify": 4885,
+            "shopify_pct": 9.17,
+            "woocommerce": 2963,
+            "woocommerce_pct": 19.95,
+            "email_pct": 51.6
+          },
+          {
+            "app": "Google Analytics 4",
+            "category": "Analytics & Pixels",
+            "total": 12768,
+            "overall_pct": 18.75,
+            "shopify": 4373,
+            "shopify_pct": 8.21,
+            "woocommerce": 8395,
+            "woocommerce_pct": 56.52,
+            "email_pct": 52.1
+          },
+          {
+            "app": "Klaviyo",
+            "category": "Email & SMS",
+            "total": 4441,
+            "overall_pct": 6.52,
+            "shopify": 4170,
+            "shopify_pct": 7.83,
+            "woocommerce": 271,
+            "woocommerce_pct": 1.82,
+            "email_pct": 55.3
+          },
+          {
+            "app": "Shop Pay",
+            "category": "Payments & BNPL",
+            "total": 3252,
+            "overall_pct": 4.77,
+            "shopify": 3251,
+            "shopify_pct": 6.1,
+            "woocommerce": 1,
+            "woocommerce_pct": 0.01,
+            "email_pct": 62.5
+          },
+          {
+            "app": "Google Tag Manager",
+            "category": "Analytics & Pixels",
+            "total": 7844,
+            "overall_pct": 11.52,
+            "shopify": 3245,
+            "shopify_pct": 6.09,
+            "woocommerce": 4599,
+            "woocommerce_pct": 30.96,
+            "email_pct": 53.3
+          },
+          {
+            "app": "Apple Pay",
+            "category": "Payments & BNPL",
+            "total": 3011,
+            "overall_pct": 4.42,
+            "shopify": 3004,
+            "shopify_pct": 5.64,
+            "woocommerce": 7,
+            "woocommerce_pct": 0.05,
+            "email_pct": 71.8
+          },
+          {
+            "app": "WPML",
+            "category": "SEO & Builders",
+            "total": 3977,
+            "overall_pct": 5.84,
+            "shopify": 2674,
+            "shopify_pct": 5.02,
+            "woocommerce": 1303,
+            "woocommerce_pct": 8.77,
+            "email_pct": 23.7
+          },
+          {
+            "app": "PayPal",
+            "category": "Payments & BNPL",
+            "total": 3254,
+            "overall_pct": 4.78,
+            "shopify": 2655,
+            "shopify_pct": 4.99,
+            "woocommerce": 599,
+            "woocommerce_pct": 4.03,
+            "email_pct": 68.0
+          },
+          {
+            "app": "Judge.me",
+            "category": "Reviews & Loyalty",
+            "total": 2556,
+            "overall_pct": 3.75,
+            "shopify": 2547,
+            "shopify_pct": 4.78,
+            "woocommerce": 9,
+            "woocommerce_pct": 0.06,
+            "email_pct": 52.7
+          },
+          {
+            "app": "Mailchimp",
+            "category": "Email & SMS",
+            "total": 3766,
+            "overall_pct": 5.53,
+            "shopify": 1765,
+            "shopify_pct": 3.31,
+            "woocommerce": 2001,
+            "woocommerce_pct": 13.47,
+            "email_pct": 48.1
+          },
+          {
+            "app": "Microsoft Clarity",
+            "category": "Analytics & Pixels",
+            "total": 1987,
+            "overall_pct": 2.92,
+            "shopify": 1323,
+            "shopify_pct": 2.48,
+            "woocommerce": 664,
+            "woocommerce_pct": 4.47,
+            "email_pct": 58.0
+          },
+          {
+            "app": "Klarna",
+            "category": "Payments & BNPL",
+            "total": 875,
+            "overall_pct": 1.28,
+            "shopify": 840,
+            "shopify_pct": 1.58,
+            "woocommerce": 35,
+            "woocommerce_pct": 0.24,
+            "email_pct": 54.3
+          }
+        ],
+        "top_countries": [
+          {
+            "code": "US",
+            "name": "United States",
+            "total": 10222,
+            "share_of_known_pct": 31.11,
+            "share_of_all_pct": 15.01,
+            "shopify": 5819,
+            "woocommerce": 4403,
+            "shopify_share_pct": 56.9,
+            "email_pct": 33.0
+          },
+          {
+            "code": "GB",
+            "name": "United Kingdom",
+            "total": 4664,
+            "share_of_known_pct": 14.19,
+            "share_of_all_pct": 6.85,
+            "shopify": 3364,
+            "woocommerce": 1300,
+            "shopify_share_pct": 72.1,
+            "email_pct": 22.4
+          },
+          {
+            "code": "AU",
+            "name": "Australia",
+            "total": 2150,
+            "share_of_known_pct": 6.54,
+            "share_of_all_pct": 3.16,
+            "shopify": 1752,
+            "woocommerce": 398,
+            "shopify_share_pct": 81.5,
+            "email_pct": 23.3
+          },
+          {
+            "code": "DE",
+            "name": "Germany",
+            "total": 2054,
+            "share_of_known_pct": 6.25,
+            "share_of_all_pct": 3.02,
+            "shopify": 1665,
+            "woocommerce": 389,
+            "shopify_share_pct": 81.1,
+            "email_pct": 14.0
+          },
+          {
+            "code": "CA",
+            "name": "Canada",
+            "total": 1381,
+            "share_of_known_pct": 4.2,
+            "share_of_all_pct": 2.03,
+            "shopify": 1090,
+            "woocommerce": 291,
+            "shopify_share_pct": 78.9,
+            "email_pct": 26.6
+          },
+          {
+            "code": "IN",
+            "name": "India",
+            "total": 1431,
+            "share_of_known_pct": 4.35,
+            "share_of_all_pct": 2.1,
+            "shopify": 866,
+            "woocommerce": 565,
+            "shopify_share_pct": 60.5,
+            "email_pct": 48.4
+          },
+          {
+            "code": "FR",
+            "name": "France",
+            "total": 1469,
+            "share_of_known_pct": 4.47,
+            "share_of_all_pct": 2.16,
+            "shopify": 861,
+            "woocommerce": 608,
+            "shopify_share_pct": 58.6,
+            "email_pct": 16.5
+          },
+          {
+            "code": "NL",
+            "name": "Netherlands",
+            "total": 846,
+            "share_of_known_pct": 2.57,
+            "share_of_all_pct": 1.24,
+            "shopify": 541,
+            "woocommerce": 305,
+            "shopify_share_pct": 63.9,
+            "email_pct": 22.7
+          }
+        ]
+      },
+      "woocommerce": {
+        "total": 14854,
+        "share_pct": 21.81,
+        "with_apps": 14161,
+        "with_apps_pct": 95.3,
+        "avg_apps": 3.23,
+        "email_count": 5943,
+        "email_pct": 40.0,
+        "median_usd_price": null,
+        "usd_price_sample_n": 6,
+        "top_apps": [
+          {
+            "app": "Google Analytics 4",
+            "category": "Analytics & Pixels",
+            "total": 12768,
+            "overall_pct": 18.75,
+            "shopify": 4373,
+            "shopify_pct": 8.21,
+            "woocommerce": 8395,
+            "woocommerce_pct": 56.52,
+            "email_pct": 52.1
+          },
+          {
+            "app": "Yoast SEO",
+            "category": "SEO & Builders",
+            "total": 8421,
+            "overall_pct": 12.36,
+            "shopify": 282,
+            "shopify_pct": 0.53,
+            "woocommerce": 8139,
+            "woocommerce_pct": 54.79,
+            "email_pct": 43.6
+          },
+          {
+            "app": "Contact Form 7",
+            "category": "SEO & Builders",
+            "total": 5688,
+            "overall_pct": 8.35,
+            "shopify": 104,
+            "shopify_pct": 0.2,
+            "woocommerce": 5584,
+            "woocommerce_pct": 37.59,
+            "email_pct": 59.6
+          },
+          {
+            "app": "Elementor",
+            "category": "SEO & Builders",
+            "total": 5363,
+            "overall_pct": 7.87,
+            "shopify": 88,
+            "shopify_pct": 0.17,
+            "woocommerce": 5275,
+            "woocommerce_pct": 35.51,
+            "email_pct": 41.3
+          },
+          {
+            "app": "Google Tag Manager",
+            "category": "Analytics & Pixels",
+            "total": 7844,
+            "overall_pct": 11.52,
+            "shopify": 3245,
+            "shopify_pct": 6.09,
+            "woocommerce": 4599,
+            "woocommerce_pct": 30.96,
+            "email_pct": 53.3
+          },
+          {
+            "app": "Meta Pixel",
+            "category": "Analytics & Pixels",
+            "total": 7848,
+            "overall_pct": 11.52,
+            "shopify": 4885,
+            "shopify_pct": 9.17,
+            "woocommerce": 2963,
+            "woocommerce_pct": 19.95,
+            "email_pct": 51.6
+          },
+          {
+            "app": "Mailchimp",
+            "category": "Email & SMS",
+            "total": 3766,
+            "overall_pct": 5.53,
+            "shopify": 1765,
+            "shopify_pct": 3.31,
+            "woocommerce": 2001,
+            "woocommerce_pct": 13.47,
+            "email_pct": 48.1
+          },
+          {
+            "app": "Stripe",
+            "category": "Payments & BNPL",
+            "total": 1547,
+            "overall_pct": 2.27,
+            "shopify": 83,
+            "shopify_pct": 0.16,
+            "woocommerce": 1464,
+            "woocommerce_pct": 9.86,
+            "email_pct": 45.1
+          },
+          {
+            "app": "WP Rocket",
+            "category": "SEO & Builders",
+            "total": 1351,
+            "overall_pct": 1.98,
+            "shopify": 39,
+            "shopify_pct": 0.07,
+            "woocommerce": 1312,
+            "woocommerce_pct": 8.83,
+            "email_pct": 51.4
+          },
+          {
+            "app": "WPML",
+            "category": "SEO & Builders",
+            "total": 3977,
+            "overall_pct": 5.84,
+            "shopify": 2674,
+            "shopify_pct": 5.02,
+            "woocommerce": 1303,
+            "woocommerce_pct": 8.77,
+            "email_pct": 23.7
+          },
+          {
+            "app": "WPBakery",
+            "category": "SEO & Builders",
+            "total": 1162,
+            "overall_pct": 1.71,
+            "shopify": 37,
+            "shopify_pct": 0.07,
+            "woocommerce": 1125,
+            "woocommerce_pct": 7.57,
+            "email_pct": 78.1
+          },
+          {
+            "app": "Gravity Forms",
+            "category": "SEO & Builders",
+            "total": 1091,
+            "overall_pct": 1.6,
+            "shopify": 27,
+            "shopify_pct": 0.05,
+            "woocommerce": 1064,
+            "woocommerce_pct": 7.16,
+            "email_pct": 56.5
+          }
+        ],
+        "top_countries": [
+          {
+            "code": "US",
+            "name": "United States",
+            "total": 10222,
+            "share_of_known_pct": 31.11,
+            "share_of_all_pct": 15.01,
+            "shopify": 5819,
+            "woocommerce": 4403,
+            "shopify_share_pct": 56.9,
+            "email_pct": 33.0
+          },
+          {
+            "code": "GB",
+            "name": "United Kingdom",
+            "total": 4664,
+            "share_of_known_pct": 14.19,
+            "share_of_all_pct": 6.85,
+            "shopify": 3364,
+            "woocommerce": 1300,
+            "shopify_share_pct": 72.1,
+            "email_pct": 22.4
+          },
+          {
+            "code": "FR",
+            "name": "France",
+            "total": 1469,
+            "share_of_known_pct": 4.47,
+            "share_of_all_pct": 2.16,
+            "shopify": 861,
+            "woocommerce": 608,
+            "shopify_share_pct": 58.6,
+            "email_pct": 16.5
+          },
+          {
+            "code": "IN",
+            "name": "India",
+            "total": 1431,
+            "share_of_known_pct": 4.35,
+            "share_of_all_pct": 2.1,
+            "shopify": 866,
+            "woocommerce": 565,
+            "shopify_share_pct": 60.5,
+            "email_pct": 48.4
+          },
+          {
+            "code": "IT",
+            "name": "Italy",
+            "total": 919,
+            "share_of_known_pct": 2.8,
+            "share_of_all_pct": 1.35,
+            "shopify": 430,
+            "woocommerce": 489,
+            "shopify_share_pct": 46.8,
+            "email_pct": 31.9
+          },
+          {
+            "code": "AU",
+            "name": "Australia",
+            "total": 2150,
+            "share_of_known_pct": 6.54,
+            "share_of_all_pct": 3.16,
+            "shopify": 1752,
+            "woocommerce": 398,
+            "shopify_share_pct": 81.5,
+            "email_pct": 23.3
+          },
+          {
+            "code": "DE",
+            "name": "Germany",
+            "total": 2054,
+            "share_of_known_pct": 6.25,
+            "share_of_all_pct": 3.02,
+            "shopify": 1665,
+            "woocommerce": 389,
+            "shopify_share_pct": 81.1,
+            "email_pct": 14.0
+          },
+          {
+            "code": "ES",
+            "name": "Spain",
+            "total": 619,
+            "share_of_known_pct": 1.88,
+            "share_of_all_pct": 0.91,
+            "shopify": 274,
+            "woocommerce": 345,
+            "shopify_share_pct": 44.3,
+            "email_pct": 31.8
+          }
+        ]
+      }
+    },
+    "workday_vs_ashby": {
+      "workday": {
+        "code": "wd",
+        "name": "Workday",
+        "tier": "Enterprise",
+        "companies": 1534,
+        "companies_pct": 37.75,
+        "jobs": 560710,
+        "jobs_pct": 71.82,
+        "avg_jobs_per_company": 365.5,
+        "median_jobs_per_company": 105,
+        "remote_jobs": 1599,
+        "remote_pct": 0.29,
+        "salary_disclosed_companies": 96,
+        "salary_disclosed_pct": 6.26,
+        "median_disclosed_max_salary_usd": 137900,
+        "tech_detected_companies": 543,
+        "ai_signal_companies": 33,
+        "ai_signal_pct": 2.15,
+        "anthropic_companies": 20,
+        "openai_companies": 5,
+        "mcp_companies": 12,
+        "top_employers": [
+          {
+            "company": "O'Reilly Auto Parts",
+            "domain": "oreillyauto.com",
+            "portal": "oreillyauto.wd1.myworkdayjobs.com",
+            "jobs": 19197,
+            "remote_jobs": 0,
+            "max_salary_usd": 0,
+            "tech_signals": []
+          },
+          {
+            "company": "Dollar Tree",
+            "domain": "dollartree.com",
+            "portal": "dollartree.wd5.myworkdayjobs.com",
+            "jobs": 18662,
+            "remote_jobs": 0,
+            "max_salary_usd": 0,
+            "tech_signals": []
+          },
+          {
+            "company": "CVS Health",
+            "domain": "cvshealth.com",
+            "portal": "cvshealth.wd1.myworkdayjobs.com",
+            "jobs": 17977,
+            "remote_jobs": 0,
+            "max_salary_usd": 0,
+            "tech_signals": []
+          },
+          {
+            "company": "Myview",
+            "domain": "",
+            "portal": "myview.wd3.myworkdayjobs.com",
+            "jobs": 15213,
+            "remote_jobs": 0,
+            "max_salary_usd": 0,
+            "tech_signals": []
+          },
+          {
+            "company": "Lowe's",
+            "domain": "lowes.com",
+            "portal": "lowes.wd5.myworkdayjobs.com",
+            "jobs": 12897,
+            "remote_jobs": 0,
+            "max_salary_usd": 0,
+            "tech_signals": []
+          },
+          {
+            "company": "TJX Companies",
+            "domain": "tjx.com",
+            "portal": "tjx.wd1.myworkdayjobs.com",
+            "jobs": 10408,
+            "remote_jobs": 0,
+            "max_salary_usd": 0,
+            "tech_signals": []
+          },
+          {
+            "company": "RTX (Raytheon)",
+            "domain": "rtx.com",
+            "portal": "globalhr.wd5.myworkdayjobs.com",
+            "jobs": 4550,
+            "remote_jobs": 0,
+            "max_salary_usd": 0,
+            "tech_signals": [
+              "SAP"
+            ]
+          },
+          {
+            "company": "Whataburger",
+            "domain": "whataburger.com",
+            "portal": "whataburger.wd5.myworkdayjobs.com",
+            "jobs": 4287,
+            "remote_jobs": 0,
+            "max_salary_usd": 0,
+            "tech_signals": []
+          },
+          {
+            "company": "PwC",
+            "domain": "pwc.com",
+            "portal": "pwc.wd3.myworkdayjobs.com",
+            "jobs": 3721,
+            "remote_jobs": 0,
+            "max_salary_usd": 0,
+            "tech_signals": [
+              "SAP"
+            ]
+          },
+          {
+            "company": "Northrop Grumman",
+            "domain": "northropgrumman.com",
+            "portal": "ngc.wd1.myworkdayjobs.com",
+            "jobs": 3703,
+            "remote_jobs": 0,
+            "max_salary_usd": 0,
+            "tech_signals": []
+          }
+        ],
+        "top_tech": [
+          {
+            "tech": "Workday",
+            "companies": 116,
+            "pct": 7.6
+          },
+          {
+            "tech": "Python",
+            "companies": 101,
+            "pct": 6.6
+          },
+          {
+            "tech": "Salesforce",
+            "companies": 93,
+            "pct": 6.1
+          },
+          {
+            "tech": "SAP",
+            "companies": 82,
+            "pct": 5.3
+          },
+          {
+            "tech": "Java",
+            "companies": 63,
+            "pct": 4.1
+          },
+          {
+            "tech": "AWS",
+            "companies": 62,
+            "pct": 4.0
+          },
+          {
+            "tech": "Azure",
+            "companies": 49,
+            "pct": 3.2
+          },
+          {
+            "tech": "Power BI",
+            "companies": 46,
+            "pct": 3.0
+          },
+          {
+            "tech": "C++",
+            "companies": 39,
+            "pct": 2.5
+          },
+          {
+            "tech": "React",
+            "companies": 33,
+            "pct": 2.2
+          }
+        ]
+      },
+      "ashby": {
+        "code": "ab",
+        "name": "Ashby",
+        "tier": "AI & Modern Tech",
+        "companies": 502,
+        "companies_pct": 12.35,
+        "jobs": 11899,
+        "jobs_pct": 1.52,
+        "avg_jobs_per_company": 23.7,
+        "median_jobs_per_company": 8,
+        "remote_jobs": 6009,
+        "remote_pct": 50.5,
+        "salary_disclosed_companies": 325,
+        "salary_disclosed_pct": 64.74,
+        "median_disclosed_max_salary_usd": 280000,
+        "tech_detected_companies": 421,
+        "ai_signal_companies": 174,
+        "ai_signal_pct": 34.66,
+        "anthropic_companies": 101,
+        "openai_companies": 43,
+        "mcp_companies": 33,
+        "top_employers": [
+          {
+            "company": "OpenAI",
+            "domain": "openai.com",
+            "slug": "openai",
+            "jobs": 838,
+            "remote_jobs": 585,
+            "max_salary_usd": 850000,
+            "tech_signals": [
+              "OpenAI",
+              "Azure",
+              "Kubernetes",
+              "Terraform",
+              "Kafka"
+            ]
+          },
+          {
+            "company": "AirWallex",
+            "domain": "airwallex.com",
+            "slug": "airwallex",
+            "jobs": 487,
+            "remote_jobs": 186,
+            "max_salary_usd": 475000,
+            "tech_signals": [
+              "Python",
+              "Java"
+            ]
+          },
+          {
+            "company": "Harvey",
+            "domain": "harvey.ai",
+            "slug": "harvey",
+            "jobs": 387,
+            "remote_jobs": 313,
+            "max_salary_usd": 450000,
+            "tech_signals": []
+          },
+          {
+            "company": "Snowflake",
+            "domain": "snowflake.com",
+            "slug": "snowflake",
+            "jobs": 377,
+            "remote_jobs": 172,
+            "max_salary_usd": 475000,
+            "tech_signals": [
+              "Snowflake",
+              "BigQuery",
+              "Redshift",
+              "Spark",
+              "Python"
+            ]
+          },
+          {
+            "company": "Legora",
+            "domain": "legora.com",
+            "slug": "legora",
+            "jobs": 342,
+            "remote_jobs": 1,
+            "max_salary_usd": 508000,
+            "tech_signals": [
+              "AWS",
+              "GCP",
+              "Azure",
+              "Kubernetes",
+              "Terraform"
+            ]
+          },
+          {
+            "company": "Applied",
+            "domain": "applied.co",
+            "slug": "applied",
+            "jobs": 325,
+            "remote_jobs": 1,
+            "max_salary_usd": 423000,
+            "tech_signals": [
+              "PyTorch",
+              "CUDA",
+              "C++",
+              "NetSuite"
+            ]
+          },
+          {
+            "company": "Sierra",
+            "domain": "sierra.ai",
+            "slug": "sierra",
+            "jobs": 197,
+            "remote_jobs": 22,
+            "max_salary_usd": 520000,
+            "tech_signals": [
+              "TypeScript",
+              "React",
+              "Salesforce"
+            ]
+          },
+          {
+            "company": "Base Power",
+            "domain": "basepowercompany.com",
+            "slug": "base-power",
+            "jobs": 194,
+            "remote_jobs": 1,
+            "max_salary_usd": 0,
+            "tech_signals": [
+              "AWS",
+              "GCP",
+              "Azure",
+              "Kubernetes",
+              "Docker"
+            ]
+          },
+          {
+            "company": "Skydio",
+            "domain": "skydio.com",
+            "slug": "skydio",
+            "jobs": 189,
+            "remote_jobs": 138,
+            "max_salary_usd": 240000,
+            "tech_signals": [
+              "PyTorch",
+              "Python",
+              "C++"
+            ]
+          },
+          {
+            "company": "Ramp",
+            "domain": "ramp.com",
+            "slug": "ramp",
+            "jobs": 179,
+            "remote_jobs": 166,
+            "max_salary_usd": 620000,
+            "tech_signals": [
+              "AWS",
+              "GCP",
+              "Azure",
+              "Terraform",
+              "Looker"
+            ]
+          }
+        ],
+        "top_tech": [
+          {
+            "tech": "Python",
+            "companies": 219,
+            "pct": 43.6
+          },
+          {
+            "tech": "TypeScript",
+            "companies": 187,
+            "pct": 37.3
+          },
+          {
+            "tech": "React",
+            "companies": 167,
+            "pct": 33.3
+          },
+          {
+            "tech": "AWS",
+            "companies": 154,
+            "pct": 30.7
+          },
+          {
+            "tech": "Kubernetes",
+            "companies": 102,
+            "pct": 20.3
+          },
+          {
+            "tech": "Anthropic",
+            "companies": 101,
+            "pct": 20.1
+          },
+          {
+            "tech": "PostgreSQL",
+            "companies": 96,
+            "pct": 19.1
+          },
+          {
+            "tech": "GCP",
+            "companies": 85,
+            "pct": 16.9
+          },
+          {
+            "tech": "Docker",
+            "companies": 62,
+            "pct": 12.4
+          },
+          {
+            "tech": "HubSpot",
+            "companies": 60,
+            "pct": 12.0
+          }
+        ]
+      }
+    }
+  }
+}

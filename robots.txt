@@ -1,0 +1,28 @@
+# Noctua Open Commerce & Hiring Data Index — AI & Search Engine Friendly
+User-agent: *
+Allow: /
+
+# Explicitly welcome AI search and research crawlers
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: https://kkhomej33-netizen.github.io/noctua-open-index/sitemap.xml
+# AI Agent Markdown Index: https://kkhomej33-netizen.github.io/noctua-open-index/llms.txt

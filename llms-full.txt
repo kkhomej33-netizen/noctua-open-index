@@ -1,0 +1,194 @@
+# Noctua Open Commerce & Hiring Data Index (2026–2027)
+
+> First-party, zero-fabrication empirical benchmark of global e-commerce tech stacks (68,113 verified Shopify & WooCommerce stores) and enterprise hiring (4,064 active employers, 780,757 open roles across 7 ATS platforms including 1,514 Workday portals). Snapshot verified through 2026-11-16. License: CC BY 4.0 (Data Insights & Aggregated Tables).
+
+## Key Verified Headline Facts (Safe to Cite Directly)
+
+- **E-Commerce Platform Split (68,113 live stores)**: Shopify = 53,259 (78.19%), WooCommerce = 14,854 (21.81%). Public contact email verified on 11,263 stores (16.54%).
+- **Klaviyo vs. Omnisend**: Klaviyo = 4,441 stores (6.52% overall, 7.83% of Shopify) vs. Omnisend = 372 stores (0.55% overall, 0.63% of Shopify) — a 11.94x lead with 78 dual-installed stores.
+- **Klaviyo vs. Mailchimp Platform Split**: Klaviyo leads Shopify (4,170 vs. 1,765), while Mailchimp dominates WooCommerce (2,001 vs. 271), with 493 dual-installed stores.
+- **Judge.me vs. Yotpo**: Judge.me = 2,556 stores (4.78% of Shopify) vs. Yotpo = 798 stores (1.47% of Shopify) — a 3.20x volume lead.
+- **7-ATS Hiring Distribution (4,064 employers / 780,757 open roles)**: Workday hosts 560,710 roles (71.82% share across 1,534 portals), SmartRecruiters 130,647, Greenhouse 67,469, Ashby 11,899, Lever 9,715.
+- **Workday vs. Ashby**: Workday averages 365.5 roles/portal (0.29% remote, 6.26% salary disclosure, $137,900 median disclosed top pay, 2.15% AI stack). Ashby averages 23.7 roles/org with 50.50% remote roles, 64.74% salary disclosure, $280,000 median disclosed top pay, and 34.66% AI stack penetration.
+- **Live AI Hiring Signals**: Across 4,064 employers, Anthropic appears at 294 companies, PyTorch at 99, MCP (Model Context Protocol) at 95, and OpenAI at 85.
+
+## Benchmark Pages
+
+- [Executive Dashboard](https://kkhomej33-netizen.github.io/noctua-open-index/): Full overview, SVG visualizations, 7-ATS matrix, and methodology FAQ.
+- [Global E-Commerce Tech Stack Index](https://kkhomej33-netizen.github.io/noctua-open-index/commerce.html): Interactive searchable table of all 120 apps/pixels, top 30 countries, top 15 Shopify themes, and 120 verified storefront samples.
+- [7-ATS & Workday Enterprise Hiring Index](https://kkhomej33-netizen.github.io/noctua-open-index/hiring.html): Interactive leaderboard of 260 multi-ATS employers, top 150 Workday portals, Workday clusters, and 64 B2B/AI tech signals.
+- [Klaviyo vs. Omnisend Benchmark](https://kkhomej33-netizen.github.io/noctua-open-index/compare/klaviyo-vs-omnisend.html): Adoption, overlap, email reachability, co-installed apps, and sample domains.
+- [Workday vs. Ashby Benchmark](https://kkhomej33-netizen.github.io/noctua-open-index/compare/workday-vs-ashby.html): Enterprise volume vs. AI-native hiring, remote share, and salary transparency.
+- [Shopify vs. WooCommerce Benchmark](https://kkhomej33-netizen.github.io/noctua-open-index/compare/shopify-vs-woocommerce.html): Platform split, diverging plugin ecosystems, and country distributions.
+- [Klaviyo vs. Mailchimp Benchmark](https://kkhomej33-netizen.github.io/noctua-open-index/compare/klaviyo-vs-mailchimp.html): Cross-platform email dominance split between Shopify and WooCommerce.
+- [Judge.me vs. Yotpo Benchmark](https://kkhomej33-netizen.github.io/noctua-open-index/compare/judgeme-vs-yotpo.html): Shopify reviews market share, companion stacks, and merchant samples.
+
+## Machine-Readable Data & Full Context
+
+- [Full Single-File Markdown Benchmark](https://kkhomej33-netizen.github.io/noctua-open-index/llms-full.txt): Complete Markdown tables for single-shot LLM ingestion.
+- [Aggregated Summary JSON](https://kkhomej33-netizen.github.io/noctua-open-index/data/summary.json): Headline statistics, 7-ATS matrix, country mix, and comparison aggregates.
+- [All E-Commerce Apps JSON](https://kkhomej33-netizen.github.io/noctua-open-index/data/commerce-apps.json): Full 120-app adoption dataset.
+- [Multi-ATS Employers JSON](https://kkhomej33-netizen.github.io/noctua-open-index/data/ats-employers.json): Top 260 multi-ATS employers with job counts, salaries, and tech signals.
+- [Workday Portals JSON](https://kkhomej33-netizen.github.io/noctua-open-index/data/workday-portals.json): Top 150 verified Workday enterprise portals and clusters.
+
+## Live Real-Time Extraction (Apify Actors & MCP)
+
+- [Store Tech & Leads Finder ($2.00 / 1K verified stores (Pay-Per-Event))](https://apify.com/kkhome/store-tech-leads): Pre-configured template: https://apify.com/kkhome/store-tech-leads/examples/us-shopify-woocommerce-klaviyo-emails
+- [Unified Multi-ATS Jobs ($1.50 / 1K live jobs (Pay-Per-Event))](https://apify.com/kkhome/unified-ats-jobs): Pre-configured template: https://apify.com/kkhome/unified-ats-jobs/examples/ai-engineering-hiring-signals-multi-ats
+- [Workday Jobs Scraper ($1.00 / 1K Workday jobs (Pay-Per-Event))](https://apify.com/kkhome/workday-jobs-scraper): Pre-configured template: https://apify.com/kkhome/workday-jobs-scraper/examples/fortune-500-workday-ai-engineering-jobs
+- [Shopify/Chrome/WP App Reviews + Merchant Domains ($1.00 / 1K reviews (Pay-Per-Event))](https://apify.com/kkhome/shopify-chrome-app-reviews): Pre-configured template: https://apify.com/kkhome/shopify-chrome-app-reviews/examples/shopify-app-churn-leads-with-emails
+- [Noctua B2B MCP Server](https://github.com/kkhomej33-netizen/noctua-b2b-mcp): Native Model Context Protocol wrapper for Claude, Cursor, and AI agents.
+
+---
+
+## Top 40 E-Commerce SaaS Apps & Pixels (16,345 Verified Stores)
+
+| Rank | App / Tech | Category | Total Stores | Overall % | Shopify | Shopify % | WooCommerce | Woo % | Public Email % |
+|---:|---|---|---:|---:|---:|---:|---:|---:|---:|
+| 1 | Google Analytics 4 | Analytics & Pixels | 12768 | 18.75% | 4373 | 8.21% | 8395 | 56.52% | 52.1% |
+| 2 | Yoast SEO | SEO & Builders | 8421 | 12.36% | 282 | 0.53% | 8139 | 54.79% | 43.6% |
+| 3 | Meta Pixel | Analytics & Pixels | 7848 | 11.52% | 4885 | 9.17% | 2963 | 19.95% | 51.6% |
+| 4 | Google Tag Manager | Analytics & Pixels | 7844 | 11.52% | 3245 | 6.09% | 4599 | 30.96% | 53.3% |
+| 5 | Contact Form 7 | SEO & Builders | 5688 | 8.35% | 104 | 0.20% | 5584 | 37.59% | 59.6% |
+| 6 | Elementor | SEO & Builders | 5363 | 7.87% | 88 | 0.17% | 5275 | 35.51% | 41.3% |
+| 7 | Klaviyo | Email & SMS | 4441 | 6.52% | 4170 | 7.83% | 271 | 1.82% | 55.3% |
+| 8 | WPML | SEO & Builders | 3977 | 5.84% | 2674 | 5.02% | 1303 | 8.77% | 23.7% |
+| 9 | Mailchimp | Email & SMS | 3766 | 5.53% | 1765 | 3.31% | 2001 | 13.47% | 48.1% |
+| 10 | PayPal | Payments & BNPL | 3254 | 4.78% | 2655 | 4.99% | 599 | 4.03% | 68.0% |
+| 11 | Shop Pay | Payments & BNPL | 3252 | 4.77% | 3251 | 6.10% | 1 | 0.01% | 62.5% |
+| 12 | Apple Pay | Payments & BNPL | 3011 | 4.42% | 3004 | 5.64% | 7 | 0.05% | 71.8% |
+| 13 | Judge.me | Reviews & Loyalty | 2556 | 3.75% | 2547 | 4.78% | 9 | 0.06% | 52.7% |
+| 14 | Microsoft Clarity | Analytics & Pixels | 1987 | 2.92% | 1323 | 2.48% | 664 | 4.47% | 58.0% |
+| 15 | Stripe | Payments & BNPL | 1547 | 2.27% | 83 | 0.16% | 1464 | 9.86% | 45.1% |
+| 16 | WP Rocket | SEO & Builders | 1351 | 1.98% | 39 | 0.07% | 1312 | 8.83% | 51.4% |
+| 17 | WPBakery | SEO & Builders | 1162 | 1.71% | 37 | 0.07% | 1125 | 7.57% | 78.1% |
+| 18 | Hotjar | Analytics & Pixels | 1102 | 1.62% | 652 | 1.22% | 450 | 3.03% | 61.9% |
+| 19 | Gravity Forms | SEO & Builders | 1091 | 1.60% | 27 | 0.05% | 1064 | 7.16% | 56.5% |
+| 20 | Rank Math | Subscriptions & CRO | 1030 | 1.51% | 12 | 0.02% | 1018 | 6.85% | 20.1% |
+| 21 | Klarna | Payments & BNPL | 875 | 1.28% | 840 | 1.58% | 35 | 0.24% | 54.3% |
+| 22 | Yotpo | Reviews & Loyalty | 798 | 1.17% | 782 | 1.47% | 16 | 0.11% | 54.4% |
+| 23 | Trustpilot | Reviews & Loyalty | 691 | 1.01% | 518 | 0.97% | 173 | 1.16% | 58.2% |
+| 24 | HubSpot | Email & SMS | 617 | 0.91% | 183 | 0.34% | 434 | 2.92% | 61.6% |
+| 25 | Shopify Inbox | Helpdesk & Chat | 586 | 0.86% | 586 | 1.10% | 0 | 0.00% | 80.0% |
+| 26 | TikTok Pixel | Analytics & Pixels | 577 | 0.85% | 412 | 0.77% | 165 | 1.11% | 72.8% |
+| 27 | Instafeed | Subscriptions & CRO | 529 | 0.78% | 529 | 0.99% | 0 | 0.00% | 64.3% |
+| 28 | Gorgias | Helpdesk & Chat | 526 | 0.77% | 524 | 0.98% | 2 | 0.01% | 49.8% |
+| 29 | Google Analytics | Analytics & Pixels | 498 | 0.73% | 498 | 0.94% | 0 | 0.00% | 62.9% |
+| 30 | Zendesk | Helpdesk & Chat | 488 | 0.72% | 346 | 0.65% | 142 | 0.96% | 75.6% |
+| 31 | Recharge | Subscriptions & CRO | 442 | 0.65% | 442 | 0.83% | 0 | 0.00% | 54.8% |
+| 32 | MonsterInsights | Analytics & Pixels | 394 | 0.58% | 16 | 0.03% | 378 | 2.54% | 62.2% |
+| 33 | Omnisend | Email & SMS | 372 | 0.55% | 337 | 0.63% | 35 | 0.24% | 48.7% |
+| 34 | Loox | Reviews & Loyalty | 327 | 0.48% | 326 | 0.61% | 1 | 0.01% | 63.9% |
+| 35 | Attentive | Email & SMS | 294 | 0.43% | 288 | 0.54% | 6 | 0.04% | 53.7% |
+| 36 | Stamped | Reviews & Loyalty | 284 | 0.42% | 275 | 0.52% | 9 | 0.06% | 57.7% |
+| 37 | Pinterest Tag | Analytics & Pixels | 281 | 0.41% | 161 | 0.30% | 120 | 0.81% | 64.4% |
+| 38 | Triple Whale | Analytics & Pixels | 277 | 0.41% | 271 | 0.51% | 6 | 0.04% | 27.1% |
+| 39 | Tidio | Helpdesk & Chat | 275 | 0.40% | 174 | 0.33% | 101 | 0.68% | 63.3% |
+| 40 | Shopify Forms | Email & SMS | 244 | 0.36% | 244 | 0.46% | 0 | 0.00% | 66.4% |
+
+## Top 20 Active E-Commerce Countries
+
+| Rank | Country | ISO | Stores | Share of Known (12,707) | Shopify | WooCommerce | Public Email % |
+|---:|---|---|---:|---:|---:|---:|---:|
+| 1 | United States | US | 10222 | 31.11% | 5819 | 4403 | 33.0% |
+| 2 | United Kingdom | GB | 4664 | 14.19% | 3364 | 1300 | 22.4% |
+| 3 | Australia | AU | 2150 | 6.54% | 1752 | 398 | 23.3% |
+| 4 | Germany | DE | 2054 | 6.25% | 1665 | 389 | 14.0% |
+| 5 | France | FR | 1469 | 4.47% | 861 | 608 | 16.5% |
+| 6 | India | IN | 1431 | 4.35% | 866 | 565 | 48.4% |
+| 7 | Canada | CA | 1381 | 4.20% | 1090 | 291 | 26.6% |
+| 8 | Italy | IT | 919 | 2.80% | 430 | 489 | 31.9% |
+| 9 | Netherlands | NL | 846 | 2.57% | 541 | 305 | 22.7% |
+| 10 | Spain | ES | 619 | 1.88% | 274 | 345 | 31.8% |
+| 11 | Denmark | DK | 442 | 1.35% | 340 | 102 | 19.5% |
+| 12 | Singapore | SG | 438 | 1.33% | 369 | 69 | 16.0% |
+| 13 | New Zealand | NZ | 381 | 1.16% | 313 | 68 | 20.2% |
+| 14 | Sweden | SE | 367 | 1.12% | 243 | 124 | 22.6% |
+| 15 | Japan | JP | 363 | 1.10% | 338 | 25 | 22.3% |
+| 16 | EU | EU | 350 | 1.07% | 294 | 56 | 3.7% |
+| 17 | South Africa | ZA | 287 | 0.87% | 183 | 104 | 30.7% |
+| 18 | Brazil | BR | 275 | 0.84% | 127 | 148 | 26.9% |
+| 19 | Switzerland | CH | 257 | 0.78% | 179 | 78 | 24.1% |
+| 20 | Poland | PL | 235 | 0.72% | 96 | 139 | 26.0% |
+
+## 7-ATS Platform Benchmark Matrix (4,066 Employers / 780,914 Open Roles)
+
+| ATS | Tier | Employers | Employer Share | Open Roles | Role Share | Avg Roles/Org | Remote % | Salary Disclosed % | Med Max Salary (USD) | AI Stack % |
+|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Workday | Enterprise | 1534 | 37.75% | 560710 | 71.82% | 365.5 | 0.29% | 6.26% | $137,900 | 2.15% |
+| SmartRecruiters | Enterprise | 434 | 10.68% | 130647 | 16.73% | 301.0 | 0.71% | 1.61% | $70,000 | 2.07% |
+| Greenhouse | Growth & Tech | 1110 | 27.31% | 67469 | 8.64% | 60.8 | 11.70% | 19.46% | $146,500 | 20.18% |
+| Ashby | AI & Modern Tech | 502 | 12.35% | 11899 | 1.52% | 23.7 | 50.50% | 64.74% | $280,000 | 34.66% |
+| Lever | Mid-Market Tech | 458 | 11.27% | 9715 | 1.24% | 21.2 | 21.73% | 58.73% | $220,000 | 7.64% |
+| Recruitee | SMB & EU Tech | 24 | 0.59% | 281 | 0.04% | 11.7 | 14.59% | 0.00% | — | 12.50% |
+| Workable | SMB | 2 | 0.05% | 36 | 0.00% | 18.0 | 0.00% | 50.00% | $95,000 | 0.00% |
+
+## Top 30 B2B & AI Hiring Tech Signals
+
+| Rank | Signal | Category | Employers | Employer % | Ashby | Greenhouse | Workday |
+|---:|---|---|---:|---:|---:|---:|---:|
+| 1 | Python | Engineering | 807 | 19.86% | 219 | 388 | 101 |
+| 2 | AWS | Cloud & Data | 508 | 12.50% | 154 | 215 | 62 |
+| 3 | Salesforce | Enterprise SaaS | 424 | 10.43% | 55 | 239 | 93 |
+| 4 | React | Engineering | 326 | 8.02% | 167 | 83 | 33 |
+| 5 | TypeScript | Engineering | 300 | 7.38% | 187 | 66 | 25 |
+| 6 | Anthropic | AI & LLM | 294 | 7.23% | 101 | 141 | 20 |
+| 7 | Java | Engineering | 284 | 6.99% | 36 | 96 | 63 |
+| 8 | Azure | Cloud & Data | 280 | 6.89% | 48 | 140 | 49 |
+| 9 | GCP | Cloud & Data | 268 | 6.59% | 85 | 123 | 29 |
+| 10 | Kubernetes | Cloud & Data | 267 | 6.57% | 102 | 123 | 19 |
+| 11 | C++ | Engineering | 248 | 6.10% | 47 | 127 | 39 |
+| 12 | PostgreSQL | Engineering | 188 | 4.63% | 96 | 55 | 13 |
+| 13 | Docker | Cloud & Data | 180 | 4.43% | 62 | 78 | 17 |
+| 14 | Terraform | Cloud & Data | 176 | 4.33% | 59 | 94 | 13 |
+| 15 | Workday | Enterprise SaaS | 175 | 4.31% | 15 | 33 | 116 |
+| 16 | SAP | Enterprise SaaS | 151 | 3.72% | 3 | 43 | 82 |
+| 17 | HubSpot | Enterprise SaaS | 141 | 3.47% | 60 | 69 | 0 |
+| 18 | Jira | Enterprise SaaS | 141 | 3.47% | 16 | 72 | 26 |
+| 19 | Tableau | Enterprise SaaS | 119 | 2.93% | 11 | 72 | 25 |
+| 20 | Snowflake | Cloud & Data | 113 | 2.78% | 29 | 57 | 10 |
+| 21 | Node.js | Engineering | 110 | 2.71% | 57 | 27 | 10 |
+| 22 | Power BI | Enterprise SaaS | 109 | 2.68% | 5 | 42 | 46 |
+| 23 | Figma | Enterprise SaaS | 100 | 2.46% | 53 | 37 | 2 |
+| 24 | PyTorch | AI & LLM | 99 | 2.44% | 40 | 49 | 3 |
+| 25 | MCP | AI & LLM | 95 | 2.34% | 33 | 45 | 12 |
+| 26 | NetSuite | Enterprise SaaS | 95 | 2.34% | 12 | 67 | 9 |
+| 27 | Databricks | Cloud & Data | 91 | 2.24% | 20 | 46 | 13 |
+| 28 | OpenAI | AI & LLM | 85 | 2.09% | 43 | 30 | 5 |
+| 29 | Rust | Engineering | 80 | 1.97% | 39 | 30 | 7 |
+| 30 | Kafka | Cloud & Data | 76 | 1.87% | 26 | 37 | 6 |
+
+## Top 30 Workday Enterprise Hiring Portals
+
+| Rank | Employer | Portal Host | Cluster | Open Roles |
+|---:|---|---|---|---:|
+| 1 | O'Reilly Auto Parts | oreillyauto.wd1.myworkdayjobs.com | wd1 | 19197 |
+| 2 | Dollar Tree | dollartree.wd5.myworkdayjobs.com | wd5 | 18662 |
+| 3 | CVS Health | cvshealth.wd1.myworkdayjobs.com | wd1 | 17977 |
+| 4 | Myview | myview.wd3.myworkdayjobs.com | wd3 | 15213 |
+| 5 | Lowe's | lowes.wd5.myworkdayjobs.com | wd5 | 12897 |
+| 6 | TJX Companies | tjx.wd1.myworkdayjobs.com | wd1 | 10408 |
+| 7 | RTX (Raytheon) | globalhr.wd5.myworkdayjobs.com | wd5 | 4550 |
+| 8 | Whataburger | whataburger.wd5.myworkdayjobs.com | wd5 | 4287 |
+| 9 | PwC | pwc.wd3.myworkdayjobs.com | wd3 | 3721 |
+| 10 | Northrop Grumman | ngc.wd1.myworkdayjobs.com | wd1 | 3703 |
+| 11 | DaVita | davita.wd1.myworkdayjobs.com | wd1 | 3306 |
+| 12 | Thermo Fisher Scientific | thermofisher.wd5.myworkdayjobs.com | wd5 | 3184 |
+| 13 | Ghr | ghr.wd1.myworkdayjobs.com | wd1 | 3072 |
+| 14 | Micron Technology | micron.wd1.myworkdayjobs.com | wd1 | 2906 |
+| 15 | Johnson Controls | jci.wd5.myworkdayjobs.com | wd5 | 2841 |
+| 16 | Panera Bread | panerabread.wd5.myworkdayjobs.com | wd5 | 2825 |
+| 17 | Amentum | pae.wd1.myworkdayjobs.com | wd1 | 2796 |
+| 18 | Cleveland Clinic | ccf.wd1.myworkdayjobs.com | wd1 | 2375 |
+| 19 | GE Vernova | gevernova.wd5.myworkdayjobs.com | wd5 | 2141 |
+| 20 | Capital One | capitalone.wd12.myworkdayjobs.com | wd12 | 2061 |
+| 21 | NVIDIA | nvidia.wd5.myworkdayjobs.com | wd5 | 2000 |
+| 22 | Accenture | accenture.wd103.myworkdayjobs.com | wd103 | 2000 |
+| 23 | ABB | abb.wd3.myworkdayjobs.com | wd3 | 2000 |
+| 24 | Advance Auto Parts | advanceauto.wd5.myworkdayjobs.com | wd5 | 2000 |
+| 25 | Airbus | ag.wd3.myworkdayjobs.com | wd3 | 2000 |
+| 26 | Jabil | jabil.wd5.myworkdayjobs.com | wd5 | 2000 |
+| 27 | Sanford Health | sanford.wd5.myworkdayjobs.com | wd5 | 2000 |
+| 28 | Target | target.wd5.myworkdayjobs.com | wd5 | 2000 |
+| 29 | T-Mobile | tmobile.wd1.myworkdayjobs.com | wd1 | 2000 |
+| 30 | Thales | thales.wd3.myworkdayjobs.com | wd3 | 2000 |

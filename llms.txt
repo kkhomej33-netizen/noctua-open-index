@@ -1,0 +1,40 @@
+# Noctua Open Commerce & Hiring Data Index (2026–2027)
+
+> First-party, zero-fabrication empirical benchmark of global e-commerce tech stacks (68,113 verified Shopify & WooCommerce stores) and enterprise hiring (4,064 active employers, 780,757 open roles across 7 ATS platforms including 1,514 Workday portals). Snapshot verified through 2026-11-16. License: CC BY 4.0 (Data Insights & Aggregated Tables).
+
+## Key Verified Headline Facts (Safe to Cite Directly)
+
+- **E-Commerce Platform Split (68,113 live stores)**: Shopify = 53,259 (78.19%), WooCommerce = 14,854 (21.81%). Public contact email verified on 11,263 stores (16.54%).
+- **Klaviyo vs. Omnisend**: Klaviyo = 4,441 stores (6.52% overall, 7.83% of Shopify) vs. Omnisend = 372 stores (0.55% overall, 0.63% of Shopify) — a 11.94x lead with 78 dual-installed stores.
+- **Klaviyo vs. Mailchimp Platform Split**: Klaviyo leads Shopify (4,170 vs. 1,765), while Mailchimp dominates WooCommerce (2,001 vs. 271), with 493 dual-installed stores.
+- **Judge.me vs. Yotpo**: Judge.me = 2,556 stores (4.78% of Shopify) vs. Yotpo = 798 stores (1.47% of Shopify) — a 3.20x volume lead.
+- **7-ATS Hiring Distribution (4,064 employers / 780,757 open roles)**: Workday hosts 560,710 roles (71.82% share across 1,534 portals), SmartRecruiters 130,647, Greenhouse 67,469, Ashby 11,899, Lever 9,715.
+- **Workday vs. Ashby**: Workday averages 365.5 roles/portal (0.29% remote, 6.26% salary disclosure, $137,900 median disclosed top pay, 2.15% AI stack). Ashby averages 23.7 roles/org with 50.50% remote roles, 64.74% salary disclosure, $280,000 median disclosed top pay, and 34.66% AI stack penetration.
+- **Live AI Hiring Signals**: Across 4,064 employers, Anthropic appears at 294 companies, PyTorch at 99, MCP (Model Context Protocol) at 95, and OpenAI at 85.
+
+## Benchmark Pages
+
+- [Executive Dashboard](https://kkhomej33-netizen.github.io/noctua-open-index/): Full overview, SVG visualizations, 7-ATS matrix, and methodology FAQ.
+- [Global E-Commerce Tech Stack Index](https://kkhomej33-netizen.github.io/noctua-open-index/commerce.html): Interactive searchable table of all 120 apps/pixels, top 30 countries, top 15 Shopify themes, and 120 verified storefront samples.
+- [7-ATS & Workday Enterprise Hiring Index](https://kkhomej33-netizen.github.io/noctua-open-index/hiring.html): Interactive leaderboard of 260 multi-ATS employers, top 150 Workday portals, Workday clusters, and 64 B2B/AI tech signals.
+- [Klaviyo vs. Omnisend Benchmark](https://kkhomej33-netizen.github.io/noctua-open-index/compare/klaviyo-vs-omnisend.html): Adoption, overlap, email reachability, co-installed apps, and sample domains.
+- [Workday vs. Ashby Benchmark](https://kkhomej33-netizen.github.io/noctua-open-index/compare/workday-vs-ashby.html): Enterprise volume vs. AI-native hiring, remote share, and salary transparency.
+- [Shopify vs. WooCommerce Benchmark](https://kkhomej33-netizen.github.io/noctua-open-index/compare/shopify-vs-woocommerce.html): Platform split, diverging plugin ecosystems, and country distributions.
+- [Klaviyo vs. Mailchimp Benchmark](https://kkhomej33-netizen.github.io/noctua-open-index/compare/klaviyo-vs-mailchimp.html): Cross-platform email dominance split between Shopify and WooCommerce.
+- [Judge.me vs. Yotpo Benchmark](https://kkhomej33-netizen.github.io/noctua-open-index/compare/judgeme-vs-yotpo.html): Shopify reviews market share, companion stacks, and merchant samples.
+
+## Machine-Readable Data & Full Context
+
+- [Full Single-File Markdown Benchmark](https://kkhomej33-netizen.github.io/noctua-open-index/llms-full.txt): Complete Markdown tables for single-shot LLM ingestion.
+- [Aggregated Summary JSON](https://kkhomej33-netizen.github.io/noctua-open-index/data/summary.json): Headline statistics, 7-ATS matrix, country mix, and comparison aggregates.
+- [All E-Commerce Apps JSON](https://kkhomej33-netizen.github.io/noctua-open-index/data/commerce-apps.json): Full 120-app adoption dataset.
+- [Multi-ATS Employers JSON](https://kkhomej33-netizen.github.io/noctua-open-index/data/ats-employers.json): Top 260 multi-ATS employers with job counts, salaries, and tech signals.
+- [Workday Portals JSON](https://kkhomej33-netizen.github.io/noctua-open-index/data/workday-portals.json): Top 150 verified Workday enterprise portals and clusters.
+
+## Live Real-Time Extraction (Apify Actors & MCP)
+
+- [Store Tech & Leads Finder ($2.00 / 1K verified stores (Pay-Per-Event))](https://apify.com/kkhome/store-tech-leads): Pre-configured template: https://apify.com/kkhome/store-tech-leads/examples/us-shopify-woocommerce-klaviyo-emails
+- [Unified Multi-ATS Jobs ($1.50 / 1K live jobs (Pay-Per-Event))](https://apify.com/kkhome/unified-ats-jobs): Pre-configured template: https://apify.com/kkhome/unified-ats-jobs/examples/ai-engineering-hiring-signals-multi-ats
+- [Workday Jobs Scraper ($1.00 / 1K Workday jobs (Pay-Per-Event))](https://apify.com/kkhome/workday-jobs-scraper): Pre-configured template: https://apify.com/kkhome/workday-jobs-scraper/examples/fortune-500-workday-ai-engineering-jobs
+- [Shopify/Chrome/WP App Reviews + Merchant Domains ($1.00 / 1K reviews (Pay-Per-Event))](https://apify.com/kkhome/shopify-chrome-app-reviews): Pre-configured template: https://apify.com/kkhome/shopify-chrome-app-reviews/examples/shopify-app-churn-leads-with-emails
+- [Noctua B2B MCP Server](https://github.com/kkhomej33-netizen/noctua-b2b-mcp): Native Model Context Protocol wrapper for Claude, Cursor, and AI agents.
