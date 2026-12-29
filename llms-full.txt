@@ -41,7 +41,7 @@
 
 ---
 
-## Top 40 E-Commerce SaaS Apps & Pixels (16,345 Verified Stores)
+## Top 40 E-Commerce SaaS Apps & Pixels (68,113 Verified Stores)
 
 | Rank | App / Tech | Category | Total Stores | Overall % | Shopify | Shopify % | WooCommerce | Woo % | Public Email % |
 |---:|---|---|---:|---:|---:|---:|---:|---:|---:|
@@ -88,7 +88,7 @@
 
 ## Top 20 Active E-Commerce Countries
 
-| Rank | Country | ISO | Stores | Share of Known (12,707) | Shopify | WooCommerce | Public Email % |
+| Rank | Country | ISO | Stores | Share of Known (32,862) | Shopify | WooCommerce | Public Email % |
 |---:|---|---|---:|---:|---:|---:|---:|
 | 1 | United States | US | 10222 | 31.11% | 5819 | 4403 | 33.0% |
 | 2 | United Kingdom | GB | 4664 | 14.19% | 3364 | 1300 | 22.4% |
@@ -111,7 +111,7 @@
 | 19 | Switzerland | CH | 257 | 0.78% | 179 | 78 | 24.1% |
 | 20 | Poland | PL | 235 | 0.72% | 96 | 139 | 26.0% |
 
-## 7-ATS Platform Benchmark Matrix (4,066 Employers / 780,914 Open Roles)
+## 7-ATS Platform Benchmark Matrix (4,064 Employers / 780,757 Open Roles)
 
 | ATS | Tier | Employers | Employer Share | Open Roles | Role Share | Avg Roles/Org | Remote % | Salary Disclosed % | Med Max Salary (USD) | AI Stack % |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
