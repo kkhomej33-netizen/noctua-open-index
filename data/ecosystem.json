@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2027-01-01T09:59:17Z",
+  "generated_at_utc": "2027-01-01T10:09:37Z",
   "site": {
     "name": "Noctua Open Data & Agentic Ecosystem Index",
     "short_name": "Noctua Data Index",
@@ -188,11 +188,11 @@
       "path": "tools/mcp-config-generator.html",
       "nav_label": "MCP Config Generator",
       "title": "NOCTUA MCP One-Click Config Generator",
-      "badge": "8 Live Registry + 2 Rollout",
+      "badge": "10/10 Official MCP Registry Active",
       "accent": "cyan",
       "category": "Developer & AI Agent Tool",
       "summary": "Select from 10 NOCTUA remote Streamable HTTP MCP servers and instantly generate copy-ready Claude Code CLI, Cursor / VS Code mcp.json, and Claude Desktop (uvx noctua-b2b-mcp) configs.",
-      "benchmark_tag": "8/8 Official MCP Registry Active",
+      "benchmark_tag": "10/10 Official MCP Registry Active",
       "linked_repo": "https://github.com/kkhomej33-netizen/noctua-b2b-mcp",
       "linked_study": "ecosystem.html#official-mcp-registry"
     },
