@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2027-01-01T10:48:41Z",
+  "generated_at_utc": "2027-01-01T11:02:30Z",
   "site": {
     "name": "Noctua Open Data & Agentic Ecosystem Index",
     "short_name": "Noctua Data Index",
@@ -218,7 +218,7 @@
     "mcp/sec-edgar-funding.html",
     "mcp/yc-startup-leads.html"
   ],
-  "interactive_tools_count": 4,
+  "interactive_tools_count": 6,
   "interactive_tools": [
     {
       "slug": "mcp-config-generator",
@@ -271,12 +271,38 @@
       "benchmark_tag": "100% Pre-Checkout Weak/No CSP · 80% 0% SRI",
       "linked_repo": "https://github.com/kkhomej33-netizen/pci-643-script-inventory-action",
       "linked_study": "studies/pci-dss-checkout-csp-sri-audit.html"
+    },
+    {
+      "slug": "dach-356a-impressum-checker",
+      "path": "tools/dach-356a-impressum-checker.html",
+      "nav_label": "DACH § 356a & § 5 DDG",
+      "title": "German DACH § 356a BGB Withdrawal Button & § 5 DDG Impressum Generator",
+      "badge": "N=150 DACH Audit · § 356a BGB",
+      "accent": "rose",
+      "category": "DACH Ecommerce Compliance",
+      "summary": "Generate a static HTML two-step § 356a BGB withdrawal button skeleton, active § 5 DDG Impressum template (replacing repealed § 5 TMG), and retired EU ODR dead-link cleanup checklist locally.",
+      "benchmark_tag": "96.21% § 356a Absent · 26.21% .de Dead ODR · 10.08% § 5 TMG",
+      "linked_repo": "https://github.com/kkhomej33-netizen/dach-abmahnung-check-action",
+      "linked_study": "studies/dach-abmahnung-compliance-audit.html"
+    },
+    {
+      "slug": "hs-tariff-duty-calculator",
+      "path": "tools/hs-tariff-duty-calculator.html",
+      "nav_label": "HS6 Duty & UK/EU-XI",
+      "title": "Cross-Border HS6 Landed Duty & UK vs EU-XI Divergence Estimator",
+      "badge": "2027 Census · US CC0 & UK OGL v3.0",
+      "accent": "indigo",
+      "category": "Cross-Border Trade & Customs",
+      "summary": "Estimate US (FOB), UK (CIF), and EU-XI TARIC (CIF) base MFN customs duties and post-Brexit UK vs EU-XI rate deltas across verified 2027 HS6 export benchmarks (850760, 610910, 940360, 851830).",
+      "benchmark_tag": "58 USITC Eds · 80.00% Empty Footnotes · 27.27% UK/EU Split",
+      "linked_repo": "https://github.com/kkhomej33-netizen/hs-tariff-rate-diff-action",
+      "linked_study": "studies/fda-dwpe-tariff-2027-census.html"
     }
   ],
   "public_actors_count": 9,
   "store_listed_actors_count": 9,
   "standby_mcp_actors_count": 9,
-  "open_source_repos_count": 11,
+  "open_source_repos_count": 13,
   "actors": [
     {
       "slug": "kkhome/store-tech-leads",
@@ -836,6 +862,32 @@
       "extra_label": "FDA & Tariff Census",
       "linked_actor": "FDA DWPE 153 Alerts & openFDA CC0",
       "summary": "Zero-dependency CLI & GitHub Action monitoring FDA's 153 public-domain DWPE Import Alerts and openFDA recalls with conditional ETag/304 sync, FEI + multi-alias corporate normalization, and a >20% drop circuit breaker."
+    },
+    {
+      "slug": "hs-tariff-rate-diff-action",
+      "name": "hs-tariff-rate-diff-action (v1.0.0)",
+      "category": "Compliance Action",
+      "badge": "v1.0.0 · US/UK/EU-XI Diff · MIT",
+      "release_tag": "v1.0.0",
+      "license": "MIT · Python Stdlib Only",
+      "url": "https://github.com/kkhomej33-netizen/hs-tariff-rate-diff-action",
+      "extra_url": "studies/fda-dwpe-tariff-2027-census.html",
+      "extra_label": "2027 Tariff Census",
+      "linked_actor": "USITC HTS (CC0) & UK/EU-XI API (OGL v3.0)",
+      "summary": "Zero-dependency CLI & GitHub Action diffing live U.S. (USITC HTS), UK (UKGT), and Northern Ireland / EU TARIC (EU-XI) tariff baselines for rate hikes, footnote & Chapter 99 edits, and post-Brexit UK vs EU-XI divergence alerts across 6 SSRF-hardened webhooks."
+    },
+    {
+      "slug": "sec-form-d-funding-radar",
+      "name": "sec-form-d-funding-radar (v1.0.0)",
+      "category": "GitHub Action",
+      "badge": "v1.0.0 · SEC Form D Dual-Mode · MIT",
+      "release_tag": "v1.0.0",
+      "license": "MIT · Python Stdlib Only",
+      "url": "https://github.com/kkhomej33-netizen/sec-form-d-funding-radar",
+      "extra_url": "https://apify.com/kkhome/sec-edgar-funding-leads",
+      "extra_label": "Apify Pro Enrichment",
+      "linked_actor": "kkhome/sec-edgar-funding-leads",
+      "summary": "Dual-mode zero-dependency CLI & GitHub Action tracking newly funded US operating startups directly from free official SEC EDGAR Form D Atom/XML filings (no API key required), with optional Apify Pro Mode adding corporate websites, public emails, tech signals, and 6 SSRF-hardened webhooks."
     }
   ],
   "additional_public_repos": [

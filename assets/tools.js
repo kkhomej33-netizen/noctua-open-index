@@ -1104,9 +1104,573 @@
     updateCsp();
   }
 
+  // ============================================================================
+  // 工具 5：German DACH § 356a BGB Withdrawal Button & § 5 DDG Impressum Generator
+  // ============================================================================
+  function initDachImpressumChecker() {
+    const root = document.getElementById("tool-dach-impressum");
+    if (!root) return;
+    const cfg = readEmbeddedJson("noctua-dach-tool-data") || {};
+    const bench = cfg.benchmarks || {};
+
+    const legalFormSelect = document.getElementById("dach-legal-form");
+    const marketSelect = document.getElementById("dach-market");
+    const platformSelect = document.getElementById("dach-platform");
+    const pathInput = document.getElementById("dach-withdrawal-path");
+    const companyInput = document.getElementById("dach-company-name");
+    const emailInput = document.getElementById("dach-contact-email");
+    const registryInput = document.getElementById("dach-registry");
+    const vatInput = document.getElementById("dach-vat-id");
+    const flagCheckboxes = Array.from(root.querySelectorAll('input[type="checkbox"][data-dach-flag]'));
+
+    const outTrapCount = document.getElementById("dach-out-trap-count");
+    const out356aStatus = document.getElementById("dach-out-356a-status");
+    const outStatuteBadge = document.getElementById("dach-out-statute-badge");
+    const outButtonHtml = document.getElementById("dach-out-button-html");
+    const outImpressum = document.getElementById("dach-out-impressum");
+    const outChecklist = document.getElementById("dach-out-checklist");
+    const statusBox = document.getElementById("dach-status-list");
+
+    // 严格清洗用于静态 HTML 骨架的相对路径，拒绝 javascript:/协议头/尖括号/引号注入
+    function sanitizeRelativePath(raw) {
+      const cleaned = sanitizeSingleLine(raw, 100).replace(/["'<>\\\s]/g, "");
+      if (!cleaned) return "/pages/vertrag-widerrufen";
+      if (/^[a-z][a-z0-9+.-]*:/i.test(cleaned) || cleaned.startsWith("//")) {
+        return "/pages/vertrag-widerrufen";
+      }
+      const normalized = cleaned.startsWith("/") ? cleaned : "/" + cleaned;
+      return normalized.replace(/[^a-zA-Z0-9/_-]/g, "");
+    }
+
+    // 对写入示例 HTML 骨架文本段的公司名等做严格文本转义（防模板拷贝后产生 HTML 实体破坏）
+    function escapeHtmlLiteral(raw) {
+      return sanitizeSingleLine(raw, 120)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#39;");
+    }
+
+    function updateDach() {
+      const flags = {};
+      flagCheckboxes.forEach((cb) => {
+        const key = cb.getAttribute("data-dach-flag");
+        flags[key] = cb.checked;
+        const card = cb.closest(".tool-option-card");
+        if (card) card.classList.toggle("selected", cb.checked);
+      });
+
+      const legalForm = legalFormSelect ? legalFormSelect.value : "gmbh";
+      const market = marketSelect ? marketSelect.value : "de";
+      const platform = platformSelect ? platformSelect.value : "shopify";
+      const safePath = sanitizeRelativePath(pathInput ? pathInput.value : "/pages/vertrag-widerrufen");
+      const rawCompany = sanitizeSingleLine(companyInput ? companyInput.value : "MusterShop GmbH", 120) || "MusterShop GmbH";
+      const safeCompanyHtml = escapeHtmlLiteral(rawCompany);
+      const emailCheck = validateEmail(emailInput ? emailInput.value : "widerruf@example.de");
+      const safeEmail = emailCheck.valid ? emailCheck.value : "widerruf@example.de";
+      const rawRegistry = sanitizeSingleLine(registryInput ? registryInput.value : "", 120) || "Amtsgericht Musterstadt, HRB 12345";
+      const safeRegistryHtml = escapeHtmlLiteral(rawRegistry);
+      const rawVat = sanitizeSingleLine(vatInput ? vatInput.value : "", 40).replace(/[^A-Za-z0-9 -]/g, "") || "DE123456789";
+
+      // 计算当前勾选暴露的高风险合规雷区数量
+      let trapCount = 0;
+      if (flags.legacy_odr_present) trapCount += 1;
+      if (flags.cites_repealed_5_tmg) trapCount += 1;
+      if (flags.login_gated_withdrawal) trapCount += 1;
+      if (flags.csr_only_button) trapCount += 1;
+      if (flags.bare_google_fonts) trapCount += 1;
+
+      if (outTrapCount) {
+        outTrapCount.textContent = trapCount + " active trap(s)";
+        outTrapCount.style.color = trapCount > 0 ? "var(--accent-rose)" : "var(--accent-emerald)";
+      }
+      if (out356aStatus) {
+        if (!flags.sells_b2c_germany) {
+          out356aStatus.textContent = "B2B / Non-DE Scope";
+          out356aStatus.style.color = "var(--accent-cyan)";
+        } else if (flags.login_gated_withdrawal) {
+          out356aStatus.textContent = "Login-Gate Violation";
+          out356aStatus.style.color = "var(--accent-rose)";
+        } else if (flags.csr_only_button) {
+          out356aStatus.textContent = "CSR Only (Verify SSR)";
+          out356aStatus.style.color = "var(--accent-amber)";
+        } else {
+          out356aStatus.textContent = "SSR Skeleton Ready";
+          out356aStatus.style.color = "var(--accent-emerald)";
+        }
+      }
+      if (outStatuteBadge) {
+        outStatuteBadge.textContent = flags.cites_repealed_5_tmg ? "Replace § 5 TMG -> § 5 DDG" : "§ 5 DDG Active";
+        outStatuteBadge.style.color = flags.cites_repealed_5_tmg ? "var(--accent-amber)" : "var(--accent-emerald)";
+      }
+
+      // 1. 生成合规静态 HTML § 356a BGB 两步电子撤回按钮骨架（零强制登录、零内联 onclick）
+      const platformComment =
+        platform === "shopify"
+          ? "<!-- Shopify: Paste Step 1 inside sections/footer.liquid & Step 2 on an unauthenticated static page -->"
+          : platform === "woocommerce"
+            ? "<!-- WooCommerce: Paste Step 1 in footer.php (child theme) & Step 2 on a public WordPress page (no login gate) -->"
+            : "<!-- Custom SSR: Render Step 1 server-side in global footer & Step 2 at " + safePath + " without auth redirects -->";
+
+      const buttonLines = [
+        "<!-- TECHNICAL SKELETON ONLY — NOT GERMAN LEGAL ADVICE (keine Rechtsberatung / RDG) -->",
+        platformComment,
+        "",
+        "<!-- STEP 1: Permanently visible global footer trigger (§ 356a Abs. 1 BGB — NO login required) -->",
+        '<div class="legal-withdrawal-trigger" role="region" aria-label="Vertrag widerrufen">',
+        '  <a href="' + safePath + '" class="btn-widerruf" rel="nofollow">Vertrag widerrufen</a>',
+        "</div>",
+        "",
+        "<!-- STEP 2: Public guest-accessible confirmation page at " + safePath + " (§ 356a Abs. 2 BGB) -->",
+        '<section aria-labelledby="widerruf-heading">',
+        '  <h1 id="widerruf-heading">Vertrag widerrufen (' + safeCompanyHtml + ")</h1>",
+        '  <p>Hier können Verbraucher einen online geschlossenen Vertrag ohne Kundenkonto widerrufen.</p>',
+        '  <form method="post" action="' + safePath + '/submit">',
+        '    <label for="w-name">Vor- und Nachname</label>',
+        '    <input id="w-name" name="customer_name" type="text" required autocomplete="name" />',
+        '    <label for="w-order">Bestellnummer (Order ID)</label>',
+        '    <input id="w-order" name="order_number" type="text" required />',
+        '    <label for="w-email">E-Mail-Adresse für die Eingangsbestätigung</label>',
+        '    <input id="w-email" name="customer_email" type="email" required autocomplete="email" />',
+        '    <label for="w-scope">Widerrufsumfang (gesamte Bestellung oder einzelne Artikel)</label>',
+        '    <input id="w-scope" name="withdrawal_scope" type="text" placeholder="Gesamte Bestellung / Artikelnummer" />',
+        '    <button type="submit">Widerruf bestätigen</button>',
+        "  </form>",
+        '  <!-- Backend MUST immediately send a durable confirmation receipt (email) with timestamp per § 356a Abs. 3 BGB -->',
+        "</section>",
+      ];
+      if (outButtonHtml) outButtonHtml.textContent = buttonLines.join("\n");
+
+      // 2. 生成按主体类型动态适配的 § 5 DDG Impressum 结构骨架（彻底剔除已废止 § 5 TMG 与死链 ODR）
+      const needsRegister = legalForm === "gmbh" || legalForm === "ug" || legalForm === "ag";
+      const repLabel =
+        legalForm === "ag"
+          ? "Vertreten durch den Vorstand: [Vor- und Nachname Vorstand]"
+          : legalForm === "gmbh" || legalForm === "ug"
+            ? "Vertreten durch die Geschäftsführung: [Vor- und Nachname Geschäftsführer/in]"
+            : legalForm === "gbr"
+              ? "Vertreten durch die Gesellschafter: [Namen aller Gesellschafter]"
+              : legalForm === "cross_border"
+                ? "Authorized Legal Representative: [Full Name & Legal Entity Role]"
+                : "Inhaber/in: [Vor- und Nachname]";
+
+      const impressumLines = [
+        "<!-- TECHNICAL TEMPLATE ONLY — REVIEW WITH A GERMAN RECHTSANWALT (keine Rechtsberatung) -->",
+        '<section id="impressum">',
+        "  <h1>Impressum</h1>",
+        "  <h2>Angaben gemäß &sect; 5 DDG</h2>",
+        "  <p>",
+        "    " + safeCompanyHtml + "<br />",
+        "    [Musterstraße 12]<br />",
+        "    [10115 Musterstadt, Deutschland]",
+        "  </p>",
+        "  <p>" + repLabel + "</p>",
+        "  <h2>Kontakt</h2>",
+        "  <p>",
+        "    Telefon: [+49 (0) 30 123456-0]<br />",
+        '    E-Mail: <a href="mailto:' + safeEmail + '">' + safeEmail + "</a>",
+        "  </p>",
+      ];
+      if (needsRegister) {
+        impressumLines.push(
+          "  <h2>Registereintrag</h2>",
+          "  <p>Eintragung im Handelsregister: " + safeRegistryHtml + "</p>"
+        );
+      }
+      if (flags.has_vat_id) {
+        impressumLines.push(
+          "  <h2>Umsatzsteuer-ID</h2>",
+          "  <p>Umsatzsteuer-Identifikationsnummer gemäß &sect; 27a UStG: " + rawVat + "</p>"
+        );
+      }
+      if (flags.editorial_content_mstv) {
+        impressumLines.push(
+          "  <h2>Verantwortlich für den Inhalt nach &sect; 18 Abs. 2 MStV</h2>",
+          "  <p>[Vor- und Nachname Redaktionsverantwortliche/r], [Anschrift wie oben]</p>"
+        );
+      }
+      impressumLines.push(
+        "  <h2>Verbraucherstreitbeilegung (&sect; 36 VSBG)</h2>",
+        "  <p>Wir sind nicht bereit oder verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.</p>",
+        "  <!-- NOTE: Do NOT include ec.europa.eu/consumers/odr (permanently retired July 20, 2025 under Reg. (EU) 2024/3228). -->",
+        "</section>"
+      );
+      if (outImpressum) outImpressum.textContent = impressumLines.join("\n");
+
+      // 3. 生成 ODR 死链清理清单 + Google Fonts 自托管 + dach-abmahnung-check-action CI 守卫
+      const marketLabel =
+        market === "de"
+          ? "Germany (.de)"
+          : market === "dach_all"
+            ? "DACH (.de / .at / .ch)"
+            : "Austria / Switzerland (.at / .ch)";
+      const checklistLines = [
+        "DACH Technical Compliance Cleanup Plan — " + rawCompany + " (" + marketLabel + ")",
+        "========================================================================",
+        "Empirical Baseline (NOCTUA N=150 DACH Audit, 0 merchant domains disclosed):",
+        "  - § 356a BGB static absent : " + Number(bench.w356_static_absent_pct || 96.21).toFixed(2) + "% (untruncated <=256KB: " + Number(bench.w356_untruncated_pct || 95.0).toFixed(2) + "%)",
+        "  - Germany .de dead EU ODR  : " + Number(bench.odr_de_pct || 26.21).toFixed(2) + "% (" + (bench.odr_impressum_hits || 22) + " Impressum + " + (bench.odr_agb_hits || 16) + " AGB hits)",
+        "  - Repealed § 5 TMG cited   : " + Number(bench.tmg_pct || 10.08).toFixed(2) + "% vs only " + Number(bench.ddg_pct || 5.88).toFixed(2) + "% updated to § 5 DDG",
+        "  - Bare Google Fonts (GDPR) : " + Number(bench.gf_pct || 19.7).toFixed(2) + "% (Woo " + Number(bench.gf_wc_pct || 28.57).toFixed(2) + "% vs Shopify " + Number(bench.gf_sh_pct || 13.16).toFixed(2) + "%)",
+        "------------------------------------------------------------------------",
+        "Prioritized Action Items:",
+        "  [1] " +
+          (flags.sells_b2c_germany
+            ? "Render static SSR 'Vertrag widerrufen' footer link -> guest-accessible 'Widerruf bestätigen' form at " + safePath + " + immediate email receipt."
+            : "Confirm B2B-only checkout exclusion with counsel if not contracting with consumers."),
+        "  [2] " +
+          (flags.legacy_odr_present
+            ? "URGENT: Search Impressum, AGB, Widerrufsbelehrung & footer templates and delete EVERY ec.europa.eu/consumers/odr URL and OS-Plattform paragraph."
+            : "Verified no legacy EU ODR clause checked — keep automated CI scanning active across Impressum & AGB."),
+        "  [3] " +
+          (flags.cites_repealed_5_tmg
+            ? "URGENT: Replace repealed '§ 5 TMG' headings with active '§ 5 DDG' across Impressum & legal snippets."
+            : "Maintain active '§ 5 DDG' heading and 2-click reachability from every storefront page."),
+        "  [4] " +
+          (flags.login_gated_withdrawal
+            ? "CRITICAL: Remove customer-account login requirement on the withdrawal path (violates § 356a BGB guest accessibility)."
+            : "Verify incognito guest shoppers can submit withdrawal without login."),
+        "  [5] " +
+          (flags.bare_google_fonts
+            ? "Self-host WOFF2 font files locally (remove bare fonts.googleapis.com / fonts.gstatic.com stylesheets from theme & plugins)."
+            : "Keep external Google Fonts disabled in theme/plugin updates."),
+        "",
+        "Automated CI Regression Guard (Free MIT GitHub Action):",
+        "  - uses: kkhomej33-netizen/dach-abmahnung-check-action@v1",
+        "    with:",
+        '      urls: "https://example.de"',
+        '      fail_on_severity: "high"',
+        "",
+        "Legal Disclaimer: Technical regression checklist only — NOT a German law firm (keine Rechtsberatung / RDG, kein Abmahnschutz).",
+      ];
+      if (outChecklist) outChecklist.textContent = checklistLines.join("\n");
+
+      // 4. 渲染实时诊断提示条（全程使用 textContent 渲染，免疫任何 XSS 注入）
+      const checks = [];
+      if (flags.login_gated_withdrawal) {
+        checks.push({
+          level: "err",
+          badge: "§ 356a REDLINE",
+          text: "Login-gated withdrawal flow flagged for " + rawCompany + ": § 356a BGB requires guest-accessible contract withdrawal without creating or signing into an account.",
+        });
+      }
+      if (flags.legacy_odr_present) {
+        checks.push({
+          level: "err",
+          badge: "DEAD ODR",
+          text: "Legacy EU ODR link flagged: 26.21% of live .de stores still retain retired ec.europa.eu/consumers/odr clauses (100% concentrated inside Impressum & AGB).",
+        });
+      }
+      if (flags.cites_repealed_5_tmg) {
+        checks.push({
+          level: "warn",
+          badge: "§ 5 TMG -> DDG",
+          text: "Repealed § 5 TMG citation flagged: switch heading to active § 5 DDG (10.08% of audited DACH Impressum pages still cite the repealed statute).",
+        });
+      }
+      if (flags.csr_only_button) {
+        checks.push({
+          level: "warn",
+          badge: "CSR CAVEAT",
+          text: "Client-side JS / Shadow DOM withdrawal trigger noted: static HTTP auditors cannot execute JS — embed a server-rendered footer anchor or verify manually in an incognito browser.",
+        });
+      }
+      if (flags.bare_google_fonts) {
+        checks.push({
+          level: "warn",
+          badge: "GOOGLE FONTS",
+          text: "External fonts.googleapis.com load flagged (19.70% incidence in N=150 study; 2.2x higher on WooCommerce) — self-host WOFF2 fonts locally.",
+        });
+      }
+      if (!emailCheck.valid) {
+        checks.push({
+          level: "err",
+          badge: "EMAIL",
+          text: "Invalid contact email syntax; using RFC 2606 fallback 'widerruf@example.de' in generated templates.",
+        });
+      }
+      if (checks.length === 0) {
+        checks.push({
+          level: "ok",
+          badge: "BASELINE CLEAN",
+          text: "No major static DACH traps selected for " + rawCompany + ". Verify your live deployment continuously with dach-abmahnung-check-action and consult a German Rechtsanwalt.",
+        });
+      }
+      checks.push({
+        level: "info",
+        badge: "RDG BOUNDARY",
+        text: "Informational technical template only — not a German law firm, keine Rechtsberatung (RDG), kein Abmahnschutz.",
+      });
+      renderStatusList(statusBox, checks);
+    }
+
+    [legalFormSelect, marketSelect, platformSelect, pathInput, companyInput, emailInput, registryInput, vatInput].forEach(
+      (el) => {
+        if (!el) return;
+        el.addEventListener("input", updateDach);
+        el.addEventListener("change", updateDach);
+      }
+    );
+    flagCheckboxes.forEach((cb) => cb.addEventListener("change", updateDach));
+
+    updateDach();
+  }
+
+  // ============================================================================
+  // 工具 6：Cross-Border HS6 Landed Duty & UK vs EU-XI Divergence Estimator
+  // ============================================================================
+  function initHsTariffCalculator() {
+    const root = document.getElementById("tool-hs-tariff");
+    if (!root) return;
+    const cfg = readEmbeddedJson("noctua-tariff-tool-data");
+    if (!cfg || !Array.isArray(cfg.presets)) return;
+
+    const presetMap = new Map();
+    cfg.presets.forEach((p) => presetMap.set(p.hs6, p));
+    const census = cfg.census || {};
+
+    const hsSelect = document.getElementById("tariff-hs6");
+    const marketSelect = document.getElementById("tariff-market");
+    const currencySelect = document.getElementById("tariff-currency");
+    const goodsInput = document.getElementById("tariff-goods-value");
+    const freightModeSelect = document.getElementById("tariff-freight-mode");
+    const freightInput = document.getElementById("tariff-freight-cost");
+    const surchargeInput = document.getElementById("tariff-extra-surcharge");
+    const skuNoteInput = document.getElementById("tariff-sku-note");
+    const hsChipBtns = Array.from(root.querySelectorAll("[data-hs-chip]"));
+
+    const outPrimaryDuty = document.getElementById("tariff-out-primary-duty");
+    const outPrimarySub = document.getElementById("tariff-out-primary-sub");
+    const outLandedTotal = document.getElementById("tariff-out-landed-total");
+    const outDivMoney = document.getElementById("tariff-out-divergence-money");
+    const outDivSub = document.getElementById("tariff-out-divergence-sub");
+    const outEffRate = document.getElementById("tariff-out-effective-rate");
+    const barUs = document.getElementById("tariff-bar-us");
+    const barUk = document.getElementById("tariff-bar-uk");
+    const barEu = document.getElementById("tariff-bar-eu");
+    const valUs = document.getElementById("tariff-val-us");
+    const valUk = document.getElementById("tariff-val-uk");
+    const valEu = document.getElementById("tariff-val-eu");
+    const outSummary = document.getElementById("tariff-out-summary");
+    const outCli = document.getElementById("tariff-out-cli");
+    const statusBox = document.getElementById("tariff-status-list");
+
+    const currencySymbols = { USD: "$", EUR: "€", GBP: "£" };
+
+    // 按选定货币格式化金额（保留两位小数，严格千分位）
+    function fmtMoney(amount, currencyCode) {
+      const sym = currencySymbols[currencyCode] || "$";
+      const val = Number(amount) || 0;
+      const absStr = Math.abs(val).toLocaleString("en-US", {
+        minimumFractionDigits: 2,
+        maximumFractionDigits: 2,
+      });
+      return (val < 0 ? "-" : "") + sym + absStr;
+    }
+
+    function recalcTariff() {
+      const hsCode = hsSelect ? hsSelect.value : "850760";
+      const item = presetMap.get(hsCode) || cfg.presets[0];
+      const market = marketSelect ? marketSelect.value : "US";
+      const currency = currencySelect ? currencySelect.value : "USD";
+      const goodsVal = Math.min(100000000, Math.max(0, Number(goodsInput ? goodsInput.value : 50000) || 0));
+      const freightMode = freightModeSelect ? freightModeSelect.value : "sea";
+      const freightCost = Math.min(20000000, Math.max(0, Number(freightInput ? freightInput.value : 3500) || 0));
+      const extraSurchargePct = Math.min(300, Math.max(0, Number(surchargeInput ? surchargeInput.value : 0) || 0));
+      const skuNote = sanitizeSingleLine(skuNoteInput ? skuNoteInput.value : "", 80) || "UNSPECIFIED";
+
+      // 同步快捷胶囊高亮状态
+      hsChipBtns.forEach((btn) => {
+        btn.classList.toggle("active", btn.getAttribute("data-hs-chip") === item.hs6);
+      });
+
+      // 计税估值基数：US 按 FOB 货值估值，UK 与 EU-XI 按 CIF（货值 + 国际运费保险）估值
+      const fobBase = goodsVal;
+      const cifBase = goodsVal + freightCost;
+
+      const usEffRate = Number(item.us_mfn_pct) + extraSurchargePct;
+      const ukEffRate = Number(item.uk_mfn_pct) + extraSurchargePct;
+      const euEffRate = Number(item.eu_xi_mfn_pct) + extraSurchargePct;
+
+      const usDuty = fobBase * (usEffRate / 100);
+      const ukDuty = cifBase * (ukEffRate / 100);
+      const euDuty = cifBase * (euEffRate / 100);
+
+      // 脱欧差额永远按纯官方 MFN 基线对比 EU-XI 与 UK（不受手动叠加附加税扭曲）
+      const ukBaseDuty = cifBase * (Number(item.uk_mfn_pct) / 100);
+      const euBaseDuty = cifBase * (Number(item.eu_xi_mfn_pct) / 100);
+      const divRatePp = Number(item.eu_xi_mfn_pct) - Number(item.uk_mfn_pct);
+      const divMoney = euBaseDuty - ukBaseDuty;
+
+      let primaryDuty = usDuty;
+      let primaryBase = fobBase;
+      let primaryRate = usEffRate;
+      let primarySub = "US FOB base MFN " + Number(item.us_mfn_pct).toFixed(2) + "%";
+      if (market === "UK") {
+        primaryDuty = ukDuty;
+        primaryBase = cifBase;
+        primaryRate = ukEffRate;
+        primarySub = "UK CIF base MFN " + Number(item.uk_mfn_pct).toFixed(2) + "% (" + item.uk_code + ")";
+      } else if (market === "EU-XI") {
+        primaryDuty = euDuty;
+        primaryBase = cifBase;
+        primaryRate = euEffRate;
+        primarySub = "EU-XI CIF base MFN " + Number(item.eu_xi_mfn_pct).toFixed(2) + "% (" + item.eu_xi_code + ")";
+      }
+      if (extraSurchargePct > 0) {
+        primarySub += " + " + extraSurchargePct.toFixed(1) + "% manual";
+      }
+
+      const landedSubtotal = goodsVal + freightCost + primaryDuty;
+
+      if (outPrimaryDuty) outPrimaryDuty.textContent = fmtMoney(primaryDuty, currency);
+      if (outPrimarySub) outPrimarySub.textContent = primarySub;
+      if (outLandedTotal) outLandedTotal.textContent = fmtMoney(landedSubtotal, currency);
+      if (outEffRate) outEffRate.textContent = primaryRate.toFixed(2) + "%";
+
+      if (outDivMoney) {
+        if (Math.abs(divRatePp) < 0.001) {
+          outDivMoney.textContent = fmtMoney(0, currency) + " (Aligned)";
+          outDivMoney.style.color = "var(--accent-cyan)";
+        } else {
+          outDivMoney.textContent = (divMoney > 0 ? "+" : "") + fmtMoney(divMoney, currency);
+          outDivMoney.style.color = "var(--accent-amber)";
+        }
+      }
+      if (outDivSub) {
+        if (Math.abs(divRatePp) < 0.001) {
+          outDivSub.textContent = "UK & EU-XI base MFN equal (check measures/footnotes)";
+        } else if (divRatePp > 0) {
+          outDivSub.textContent = "EU-XI higher by +" + divRatePp.toFixed(2) + " pp vs UK (CIF)";
+        } else {
+          outDivSub.textContent = "UK higher by +" + Math.abs(divRatePp).toFixed(2) + " pp vs EU-XI (CIF)";
+        }
+      }
+
+      const maxDuty = Math.max(usDuty, ukDuty, euDuty, 1);
+      if (valUs) valUs.textContent = fmtMoney(usDuty, currency) + " (" + usEffRate.toFixed(2) + "%)";
+      if (valUk) valUk.textContent = fmtMoney(ukDuty, currency) + " (" + ukEffRate.toFixed(2) + "%)";
+      if (valEu) valEu.textContent = fmtMoney(euDuty, currency) + " (" + euEffRate.toFixed(2) + "%)";
+
+      if (barUs) barUs.style.width = Math.max(4, (usDuty / maxDuty) * 100).toFixed(1) + "%";
+      if (barUk) barUk.style.width = Math.max(4, (ukDuty / maxDuty) * 100).toFixed(1) + "%";
+      if (barEu) barEu.style.width = Math.max(4, (euDuty / maxDuty) * 100).toFixed(1) + "%";
+
+      // 渲染可复制完整关税与脱欧差额测算摘要
+      if (outSummary) {
+        const modeLabel = freightMode === "air" ? "Air Freight / Express" : "Ocean / Sea Freight";
+        const lines = [
+          "NOCTUA Cross-Border HS6 Landed Duty & UK vs EU-XI Divergence Estimate",
+          "========================================================================",
+          "Shipment Reference  : " + skuNote,
+          "HS6 Commodity       : " + item.hs6_formatted + " — " + item.name,
+          "Destination Focus   : " + market + " (" + (market === "US" ? "FOB customs base" : "CIF customs base") + ")",
+          "Goods Value (FOB)   : " + fmtMoney(goodsVal, currency) + " " + currency,
+          "Freight & Insurance : " + fmtMoney(freightCost, currency) + " " + currency + " (" + modeLabel + ")",
+          "Customs Value Base  : " + fmtMoney(primaryBase, currency) + " " + currency,
+          "Manual Surcharge    : " + extraSurchargePct.toFixed(2) + "% (user-entered scenario)",
+          "------------------------------------------------------------------------",
+          "Tri-Corridor Duty Comparison (Same Consignment):",
+          "  US (FOB · USITC)  : " + fmtMoney(usDuty, currency) + " @ " + usEffRate.toFixed(2) + "% (Base MFN: " + item.us_mfn_label + ")",
+          "  UK (CIF · UKGT)   : " + fmtMoney(ukDuty, currency) + " @ " + ukEffRate.toFixed(2) + "% (Code: " + item.uk_code + ", Base MFN: " + Number(item.uk_mfn_pct).toFixed(2) + "%)",
+          "  EU-XI (CIF TARIC) : " + fmtMoney(euDuty, currency) + " @ " + euEffRate.toFixed(2) + "% (Code: " + item.eu_xi_code + ", Base MFN: " + Number(item.eu_xi_mfn_pct).toFixed(2) + "%)",
+          "Post-Brexit UK vs EU-XI Base Delta: " +
+            (Math.abs(divRatePp) < 0.001
+              ? "0.00 pp (Base MFN aligned; check footnotes & CN measures)"
+              : (divRatePp > 0 ? "+" : "") + divRatePp.toFixed(2) + " pp (" + (divMoney > 0 ? "+" : "") + fmtMoney(divMoney, currency) + " on CIF)"),
+          "Selected Landed Subtotal (excl. VAT/GST/MPF): " + fmtMoney(landedSubtotal, currency) + " " + currency,
+          "------------------------------------------------------------------------",
+          "2027 Census Context : USITC " + (census.usitc_revisions_2025_2026 || 58) + " revisions (2025-2026), " + Number(census.uk_eu_divergence_pct || 27.27).toFixed(2) + "% UK/EU-XI duty divergence.",
+          "Attribution         : USITC HTS (US Federal Public Domain / CC0) & UK Trade Tariff / EU-XI TARIC (UK OGL v3.0).",
+          "Disclaimer          : Informational estimate only — NOT a binding customs ruling or licensed customs brokerage advice.",
+        ];
+        outSummary.textContent = lines.join("\n");
+      }
+
+      // 渲染对应当前 HS6 的开源自动化监控命令（hs-tariff-rate-diff-action）
+      if (outCli) {
+        const cliLines = [
+          "# 1. Monitor live USITC + UK + EU-XI tariff changes locally (Zero pip install, MIT)",
+          "git clone https://github.com/kkhomej33-netizen/hs-tariff-rate-diff-action.git",
+          "cd hs-tariff-rate-diff-action",
+          "python3 scripts/tariff_diff.py \\",
+          '  --hs-codes "' + item.hs6 + '" \\',
+          "  --save-baseline tariff-baseline.json \\",
+          "  --dry-run",
+          "",
+          "# 2. Schedule daily GitHub Action diff alerts (Slack / Discord / Feishu / DingTalk / Teams)",
+          "- uses: kkhomej33-netizen/hs-tariff-rate-diff-action@v1",
+          "  with:",
+          '    hs_codes: "' + item.hs6 + '"',
+          '    corridors: "US,UK,EU-XI"',
+          "    webhook_url: ${{ secrets.WEBHOOK_URL }}",
+        ];
+        outCli.textContent = cliLines.join("\n");
+      }
+
+      // 渲染实时诊断提示条（全程使用 textContent 渲染，免疫任何 XSS 注入）
+      const checks = [];
+      checks.push({
+        level: item.uk_eu_diverges ? "warn" : "info",
+        badge: item.uk_eu_diverges ? "BREXIT SPLIT" : "HS6 NOTE",
+        text: "[" + item.hs6_formatted + " · Ref: " + skuNote + "] " + item.note,
+      });
+      if (item.us_footnotes_empty) {
+        checks.push({
+          level: "warn",
+          badge: "US CH. 99 TRAP",
+          text:
+            "USITC base search returns empty footnotes for " +
+            item.hs6_formatted +
+            " (80.00% of sampled export HS6 in our 2027 census). Section 301/232/IEEPA overlays live in Chapter 99 — enter an optional surcharge % above to stress-test landed margins.",
+        });
+      }
+      if (goodsVal === 0) {
+        checks.push({
+          level: "warn",
+          badge: "INPUT",
+          text: "Enter a positive commercial goods value above to compute landed customs duty and UK vs EU-XI monetary spread.",
+        });
+      } else {
+        checks.push({
+          level: "ok",
+          badge: "CENSUS BACKED",
+          text:
+            "USITC published " +
+            (census.usitc_revisions_2025_2026 || 58) +
+            " HTS editions across 2025–2026 and 27.27% of comparable HS6 diverge between UK & EU-XI. Use hs-tariff-rate-diff-action to monitor live revisions automatically.",
+        });
+      }
+      renderStatusList(statusBox, checks);
+    }
+
+    [hsSelect, marketSelect, currencySelect, goodsInput, freightModeSelect, freightInput, surchargeInput, skuNoteInput].forEach(
+      (el) => {
+        if (!el) return;
+        el.addEventListener("input", recalcTariff);
+        el.addEventListener("change", recalcTariff);
+      }
+    );
+
+    hsChipBtns.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const code = btn.getAttribute("data-hs-chip");
+        if (hsSelect && code && presetMap.has(code)) {
+          hsSelect.value = code;
+          recalcTariff();
+        }
+      });
+    });
+
+    recalcTariff();
+  }
+
   // 页面加载完成后按当前页 DOM 容器惰性初始化对应交互式工具
   initMcpConfigGenerator();
   initAdLeakRoiCalculator();
   initDmarcSpfGenerator();
   initPciCspBuilder();
+  initDachImpressumChecker();
+  initHsTariffCalculator();
 })();
