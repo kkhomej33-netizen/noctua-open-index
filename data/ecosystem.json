@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2027-01-01T11:02:30Z",
+  "generated_at_utc": "2027-01-01T11:11:45Z",
   "site": {
     "name": "Noctua Open Data & Agentic Ecosystem Index",
     "short_name": "Noctua Data Index",
@@ -302,7 +302,7 @@
   "public_actors_count": 9,
   "store_listed_actors_count": 9,
   "standby_mcp_actors_count": 9,
-  "open_source_repos_count": 13,
+  "open_source_repos_count": 15,
   "actors": [
     {
       "slug": "kkhome/store-tech-leads",
@@ -727,15 +727,15 @@
   "open_source_repos": [
     {
       "slug": "noctua-b2b-mcp",
-      "name": "noctua-b2b-mcp (v2.3.0)",
+      "name": "noctua-b2b-mcp (v2.4.0)",
       "category": "MCP Server",
-      "badge": "v2.3.0 · 9 Tools · 26 Tasks",
+      "badge": "v2.4.0 · 9 Tools · 5 Starters",
       "license": "MIT · Zero Dependencies",
       "url": "https://github.com/kkhomej33-netizen/noctua-b2b-mcp",
       "extra_url": "https://glama.ai/mcp/servers/kkhomej33-netizen/noctua-b2b-mcp",
       "extra_label": "Glama MCP Listing",
       "linked_actor": "All 9 Live Apify Flagships",
-      "summary": "Official zero-dependency Python Model Context Protocol (MCP) server exposing 9 browserless B2B intelligence & competitive monitoring tools, 9 GTM workflow prompts, and 26 Public Task presets for Claude, Cursor, Antigravity, Glama, Clay, and n8n."
+      "summary": "Official zero-dependency Python Model Context Protocol (MCP) server exposing 9 browserless B2B intelligence & competitive monitoring tools, 9 GTM workflow prompts, 5 runnable framework starters (Claude Code, Cursor/VS Code, OpenAI Agents, n8n, LangChain), and 26 Public Task presets."
     },
     {
       "slug": "shopify-ad-leak-watchdog",
@@ -888,6 +888,32 @@
       "extra_label": "Apify Pro Enrichment",
       "linked_actor": "kkhome/sec-edgar-funding-leads",
       "summary": "Dual-mode zero-dependency CLI & GitHub Action tracking newly funded US operating startups directly from free official SEC EDGAR Form D Atom/XML filings (no API key required), with optional Apify Pro Mode adding corporate websites, public emails, tech signals, and 6 SSRF-hardened webhooks."
+    },
+    {
+      "slug": "ats-hiring-signal-radar",
+      "name": "ats-hiring-signal-radar (v1.0.0)",
+      "category": "GitHub Action",
+      "badge": "v1.0.0 · Greenhouse/Ashby/Lever · MIT",
+      "release_tag": "v1.0.0",
+      "license": "MIT · Python Stdlib Only",
+      "url": "https://github.com/kkhomej33-netizen/ats-hiring-signal-radar",
+      "extra_url": "hiring.html",
+      "extra_label": "7-ATS 780K Benchmark",
+      "linked_actor": "kkhome/unified-ats-jobs & kkhome/workday-jobs-scraper",
+      "summary": "Dual-mode zero-dependency CLI & GitHub Action monitoring live Greenhouse, Ashby, and Lever public boards directly (no API key required) with 62 B2B tech-signal keywords, salary normalization, incremental JSON dedup, optional Apify Pro Mode (4,064 employers / 1,514 Workday portals), and 6 SSRF-hardened webhooks."
+    },
+    {
+      "slug": "ecom-tech-stack-detector",
+      "name": "ecom-tech-stack-detector (v1.0.0)",
+      "category": "GitHub Action",
+      "badge": "v1.0.0 · 64 KB E-com Stack · MIT",
+      "release_tag": "v1.0.0",
+      "license": "MIT · Python Stdlib Only",
+      "url": "https://github.com/kkhomej33-netizen/ecom-tech-stack-detector",
+      "extra_url": "commerce.html",
+      "extra_label": "68,113-Store Benchmark",
+      "linked_actor": "kkhome/store-tech-leads",
+      "summary": "Dual-mode zero-dependency CLI & GitHub Action fingerprinting Shopify/WooCommerce storefronts within a bounded 64 KB stream (38+ SaaS apps, Plus signals, tech-spend tiers, required/missing-tech prospect filtering, WAF-safe skipping), with optional Apify Bulk Mode across 68,113+ indexed stores and 6 SSRF-hardened webhooks."
     }
   ],
   "additional_public_repos": [
