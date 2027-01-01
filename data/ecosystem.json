@@ -1,10 +1,12 @@
 {
-  "generated_at_utc": "2027-01-01T11:11:45Z",
+  "generated_at_utc": "2027-01-01T17:09:41Z",
   "site": {
     "name": "Noctua Open Data & Agentic Ecosystem Index",
     "short_name": "Noctua Data Index",
     "edition": "2026–2027",
     "base_url": "https://kkhomej33-netizen.github.io/noctua-open-index",
+    "official_site": "https://noctuaops.com",
+    "support_email": "support@noctuaops.com",
     "publisher": "NOCTUA (Independent AI-Assisted Data Project)",
     "github_repo": "https://github.com/kkhomej33-netizen/noctua-b2b-mcp",
     "apify_profile": "https://apify.com/kkhome",
