@@ -1,0 +1,6189 @@
+{
+  "latest_study_date": "2027-01-01",
+  "total_studies": 4,
+  "total_sites_audited": 3750,
+  "wilson_ci_verified_metrics": 549,
+  "zero_third_party_domains_published": true,
+  "zero_pii_collected": true,
+  "zero_waf_bypass": true,
+  "runtime_guardrails": {
+    "python_stdlib_only": true,
+    "hard_max_concurrency": 12,
+    "request_timeout_sec": 8.0,
+    "max_response_bytes": 262144,
+    "peak_rss_mb": 91.62,
+    "per_study_peak_rss_mb": {
+      "gmcguard": 91.62,
+      "mailshieldcn": 52.72,
+      "paypageguard": 55.61
+    },
+    "total_elapsed_sec": 658.92,
+    "zero_third_party_domains_stored": true,
+    "zero_pii_stored": true,
+    "zero_waf_bypass": true,
+    "spamhaus_queried": false
+  },
+  "adleakguard": {
+    "id": "ad-spend-leakage-3000-stores",
+    "title": "3,000 Active Ad-Spending E-Commerce Stores Health & Ad-Leakage Audit",
+    "short_title": "3,000-Store Ad-Spend Leakage Study",
+    "date": "2027-01-01",
+    "metadata": {
+      "study_name": "NOCTUA Active Ad-Spending Ecommerce Store Health Audit",
+      "methodology_version": "1.0.0",
+      "started_at_utc": "2027-01-01T04:46:13Z",
+      "finished_at_utc": "2027-01-01T04:49:22Z",
+      "duration_seconds": 189.17,
+      "concurrency": 50,
+      "request_timeout_seconds": 8.0,
+      "max_bytes_per_url": 131072,
+      "max_requests_per_domain": 2,
+      "total_http_requests_sent": 3991,
+      "avg_requests_per_domain": 1.33,
+      "compliance_guarantees": [
+        "Zero CAPTCHA/Turnstile/WAF bypass: all HTTP 403/429 and challenge pages classified as waf_protected and skipped immediately.",
+        "Zero PII collected or stored: no emails, phones, personal names, or customer data extracted.",
+        "Zero merchant naming: 100% anonymous aggregate statistics only; no store domains or brand names retained in published outputs.",
+        "Zero truncation false positives: <head>-dependent SEO and pixel audits computed strictly over stores with complete </head> within 128KB."
+      ],
+      "sampling": {
+        "index_total_stores": 68113,
+        "eligible_ad_active_pool": 8107,
+        "eligible_pool_by_stratum": {
+          "shopify:high_maturity": 2098,
+          "shopify:mid_market": 2971,
+          "woocommerce:mid_market": 2379,
+          "woocommerce:high_maturity": 659
+        },
+        "sampled_total": 3000,
+        "sampled_by_stratum": {
+          "shopify:high_maturity": 1000,
+          "shopify:mid_market": 1000,
+          "woocommerce:high_maturity": 400,
+          "woocommerce:mid_market": 600
+        },
+        "random_seed": 20270101
+      },
+      "top_sampled_countries_iso": [
+        {
+          "country": "US",
+          "count": 1065,
+          "pct": 35.5
+        },
+        {
+          "country": "UNKNOWN",
+          "count": 548,
+          "pct": 18.27
+        },
+        {
+          "country": "GB",
+          "count": 258,
+          "pct": 8.6
+        },
+        {
+          "country": "AU",
+          "count": 162,
+          "pct": 5.4
+        },
+        {
+          "country": "IN",
+          "count": 161,
+          "pct": 5.37
+        },
+        {
+          "country": "CA",
+          "count": 105,
+          "pct": 3.5
+        },
+        {
+          "country": "IT",
+          "count": 73,
+          "pct": 2.43
+        },
+        {
+          "country": "FR",
+          "count": 63,
+          "pct": 2.1
+        },
+        {
+          "country": "DE",
+          "count": 57,
+          "pct": 1.9
+        },
+        {
+          "country": "ES",
+          "count": 52,
+          "pct": 1.73
+        },
+        {
+          "country": "SG",
+          "count": 38,
+          "pct": 1.27
+        },
+        {
+          "country": "NL",
+          "count": 38,
+          "pct": 1.27
+        }
+      ]
+    },
+    "overall": {
+      "counts": {
+        "total_sampled": 3000,
+        "waf_protected": 1823,
+        "waf_protected_pct": 60.77,
+        "evaluable_non_waf": 1177,
+        "live_200_ok": 991,
+        "live_200_ok_pct_of_evaluable": 84.2,
+        "live_200_ok_pct_of_total": 33.03,
+        "head_complete_within_128kb": 816,
+        "head_bloat_over_128kb": 175,
+        "head_bloat_over_128kb_pct_of_live": 17.66,
+        "median_ttfb_read_ms": 2596,
+        "p90_ttfb_read_ms": 5384
+      },
+      "availability": {
+        "denominator": 1177,
+        "total_hard_failures": 186,
+        "hard_failure_rate_pct": 15.8,
+        "hard_failure_ci95_pct": [
+          13.83,
+          18.0
+        ],
+        "hard_failure_pct_of_all_sampled": 6.2,
+        "breakdown": {
+          "http_4xx_error": {
+            "count": 0,
+            "pct_of_evaluable": 0.0
+          },
+          "http_5xx_error": {
+            "count": 32,
+            "pct_of_evaluable": 2.72
+          },
+          "store_password_or_unavailable": {
+            "count": 0,
+            "pct_of_evaluable": 0.0
+          },
+          "soft_error_on_200": {
+            "count": 0,
+            "pct_of_evaluable": 0.0
+          },
+          "ssl_tls_error": {
+            "count": 82,
+            "pct_of_evaluable": 6.97
+          },
+          "dns_or_connect_error": {
+            "count": 18,
+            "pct_of_evaluable": 1.53
+          },
+          "timeout_error": {
+            "count": 54,
+            "pct_of_evaluable": 4.59
+          }
+        }
+      },
+      "inventory": {
+        "catalog_api_status": {
+          "invalid_json": 14,
+          "parsed_with_products": 521,
+          "waf_blocked": 20,
+          "disabled_or_404": 339,
+          "empty_catalog": 33,
+          "disabled_or_non_json": 15,
+          "error_or_timeout": 15,
+          "truncated_over_128kb": 34
+        },
+        "denominator_parsed_stores": 521,
+        "empty_catalog_count": 33,
+        "empty_catalog_pct_of_live": 3.33,
+        "any_top5_product_oos": {
+          "count": 90,
+          "pct": 17.27,
+          "ci95_pct": [
+            14.27,
+            20.76
+          ]
+        },
+        "ge_50pct_top5_oos": {
+          "count": 29,
+          "pct": 5.57
+        },
+        "all_top5_oos": {
+          "count": 12,
+          "pct": 2.3
+        },
+        "zero_price_anomaly": {
+          "count": 90,
+          "pct": 17.27
+        },
+        "shopify_variant_oos": {
+          "denominator_shopify_parsed": 3,
+          "any_variant_oos_count": 2,
+          "any_variant_oos_pct": 66.67,
+          "ge_30pct_variants_oos_count": 0,
+          "ge_30pct_variants_oos_pct": 0.0,
+          "total_variants_checked": 232,
+          "total_variants_oos": 4,
+          "aggregate_variant_oos_pct": 1.72
+        },
+        "aggregate_product_level": {
+          "total_products_checked": 2439,
+          "total_products_completely_oos": 172,
+          "aggregate_product_oos_pct": 7.05
+        }
+      },
+      "seo": {
+        "denominator_head_complete": 816,
+        "denominator_live_200": 991,
+        "noindex_on_homepage": {
+          "count": 8,
+          "pct_of_head_complete": 0.98
+        },
+        "missing_canonical": {
+          "count": 56,
+          "pct_of_head_complete": 6.86
+        },
+        "canonical_host_mismatch": {
+          "count": 5,
+          "pct_of_head_complete": 0.61
+        },
+        "missing_meta_title": {
+          "count": 14,
+          "pct_of_head_complete": 1.72
+        },
+        "missing_meta_description": {
+          "count": 159,
+          "pct_of_head_complete": 19.49
+        },
+        "missing_og_tags": {
+          "count": 95,
+          "pct_of_head_complete": 11.64
+        },
+        "no_jsonld_in_first_128kb": {
+          "count_live": 202,
+          "pct_of_live": 20.38,
+          "count_head_complete": 152,
+          "pct_of_head_complete": 18.63
+        },
+        "broken_jsonld_syntax": {
+          "count": 4,
+          "denominator_closed_jsonld_stores": 787,
+          "pct_of_jsonld_stores": 0.51,
+          "pct_of_live": 0.4
+        },
+        "jsonld_missing_commerce_type": {
+          "count": 19,
+          "pct_of_jsonld_stores": 2.41
+        },
+        "incomplete_product_schema": {
+          "count": 4,
+          "denominator_product_schema_stores": 11,
+          "pct_of_product_schema_stores": 36.36
+        }
+      },
+      "pixels": {
+        "denominator_head_complete": 816,
+        "live_ad_pixel_confirmed": {
+          "count": 495,
+          "pct": 60.66
+        },
+        "pixel_absent_no_gtm": {
+          "count": 143,
+          "pct": 17.52,
+          "ci95_pct": [
+            15.07,
+            20.28
+          ]
+        },
+        "pixel_absent_but_gtm_present": {
+          "count": 178,
+          "pct": 21.81
+        },
+        "any_pixel_config_conflict": {
+          "count": 102,
+          "pct": 12.5,
+          "ci95_pct": [
+            10.41,
+            14.95
+          ]
+        },
+        "duplicate_pixel_ids_any": {
+          "count": 93,
+          "pct": 11.4,
+          "breakdown": {
+            "meta_ge_2_ids": 27,
+            "ga4_ge_2_ids": 20,
+            "gtm_ge_2_ids": 49,
+            "tiktok_ge_2_ids": 0,
+            "gads_ge_2_ids": 7
+          }
+        },
+        "repeated_same_pixel_init": {
+          "count": 10,
+          "pct": 1.23
+        },
+        "shopify_legacy_sandbox_overlap": {
+          "denominator_shopify_head_complete": 154,
+          "sandbox_detected_count": 3,
+          "sandbox_detected_pct": 1.95,
+          "overlap_count": 0,
+          "overlap_pct": 0.0
+        },
+        "pixel_script_or_config_broken": {
+          "count": 3,
+          "pct": 0.37
+        },
+        "top_live_pixels_detected": [
+          {
+            "name": "Google Tag Manager",
+            "count": 450,
+            "pct_of_head_complete": 55.15
+          },
+          {
+            "name": "Meta Pixel",
+            "count": 427,
+            "pct_of_head_complete": 52.33
+          },
+          {
+            "name": "Google Analytics 4",
+            "count": 291,
+            "pct_of_head_complete": 35.66
+          },
+          {
+            "name": "Google Ads",
+            "count": 149,
+            "pct_of_head_complete": 18.26
+          },
+          {
+            "name": "Hotjar",
+            "count": 55,
+            "pct_of_head_complete": 6.74
+          },
+          {
+            "name": "Microsoft Clarity",
+            "count": 45,
+            "pct_of_head_complete": 5.51
+          },
+          {
+            "name": "TikTok Pixel",
+            "count": 28,
+            "pct_of_head_complete": 3.43
+          },
+          {
+            "name": "Klaviyo Onsite",
+            "count": 21,
+            "pct_of_head_complete": 2.57
+          },
+          {
+            "name": "Bing Ads",
+            "count": 20,
+            "pct_of_head_complete": 2.45
+          },
+          {
+            "name": "LinkedIn Insight",
+            "count": 12,
+            "pct_of_head_complete": 1.47
+          },
+          {
+            "name": "Pinterest Tag",
+            "count": 11,
+            "pct_of_head_complete": 1.35
+          },
+          {
+            "name": "Triple Whale",
+            "count": 5,
+            "pct_of_head_complete": 0.61
+          }
+        ]
+      },
+      "risk_pyramid": {
+        "denominator_evaluable_non_waf": 1177,
+        "tier1_critical_ad_leak": {
+          "count": 254,
+          "pct": 21.58,
+          "ci95_pct": [
+            19.32,
+            24.02
+          ],
+          "definition": "Hard landing failure (4xx/5xx/SSL/DNS/timeout/password lock/soft-404) OR homepage noindex OR >=50% of top-5 products completely OOS OR empty catalog"
+        },
+        "tier2_actionable_revenue_leak": {
+          "count": 415,
+          "pct": 35.26,
+          "ci95_pct": [
+            32.58,
+            38.03
+          ],
+          "definition": "Tier 1 OR >=1 top-5 product completely OOS OR verified pixel conflict/duplicate/overlap/broken config OR broken JSON-LD OR cross-domain canonical mismatch"
+        },
+        "tier3_any_technical_hygiene_gap": {
+          "count": 711,
+          "pct": 60.41,
+          "ci95_pct": [
+            57.58,
+            63.16
+          ],
+          "definition": "Tier 2 OR <head> bloat >128KB OR Shopify variant-level OOS OR missing canonical OR previously-indexed ad pixels completely absent (no GTM)"
+        }
+      }
+    },
+    "woocommerce_unbiased": {
+      "counts": {
+        "total_sampled": 1000,
+        "waf_protected": 63,
+        "waf_protected_pct": 6.3,
+        "evaluable_non_waf": 937,
+        "live_200_ok": 808,
+        "live_200_ok_pct_of_evaluable": 86.23,
+        "live_200_ok_pct_of_total": 80.8,
+        "head_complete_within_128kb": 662,
+        "head_bloat_over_128kb": 146,
+        "head_bloat_over_128kb_pct_of_live": 18.07,
+        "median_ttfb_read_ms": 2565,
+        "p90_ttfb_read_ms": 5502
+      },
+      "availability": {
+        "denominator": 937,
+        "total_hard_failures": 129,
+        "hard_failure_rate_pct": 13.77,
+        "hard_failure_ci95_pct": [
+          11.71,
+          16.12
+        ],
+        "hard_failure_pct_of_all_sampled": 12.9,
+        "breakdown": {
+          "http_4xx_error": {
+            "count": 0,
+            "pct_of_evaluable": 0.0
+          },
+          "http_5xx_error": {
+            "count": 27,
+            "pct_of_evaluable": 2.88
+          },
+          "store_password_or_unavailable": {
+            "count": 0,
+            "pct_of_evaluable": 0.0
+          },
+          "soft_error_on_200": {
+            "count": 0,
+            "pct_of_evaluable": 0.0
+          },
+          "ssl_tls_error": {
+            "count": 69,
+            "pct_of_evaluable": 7.36
+          },
+          "dns_or_connect_error": {
+            "count": 7,
+            "pct_of_evaluable": 0.75
+          },
+          "timeout_error": {
+            "count": 26,
+            "pct_of_evaluable": 2.77
+          }
+        }
+      },
+      "inventory": {
+        "catalog_api_status": {
+          "parsed_with_products": 518,
+          "waf_blocked": 17,
+          "disabled_or_404": 192,
+          "empty_catalog": 33,
+          "disabled_or_non_json": 15,
+          "truncated_over_128kb": 23,
+          "error_or_timeout": 10
+        },
+        "denominator_parsed_stores": 518,
+        "empty_catalog_count": 33,
+        "empty_catalog_pct_of_live": 4.08,
+        "any_top5_product_oos": {
+          "count": 89,
+          "pct": 17.18,
+          "ci95_pct": [
+            14.18,
+            20.67
+          ]
+        },
+        "ge_50pct_top5_oos": {
+          "count": 29,
+          "pct": 5.6
+        },
+        "all_top5_oos": {
+          "count": 12,
+          "pct": 2.32
+        },
+        "zero_price_anomaly": {
+          "count": 90,
+          "pct": 17.37
+        },
+        "shopify_variant_oos": {
+          "denominator_shopify_parsed": 0,
+          "any_variant_oos_count": 0,
+          "any_variant_oos_pct": 0.0,
+          "ge_30pct_variants_oos_count": 0,
+          "ge_30pct_variants_oos_pct": 0.0,
+          "total_variants_checked": 0,
+          "total_variants_oos": 0,
+          "aggregate_variant_oos_pct": 0.0
+        },
+        "aggregate_product_level": {
+          "total_products_checked": 2424,
+          "total_products_completely_oos": 171,
+          "aggregate_product_oos_pct": 7.05
+        }
+      },
+      "seo": {
+        "denominator_head_complete": 662,
+        "denominator_live_200": 808,
+        "noindex_on_homepage": {
+          "count": 6,
+          "pct_of_head_complete": 0.91
+        },
+        "missing_canonical": {
+          "count": 31,
+          "pct_of_head_complete": 4.68
+        },
+        "canonical_host_mismatch": {
+          "count": 2,
+          "pct_of_head_complete": 0.3
+        },
+        "missing_meta_title": {
+          "count": 7,
+          "pct_of_head_complete": 1.06
+        },
+        "missing_meta_description": {
+          "count": 126,
+          "pct_of_head_complete": 19.03
+        },
+        "missing_og_tags": {
+          "count": 74,
+          "pct_of_head_complete": 11.18
+        },
+        "no_jsonld_in_first_128kb": {
+          "count_live": 135,
+          "pct_of_live": 16.71,
+          "count_head_complete": 102,
+          "pct_of_head_complete": 15.41
+        },
+        "broken_jsonld_syntax": {
+          "count": 3,
+          "denominator_closed_jsonld_stores": 671,
+          "pct_of_jsonld_stores": 0.45,
+          "pct_of_live": 0.37
+        },
+        "jsonld_missing_commerce_type": {
+          "count": 11,
+          "pct_of_jsonld_stores": 1.64
+        },
+        "incomplete_product_schema": {
+          "count": 3,
+          "denominator_product_schema_stores": 3,
+          "pct_of_product_schema_stores": 100.0
+        }
+      },
+      "pixels": {
+        "denominator_head_complete": 662,
+        "live_ad_pixel_confirmed": {
+          "count": 438,
+          "pct": 66.16
+        },
+        "pixel_absent_no_gtm": {
+          "count": 95,
+          "pct": 14.35,
+          "ci95_pct": [
+            11.89,
+            17.23
+          ]
+        },
+        "pixel_absent_but_gtm_present": {
+          "count": 129,
+          "pct": 19.49
+        },
+        "any_pixel_config_conflict": {
+          "count": 90,
+          "pct": 13.6,
+          "ci95_pct": [
+            11.19,
+            16.42
+          ]
+        },
+        "duplicate_pixel_ids_any": {
+          "count": 81,
+          "pct": 12.24,
+          "breakdown": {
+            "meta_ge_2_ids": 24,
+            "ga4_ge_2_ids": 18,
+            "gtm_ge_2_ids": 43,
+            "tiktok_ge_2_ids": 0,
+            "gads_ge_2_ids": 6
+          }
+        },
+        "repeated_same_pixel_init": {
+          "count": 10,
+          "pct": 1.51
+        },
+        "shopify_legacy_sandbox_overlap": {
+          "denominator_shopify_head_complete": 0,
+          "sandbox_detected_count": 0,
+          "sandbox_detected_pct": 0.0,
+          "overlap_count": 0,
+          "overlap_pct": 0.0
+        },
+        "pixel_script_or_config_broken": {
+          "count": 3,
+          "pct": 0.45
+        },
+        "top_live_pixels_detected": [
+          {
+            "name": "Meta Pixel",
+            "count": 381,
+            "pct_of_head_complete": 57.55
+          },
+          {
+            "name": "Google Tag Manager",
+            "count": 370,
+            "pct_of_head_complete": 55.89
+          },
+          {
+            "name": "Google Analytics 4",
+            "count": 249,
+            "pct_of_head_complete": 37.61
+          },
+          {
+            "name": "Google Ads",
+            "count": 124,
+            "pct_of_head_complete": 18.73
+          },
+          {
+            "name": "Hotjar",
+            "count": 47,
+            "pct_of_head_complete": 7.1
+          },
+          {
+            "name": "Microsoft Clarity",
+            "count": 42,
+            "pct_of_head_complete": 6.34
+          },
+          {
+            "name": "TikTok Pixel",
+            "count": 20,
+            "pct_of_head_complete": 3.02
+          },
+          {
+            "name": "Bing Ads",
+            "count": 14,
+            "pct_of_head_complete": 2.11
+          },
+          {
+            "name": "Klaviyo Onsite",
+            "count": 11,
+            "pct_of_head_complete": 1.66
+          },
+          {
+            "name": "LinkedIn Insight",
+            "count": 10,
+            "pct_of_head_complete": 1.51
+          },
+          {
+            "name": "Pinterest Tag",
+            "count": 7,
+            "pct_of_head_complete": 1.06
+          },
+          {
+            "name": "Reddit Pixel",
+            "count": 3,
+            "pct_of_head_complete": 0.45
+          }
+        ]
+      },
+      "risk_pyramid": {
+        "denominator_evaluable_non_waf": 937,
+        "tier1_critical_ad_leak": {
+          "count": 195,
+          "pct": 20.81,
+          "ci95_pct": [
+            18.33,
+            23.53
+          ],
+          "definition": "Hard landing failure (4xx/5xx/SSL/DNS/timeout/password lock/soft-404) OR homepage noindex OR >=50% of top-5 products completely OOS OR empty catalog"
+        },
+        "tier2_actionable_revenue_leak": {
+          "count": 339,
+          "pct": 36.18,
+          "ci95_pct": [
+            33.16,
+            39.31
+          ],
+          "definition": "Tier 1 OR >=1 top-5 product completely OOS OR verified pixel conflict/duplicate/overlap/broken config OR broken JSON-LD OR cross-domain canonical mismatch"
+        },
+        "tier3_any_technical_hygiene_gap": {
+          "count": 552,
+          "pct": 58.91,
+          "ci95_pct": [
+            55.73,
+            62.02
+          ],
+          "definition": "Tier 2 OR <head> bloat >128KB OR Shopify variant-level OOS OR missing canonical OR previously-indexed ad pixels completely absent (no GTM)"
+        }
+      }
+    },
+    "woocommerce_high_maturity": {
+      "counts": {
+        "total_sampled": 400,
+        "waf_protected": 25,
+        "waf_protected_pct": 6.25,
+        "evaluable_non_waf": 375,
+        "live_200_ok": 329,
+        "live_200_ok_pct_of_evaluable": 87.73,
+        "live_200_ok_pct_of_total": 82.25,
+        "head_complete_within_128kb": 258,
+        "head_bloat_over_128kb": 71,
+        "head_bloat_over_128kb_pct_of_live": 21.58,
+        "median_ttfb_read_ms": 2569,
+        "p90_ttfb_read_ms": 5669
+      },
+      "availability": {
+        "denominator": 375,
+        "total_hard_failures": 46,
+        "hard_failure_rate_pct": 12.27,
+        "hard_failure_ci95_pct": [
+          9.32,
+          15.97
+        ],
+        "hard_failure_pct_of_all_sampled": 11.5,
+        "breakdown": {
+          "http_4xx_error": {
+            "count": 0,
+            "pct_of_evaluable": 0.0
+          },
+          "http_5xx_error": {
+            "count": 13,
+            "pct_of_evaluable": 3.47
+          },
+          "store_password_or_unavailable": {
+            "count": 0,
+            "pct_of_evaluable": 0.0
+          },
+          "soft_error_on_200": {
+            "count": 0,
+            "pct_of_evaluable": 0.0
+          },
+          "ssl_tls_error": {
+            "count": 24,
+            "pct_of_evaluable": 6.4
+          },
+          "dns_or_connect_error": {
+            "count": 2,
+            "pct_of_evaluable": 0.53
+          },
+          "timeout_error": {
+            "count": 7,
+            "pct_of_evaluable": 1.87
+          }
+        }
+      },
+      "inventory": {
+        "catalog_api_status": {
+          "waf_blocked": 9,
+          "parsed_with_products": 206,
+          "disabled_or_404": 81,
+          "empty_catalog": 11,
+          "truncated_over_128kb": 12,
+          "error_or_timeout": 3,
+          "disabled_or_non_json": 7
+        },
+        "denominator_parsed_stores": 206,
+        "empty_catalog_count": 11,
+        "empty_catalog_pct_of_live": 3.34,
+        "any_top5_product_oos": {
+          "count": 29,
+          "pct": 14.08,
+          "ci95_pct": [
+            9.98,
+            19.49
+          ]
+        },
+        "ge_50pct_top5_oos": {
+          "count": 9,
+          "pct": 4.37
+        },
+        "all_top5_oos": {
+          "count": 4,
+          "pct": 1.94
+        },
+        "zero_price_anomaly": {
+          "count": 39,
+          "pct": 18.93
+        },
+        "shopify_variant_oos": {
+          "denominator_shopify_parsed": 0,
+          "any_variant_oos_count": 0,
+          "any_variant_oos_pct": 0.0,
+          "ge_30pct_variants_oos_count": 0,
+          "ge_30pct_variants_oos_pct": 0.0,
+          "total_variants_checked": 0,
+          "total_variants_oos": 0,
+          "aggregate_variant_oos_pct": 0.0
+        },
+        "aggregate_product_level": {
+          "total_products_checked": 977,
+          "total_products_completely_oos": 65,
+          "aggregate_product_oos_pct": 6.65
+        }
+      },
+      "seo": {
+        "denominator_head_complete": 258,
+        "denominator_live_200": 329,
+        "noindex_on_homepage": {
+          "count": 1,
+          "pct_of_head_complete": 0.39
+        },
+        "missing_canonical": {
+          "count": 11,
+          "pct_of_head_complete": 4.26
+        },
+        "canonical_host_mismatch": {
+          "count": 0,
+          "pct_of_head_complete": 0.0
+        },
+        "missing_meta_title": {
+          "count": 4,
+          "pct_of_head_complete": 1.55
+        },
+        "missing_meta_description": {
+          "count": 26,
+          "pct_of_head_complete": 10.08
+        },
+        "missing_og_tags": {
+          "count": 16,
+          "pct_of_head_complete": 6.2
+        },
+        "no_jsonld_in_first_128kb": {
+          "count_live": 36,
+          "pct_of_live": 10.94,
+          "count_head_complete": 22,
+          "pct_of_head_complete": 8.53
+        },
+        "broken_jsonld_syntax": {
+          "count": 2,
+          "denominator_closed_jsonld_stores": 293,
+          "pct_of_jsonld_stores": 0.68,
+          "pct_of_live": 0.61
+        },
+        "jsonld_missing_commerce_type": {
+          "count": 6,
+          "pct_of_jsonld_stores": 2.05
+        },
+        "incomplete_product_schema": {
+          "count": 1,
+          "denominator_product_schema_stores": 1,
+          "pct_of_product_schema_stores": 100.0
+        }
+      },
+      "pixels": {
+        "denominator_head_complete": 258,
+        "live_ad_pixel_confirmed": {
+          "count": 147,
+          "pct": 56.98
+        },
+        "pixel_absent_no_gtm": {
+          "count": 30,
+          "pct": 11.63,
+          "ci95_pct": [
+            8.27,
+            16.11
+          ]
+        },
+        "pixel_absent_but_gtm_present": {
+          "count": 81,
+          "pct": 31.4
+        },
+        "any_pixel_config_conflict": {
+          "count": 42,
+          "pct": 16.28,
+          "ci95_pct": [
+            12.27,
+            21.27
+          ]
+        },
+        "duplicate_pixel_ids_any": {
+          "count": 37,
+          "pct": 14.34,
+          "breakdown": {
+            "meta_ge_2_ids": 7,
+            "ga4_ge_2_ids": 9,
+            "gtm_ge_2_ids": 23,
+            "tiktok_ge_2_ids": 0,
+            "gads_ge_2_ids": 3
+          }
+        },
+        "repeated_same_pixel_init": {
+          "count": 7,
+          "pct": 2.71
+        },
+        "shopify_legacy_sandbox_overlap": {
+          "denominator_shopify_head_complete": 0,
+          "sandbox_detected_count": 0,
+          "sandbox_detected_pct": 0.0,
+          "overlap_count": 0,
+          "overlap_pct": 0.0
+        },
+        "pixel_script_or_config_broken": {
+          "count": 1,
+          "pct": 0.39
+        },
+        "top_live_pixels_detected": [
+          {
+            "name": "Google Tag Manager",
+            "count": 199,
+            "pct_of_head_complete": 77.13
+          },
+          {
+            "name": "Meta Pixel",
+            "count": 125,
+            "pct_of_head_complete": 48.45
+          },
+          {
+            "name": "Google Analytics 4",
+            "count": 99,
+            "pct_of_head_complete": 38.37
+          },
+          {
+            "name": "Google Ads",
+            "count": 54,
+            "pct_of_head_complete": 20.93
+          },
+          {
+            "name": "Hotjar",
+            "count": 36,
+            "pct_of_head_complete": 13.95
+          },
+          {
+            "name": "Microsoft Clarity",
+            "count": 26,
+            "pct_of_head_complete": 10.08
+          },
+          {
+            "name": "TikTok Pixel",
+            "count": 13,
+            "pct_of_head_complete": 5.04
+          },
+          {
+            "name": "Bing Ads",
+            "count": 9,
+            "pct_of_head_complete": 3.49
+          },
+          {
+            "name": "Klaviyo Onsite",
+            "count": 8,
+            "pct_of_head_complete": 3.1
+          },
+          {
+            "name": "LinkedIn Insight",
+            "count": 7,
+            "pct_of_head_complete": 2.71
+          },
+          {
+            "name": "Pinterest Tag",
+            "count": 3,
+            "pct_of_head_complete": 1.16
+          },
+          {
+            "name": "Triple Whale",
+            "count": 2,
+            "pct_of_head_complete": 0.78
+          }
+        ]
+      },
+      "risk_pyramid": {
+        "denominator_evaluable_non_waf": 375,
+        "tier1_critical_ad_leak": {
+          "count": 67,
+          "pct": 17.87,
+          "ci95_pct": [
+            14.32,
+            22.06
+          ],
+          "definition": "Hard landing failure (4xx/5xx/SSL/DNS/timeout/password lock/soft-404) OR homepage noindex OR >=50% of top-5 products completely OOS OR empty catalog"
+        },
+        "tier2_actionable_revenue_leak": {
+          "count": 129,
+          "pct": 34.4,
+          "ci95_pct": [
+            29.77,
+            39.34
+          ],
+          "definition": "Tier 1 OR >=1 top-5 product completely OOS OR verified pixel conflict/duplicate/overlap/broken config OR broken JSON-LD OR cross-domain canonical mismatch"
+        },
+        "tier3_any_technical_hygiene_gap": {
+          "count": 214,
+          "pct": 57.07,
+          "ci95_pct": [
+            52.01,
+            61.98
+          ],
+          "definition": "Tier 2 OR <head> bloat >128KB OR Shopify variant-level OOS OR missing canonical OR previously-indexed ad pixels completely absent (no GTM)"
+        }
+      }
+    },
+    "woocommerce_mid_market": {
+      "counts": {
+        "total_sampled": 600,
+        "waf_protected": 38,
+        "waf_protected_pct": 6.33,
+        "evaluable_non_waf": 562,
+        "live_200_ok": 479,
+        "live_200_ok_pct_of_evaluable": 85.23,
+        "live_200_ok_pct_of_total": 79.83,
+        "head_complete_within_128kb": 404,
+        "head_bloat_over_128kb": 75,
+        "head_bloat_over_128kb_pct_of_live": 15.66,
+        "median_ttfb_read_ms": 2562,
+        "p90_ttfb_read_ms": 5430
+      },
+      "availability": {
+        "denominator": 562,
+        "total_hard_failures": 83,
+        "hard_failure_rate_pct": 14.77,
+        "hard_failure_ci95_pct": [
+          12.07,
+          17.94
+        ],
+        "hard_failure_pct_of_all_sampled": 13.83,
+        "breakdown": {
+          "http_4xx_error": {
+            "count": 0,
+            "pct_of_evaluable": 0.0
+          },
+          "http_5xx_error": {
+            "count": 14,
+            "pct_of_evaluable": 2.49
+          },
+          "store_password_or_unavailable": {
+            "count": 0,
+            "pct_of_evaluable": 0.0
+          },
+          "soft_error_on_200": {
+            "count": 0,
+            "pct_of_evaluable": 0.0
+          },
+          "ssl_tls_error": {
+            "count": 45,
+            "pct_of_evaluable": 8.01
+          },
+          "dns_or_connect_error": {
+            "count": 5,
+            "pct_of_evaluable": 0.89
+          },
+          "timeout_error": {
+            "count": 19,
+            "pct_of_evaluable": 3.38
+          }
+        }
+      },
+      "inventory": {
+        "catalog_api_status": {
+          "parsed_with_products": 312,
+          "disabled_or_404": 111,
+          "empty_catalog": 22,
+          "disabled_or_non_json": 8,
+          "truncated_over_128kb": 11,
+          "error_or_timeout": 7,
+          "waf_blocked": 8
+        },
+        "denominator_parsed_stores": 312,
+        "empty_catalog_count": 22,
+        "empty_catalog_pct_of_live": 4.59,
+        "any_top5_product_oos": {
+          "count": 60,
+          "pct": 19.23,
+          "ci95_pct": [
+            15.24,
+            23.97
+          ]
+        },
+        "ge_50pct_top5_oos": {
+          "count": 20,
+          "pct": 6.41
+        },
+        "all_top5_oos": {
+          "count": 8,
+          "pct": 2.56
+        },
+        "zero_price_anomaly": {
+          "count": 51,
+          "pct": 16.35
+        },
+        "shopify_variant_oos": {
+          "denominator_shopify_parsed": 0,
+          "any_variant_oos_count": 0,
+          "any_variant_oos_pct": 0.0,
+          "ge_30pct_variants_oos_count": 0,
+          "ge_30pct_variants_oos_pct": 0.0,
+          "total_variants_checked": 0,
+          "total_variants_oos": 0,
+          "aggregate_variant_oos_pct": 0.0
+        },
+        "aggregate_product_level": {
+          "total_products_checked": 1447,
+          "total_products_completely_oos": 106,
+          "aggregate_product_oos_pct": 7.33
+        }
+      },
+      "seo": {
+        "denominator_head_complete": 404,
+        "denominator_live_200": 479,
+        "noindex_on_homepage": {
+          "count": 5,
+          "pct_of_head_complete": 1.24
+        },
+        "missing_canonical": {
+          "count": 20,
+          "pct_of_head_complete": 4.95
+        },
+        "canonical_host_mismatch": {
+          "count": 2,
+          "pct_of_head_complete": 0.5
+        },
+        "missing_meta_title": {
+          "count": 3,
+          "pct_of_head_complete": 0.74
+        },
+        "missing_meta_description": {
+          "count": 100,
+          "pct_of_head_complete": 24.75
+        },
+        "missing_og_tags": {
+          "count": 58,
+          "pct_of_head_complete": 14.36
+        },
+        "no_jsonld_in_first_128kb": {
+          "count_live": 99,
+          "pct_of_live": 20.67,
+          "count_head_complete": 80,
+          "pct_of_head_complete": 19.8
+        },
+        "broken_jsonld_syntax": {
+          "count": 1,
+          "denominator_closed_jsonld_stores": 378,
+          "pct_of_jsonld_stores": 0.26,
+          "pct_of_live": 0.21
+        },
+        "jsonld_missing_commerce_type": {
+          "count": 5,
+          "pct_of_jsonld_stores": 1.32
+        },
+        "incomplete_product_schema": {
+          "count": 2,
+          "denominator_product_schema_stores": 2,
+          "pct_of_product_schema_stores": 100.0
+        }
+      },
+      "pixels": {
+        "denominator_head_complete": 404,
+        "live_ad_pixel_confirmed": {
+          "count": 291,
+          "pct": 72.03
+        },
+        "pixel_absent_no_gtm": {
+          "count": 65,
+          "pct": 16.09,
+          "ci95_pct": [
+            12.83,
+            19.99
+          ]
+        },
+        "pixel_absent_but_gtm_present": {
+          "count": 48,
+          "pct": 11.88
+        },
+        "any_pixel_config_conflict": {
+          "count": 48,
+          "pct": 11.88,
+          "ci95_pct": [
+            9.08,
+            15.4
+          ]
+        },
+        "duplicate_pixel_ids_any": {
+          "count": 44,
+          "pct": 10.89,
+          "breakdown": {
+            "meta_ge_2_ids": 17,
+            "ga4_ge_2_ids": 9,
+            "gtm_ge_2_ids": 20,
+            "tiktok_ge_2_ids": 0,
+            "gads_ge_2_ids": 3
+          }
+        },
+        "repeated_same_pixel_init": {
+          "count": 3,
+          "pct": 0.74
+        },
+        "shopify_legacy_sandbox_overlap": {
+          "denominator_shopify_head_complete": 0,
+          "sandbox_detected_count": 0,
+          "sandbox_detected_pct": 0.0,
+          "overlap_count": 0,
+          "overlap_pct": 0.0
+        },
+        "pixel_script_or_config_broken": {
+          "count": 2,
+          "pct": 0.5
+        },
+        "top_live_pixels_detected": [
+          {
+            "name": "Meta Pixel",
+            "count": 256,
+            "pct_of_head_complete": 63.37
+          },
+          {
+            "name": "Google Tag Manager",
+            "count": 171,
+            "pct_of_head_complete": 42.33
+          },
+          {
+            "name": "Google Analytics 4",
+            "count": 150,
+            "pct_of_head_complete": 37.13
+          },
+          {
+            "name": "Google Ads",
+            "count": 70,
+            "pct_of_head_complete": 17.33
+          },
+          {
+            "name": "Microsoft Clarity",
+            "count": 16,
+            "pct_of_head_complete": 3.96
+          },
+          {
+            "name": "Hotjar",
+            "count": 11,
+            "pct_of_head_complete": 2.72
+          },
+          {
+            "name": "TikTok Pixel",
+            "count": 7,
+            "pct_of_head_complete": 1.73
+          },
+          {
+            "name": "Bing Ads",
+            "count": 5,
+            "pct_of_head_complete": 1.24
+          },
+          {
+            "name": "Pinterest Tag",
+            "count": 4,
+            "pct_of_head_complete": 0.99
+          },
+          {
+            "name": "LinkedIn Insight",
+            "count": 3,
+            "pct_of_head_complete": 0.74
+          },
+          {
+            "name": "Klaviyo Onsite",
+            "count": 3,
+            "pct_of_head_complete": 0.74
+          },
+          {
+            "name": "Reddit Pixel",
+            "count": 1,
+            "pct_of_head_complete": 0.25
+          }
+        ]
+      },
+      "risk_pyramid": {
+        "denominator_evaluable_non_waf": 562,
+        "tier1_critical_ad_leak": {
+          "count": 128,
+          "pct": 22.78,
+          "ci95_pct": [
+            19.5,
+            26.42
+          ],
+          "definition": "Hard landing failure (4xx/5xx/SSL/DNS/timeout/password lock/soft-404) OR homepage noindex OR >=50% of top-5 products completely OOS OR empty catalog"
+        },
+        "tier2_actionable_revenue_leak": {
+          "count": 210,
+          "pct": 37.37,
+          "ci95_pct": [
+            33.47,
+            41.44
+          ],
+          "definition": "Tier 1 OR >=1 top-5 product completely OOS OR verified pixel conflict/duplicate/overlap/broken config OR broken JSON-LD OR cross-domain canonical mismatch"
+        },
+        "tier3_any_technical_hygiene_gap": {
+          "count": 338,
+          "pct": 60.14,
+          "ci95_pct": [
+            56.04,
+            64.11
+          ],
+          "definition": "Tier 2 OR <head> bloat >128KB OR Shopify variant-level OOS OR missing canonical OR previously-indexed ad pixels completely absent (no GTM)"
+        }
+      }
+    },
+    "shopify_edge_cohort": {
+      "counts": {
+        "total_sampled": 2000,
+        "waf_protected": 1760,
+        "waf_protected_pct": 88.0,
+        "evaluable_non_waf": 240,
+        "live_200_ok": 183,
+        "live_200_ok_pct_of_evaluable": 76.25,
+        "live_200_ok_pct_of_total": 9.15,
+        "head_complete_within_128kb": 154,
+        "head_bloat_over_128kb": 29,
+        "head_bloat_over_128kb_pct_of_live": 15.85,
+        "median_ttfb_read_ms": 2638,
+        "p90_ttfb_read_ms": 4420
+      },
+      "availability": {
+        "denominator": 240,
+        "total_hard_failures": 57,
+        "hard_failure_rate_pct": 23.75,
+        "hard_failure_ci95_pct": [
+          18.81,
+          29.52
+        ],
+        "hard_failure_pct_of_all_sampled": 2.85,
+        "breakdown": {
+          "http_4xx_error": {
+            "count": 0,
+            "pct_of_evaluable": 0.0
+          },
+          "http_5xx_error": {
+            "count": 5,
+            "pct_of_evaluable": 2.08
+          },
+          "store_password_or_unavailable": {
+            "count": 0,
+            "pct_of_evaluable": 0.0
+          },
+          "soft_error_on_200": {
+            "count": 0,
+            "pct_of_evaluable": 0.0
+          },
+          "ssl_tls_error": {
+            "count": 13,
+            "pct_of_evaluable": 5.42
+          },
+          "dns_or_connect_error": {
+            "count": 11,
+            "pct_of_evaluable": 4.58
+          },
+          "timeout_error": {
+            "count": 28,
+            "pct_of_evaluable": 11.67
+          }
+        }
+      },
+      "risk_pyramid": {
+        "denominator_evaluable_non_waf": 240,
+        "tier1_critical_ad_leak": {
+          "count": 59,
+          "pct": 24.58,
+          "ci95_pct": [
+            19.56,
+            30.4
+          ],
+          "definition": "Hard landing failure (4xx/5xx/SSL/DNS/timeout/password lock/soft-404) OR homepage noindex OR >=50% of top-5 products completely OOS OR empty catalog"
+        },
+        "tier2_actionable_revenue_leak": {
+          "count": 76,
+          "pct": 31.67,
+          "ci95_pct": [
+            26.11,
+            37.8
+          ],
+          "definition": "Tier 1 OR >=1 top-5 product completely OOS OR verified pixel conflict/duplicate/overlap/broken config OR broken JSON-LD OR cross-domain canonical mismatch"
+        },
+        "tier3_any_technical_hygiene_gap": {
+          "count": 159,
+          "pct": 66.25,
+          "ci95_pct": [
+            60.05,
+            71.93
+          ],
+          "definition": "Tier 2 OR <head> bloat >128KB OR Shopify variant-level OOS OR missing canonical OR previously-indexed ad pixels completely absent (no GTM)"
+        }
+      }
+    }
+  },
+  "gmcguard": {
+    "id": "gmc-misrepresentation-audit",
+    "title": "Google Merchant Center Misrepresentation Risk Audit Across 250 Live E-Commerce Stores",
+    "short_title": "250-Store GMC Misrepresentation Audit",
+    "date": "2027-01-01",
+    "methodology": {
+      "random_seed": 20270301,
+      "sample_size_n": 250,
+      "sampling_pool": "stores_index.jsonl.gz (custom domains in US/GB/AU/CA, excluding myshopify/wordpress subdomains)",
+      "pool_eligible_counts": {
+        "shopify": 12025,
+        "woocommerce": 6392
+      },
+      "strata_quotas": {
+        "woocommerce": 150,
+        "shopify": 100
+      },
+      "sampled_country_distribution": {
+        "US": 155,
+        "GB": 64,
+        "AU": 18,
+        "CA": 13
+      },
+      "max_concurrency": 10,
+      "timeout_sec": 8.0,
+      "max_response_bytes": 262144,
+      "total_http_requests": 1389,
+      "elapsed_sec": 423.69,
+      "waf_policy": "HTTP 403/429 and Cloudflare/CAPTCHA challenges immediately counted as waf_blocked with zero bypass",
+      "peak_rss_mb": 91.62
+    },
+    "overall": {
+      "counts": {
+        "total_sampled": 250,
+        "waf_blocked": 6,
+        "evaluable_non_waf": 244,
+        "hard_unreachable": 39,
+        "non_live_storefront": 0,
+        "live_storefront": 205,
+        "all3_policies_non_waf": 203,
+        "refund_policy_readable": 102,
+        "product_page_fetched_200": 83,
+        "product_page_untruncated": 59
+      },
+      "reachability_rates": {
+        "waf_blocked_of_sampled": {
+          "count": 6,
+          "denominator": 250,
+          "pct": 2.4,
+          "ci95_low_pct": 1.1,
+          "ci95_high_pct": 5.14
+        },
+        "live_of_evaluable": {
+          "count": 205,
+          "denominator": 244,
+          "pct": 84.02,
+          "ci95_low_pct": 78.9,
+          "ci95_high_pct": 88.08
+        },
+        "hard_unreachable_of_evaluable": {
+          "count": 39,
+          "denominator": 244,
+          "pct": 15.98,
+          "ci95_low_pct": 11.92,
+          "ci95_high_pct": 21.1
+        },
+        "hard_error_breakdown": {
+          "ssl_tls_error": 32,
+          "http_404": 3,
+          "timeout_error": 2,
+          "http_5xx": 2
+        }
+      },
+      "policy_reachability": {
+        "by_policy": {
+          "refund": {
+            "evaluable_stores": 204,
+            "reachable_200": {
+              "count": 102,
+              "denominator": 204,
+              "pct": 50.0,
+              "ci95_low_pct": 43.2,
+              "ci95_high_pct": 56.8
+            },
+            "missing_or_unreachable": {
+              "count": 102,
+              "denominator": 204,
+              "pct": 50.0,
+              "ci95_low_pct": 43.2,
+              "ci95_high_pct": 56.8
+            },
+            "explicit_404": {
+              "count": 95,
+              "denominator": 204,
+              "pct": 46.57,
+              "ci95_low_pct": 39.85,
+              "ci95_high_pct": 53.41
+            },
+            "discovered_on_homepage": {
+              "count": 45,
+              "denominator": 204,
+              "pct": 22.06,
+              "ci95_low_pct": 16.91,
+              "ci95_high_pct": 28.24
+            },
+            "homepage_link_broken": {
+              "count": 0,
+              "denominator": 45,
+              "pct": 0.0,
+              "ci95_low_pct": 0.0,
+              "ci95_high_pct": 7.87
+            }
+          },
+          "shipping": {
+            "evaluable_stores": 204,
+            "reachable_200": {
+              "count": 86,
+              "denominator": 204,
+              "pct": 42.16,
+              "ci95_low_pct": 35.59,
+              "ci95_high_pct": 49.02
+            },
+            "missing_or_unreachable": {
+              "count": 118,
+              "denominator": 204,
+              "pct": 57.84,
+              "ci95_low_pct": 50.98,
+              "ci95_high_pct": 64.41
+            },
+            "explicit_404": {
+              "count": 112,
+              "denominator": 204,
+              "pct": 54.9,
+              "ci95_low_pct": 48.05,
+              "ci95_high_pct": 61.58
+            },
+            "discovered_on_homepage": {
+              "count": 34,
+              "denominator": 204,
+              "pct": 16.67,
+              "ci95_low_pct": 12.18,
+              "ci95_high_pct": 22.39
+            },
+            "homepage_link_broken": {
+              "count": 0,
+              "denominator": 34,
+              "pct": 0.0,
+              "ci95_low_pct": 0.0,
+              "ci95_high_pct": 10.15
+            }
+          },
+          "contact": {
+            "evaluable_stores": 204,
+            "reachable_200": {
+              "count": 178,
+              "denominator": 204,
+              "pct": 87.25,
+              "ci95_low_pct": 81.98,
+              "ci95_high_pct": 91.15
+            },
+            "missing_or_unreachable": {
+              "count": 26,
+              "denominator": 204,
+              "pct": 12.75,
+              "ci95_low_pct": 8.85,
+              "ci95_high_pct": 18.02
+            },
+            "explicit_404": {
+              "count": 22,
+              "denominator": 204,
+              "pct": 10.78,
+              "ci95_low_pct": 7.23,
+              "ci95_high_pct": 15.79
+            },
+            "discovered_on_homepage": {
+              "count": 126,
+              "denominator": 204,
+              "pct": 61.76,
+              "ci95_low_pct": 54.94,
+              "ci95_high_pct": 68.16
+            },
+            "homepage_link_broken": {
+              "count": 2,
+              "denominator": 126,
+              "pct": 1.59,
+              "ci95_low_pct": 0.44,
+              "ci95_high_pct": 5.6
+            }
+          }
+        },
+        "any_core_policy_missing_or_unreachable": {
+          "count": 131,
+          "denominator": 203,
+          "pct": 64.53,
+          "ci95_low_pct": 57.74,
+          "ci95_high_pct": 70.79
+        },
+        "any_core_policy_explicit_404": {
+          "count": 125,
+          "denominator": 203,
+          "pct": 61.58,
+          "ci95_low_pct": 54.73,
+          "ci95_high_pct": 67.99
+        },
+        "any_homepage_policy_link_broken": {
+          "count": 2,
+          "denominator": 203,
+          "pct": 0.99,
+          "ci95_low_pct": 0.27,
+          "ci95_high_pct": 3.52
+        }
+      },
+      "refund_policy_content": {
+        "missing_return_window": {
+          "count": 40,
+          "denominator": 102,
+          "pct": 39.22,
+          "ci95_low_pct": 30.3,
+          "ci95_high_pct": 48.92
+        },
+        "missing_return_shipping_cost_owner": {
+          "count": 54,
+          "denominator": 102,
+          "pct": 52.94,
+          "ci95_low_pct": 43.32,
+          "ci95_high_pct": 62.34
+        },
+        "missing_window_or_shipping_owner": {
+          "count": 55,
+          "denominator": 102,
+          "pct": 53.92,
+          "ci95_low_pct": 44.28,
+          "ci95_high_pct": 63.28
+        },
+        "missing_refund_processing_time": {
+          "count": 59,
+          "denominator": 102,
+          "pct": 57.84,
+          "ci95_low_pct": 48.15,
+          "ci95_high_pct": 66.97
+        },
+        "explicit_no_returns_policy": {
+          "count": 26,
+          "denominator": 102,
+          "pct": 25.49,
+          "ci95_low_pct": 18.03,
+          "ci95_high_pct": 34.73
+        },
+        "refund_unreachable_or_missing_core_clauses_of_live": {
+          "count": 157,
+          "denominator": 204,
+          "pct": 76.96,
+          "ci95_low_pct": 70.72,
+          "ci95_high_pct": 82.21
+        }
+      },
+      "contact_transparency": {
+        "missing_physical_address": {
+          "count": 96,
+          "denominator": 205,
+          "pct": 46.83,
+          "ci95_low_pct": 40.12,
+          "ci95_high_pct": 53.66
+        },
+        "missing_phone_number": {
+          "count": 100,
+          "denominator": 205,
+          "pct": 48.78,
+          "ci95_low_pct": 42.02,
+          "ci95_high_pct": 55.58
+        },
+        "missing_address_or_phone": {
+          "count": 119,
+          "denominator": 205,
+          "pct": 58.05,
+          "ci95_low_pct": 51.21,
+          "ci95_high_pct": 64.6
+        },
+        "untruncated_home_missing_address_or_phone": {
+          "count": 57,
+          "denominator": 100,
+          "pct": 57.0,
+          "ci95_low_pct": 47.22,
+          "ci95_high_pct": 66.27
+        },
+        "homepage_truncated_over_256kb": {
+          "count": 105,
+          "denominator": 205,
+          "pct": 51.22,
+          "ci95_low_pct": 44.42,
+          "ci95_high_pct": 57.98
+        },
+        "missing_both_address_and_phone": {
+          "count": 77,
+          "denominator": 205,
+          "pct": 37.56,
+          "ci95_low_pct": 31.22,
+          "ci95_high_pct": 44.36
+        },
+        "fewer_than_two_contact_channels": {
+          "count": 94,
+          "denominator": 205,
+          "pct": 45.85,
+          "ci95_low_pct": 39.17,
+          "ci95_high_pct": 52.69
+        },
+        "free_webmail_only_among_email_stores": {
+          "count": 5,
+          "denominator": 104,
+          "pct": 4.81,
+          "ci95_low_pct": 2.07,
+          "ci95_high_pct": 10.76
+        }
+      },
+      "product_jsonld_schema": {
+        "missing_product_jsonld": {
+          "count": 23,
+          "denominator": 83,
+          "pct": 27.71,
+          "ci95_low_pct": 19.23,
+          "ci95_high_pct": 38.16
+        },
+        "offer_price_stock_currency_anomaly_among_product_schema": {
+          "count": 1,
+          "denominator": 60,
+          "pct": 1.67,
+          "ci95_low_pct": 0.29,
+          "ci95_high_pct": 8.86
+        },
+        "missing_or_anomalous_product_offer_jsonld": {
+          "count": 24,
+          "denominator": 83,
+          "pct": 28.92,
+          "ci95_low_pct": 20.27,
+          "ci95_high_pct": 39.43
+        },
+        "untruncated_missing_or_anomalous_product_offer_jsonld": {
+          "count": 12,
+          "denominator": 59,
+          "pct": 20.34,
+          "ci95_low_pct": 12.04,
+          "ci95_high_pct": 32.27
+        },
+        "truncated_over_256kb_rate": {
+          "count": 24,
+          "denominator": 83,
+          "pct": 28.92,
+          "ci95_low_pct": 20.27,
+          "ci95_high_pct": 39.43
+        },
+        "offer_field_gaps_among_product_schema": {
+          "missing_valid_price": {
+            "count": 1,
+            "denominator": 60,
+            "pct": 1.67,
+            "ci95_low_pct": 0.29,
+            "ci95_high_pct": 8.86
+          },
+          "missing_valid_currency": {
+            "count": 1,
+            "denominator": 60,
+            "pct": 1.67,
+            "ci95_low_pct": 0.29,
+            "ci95_high_pct": 8.86
+          },
+          "missing_valid_availability": {
+            "count": 1,
+            "denominator": 60,
+            "pct": 1.67,
+            "ci95_low_pct": 0.29,
+            "ci95_high_pct": 8.86
+          },
+          "missing_merchant_return_policy_schema": {
+            "count": 59,
+            "denominator": 60,
+            "pct": 98.33,
+            "ci95_low_pct": 91.14,
+            "ci95_high_pct": 99.71
+          },
+          "missing_shipping_details_schema": {
+            "count": 49,
+            "denominator": 60,
+            "pct": 81.67,
+            "ci95_low_pct": 70.08,
+            "ci95_high_pct": 89.44
+          }
+        }
+      },
+      "composite_gmc_risk": {
+        "any_major_misrepresentation_risk": {
+          "count": 192,
+          "denominator": 205,
+          "pct": 93.66,
+          "ci95_low_pct": 89.45,
+          "ci95_high_pct": 96.26
+        },
+        "two_or_more_major_risks": {
+          "count": 116,
+          "denominator": 205,
+          "pct": 56.59,
+          "ci95_low_pct": 49.74,
+          "ci95_high_pct": 63.19
+        }
+      },
+      "homepage_latency_ms": {
+        "n": 205,
+        "mean": 2677.29,
+        "median": 2489.0,
+        "p90": 4508.0,
+        "max": 6901
+      }
+    },
+    "by_platform": {
+      "woocommerce": {
+        "counts": {
+          "total_sampled": 150,
+          "waf_blocked": 4,
+          "evaluable_non_waf": 146,
+          "hard_unreachable": 32,
+          "non_live_storefront": 0,
+          "live_storefront": 114,
+          "all3_policies_non_waf": 112,
+          "refund_policy_readable": 24,
+          "product_page_fetched_200": 82,
+          "product_page_untruncated": 59
+        },
+        "reachability_rates": {
+          "waf_blocked_of_sampled": {
+            "count": 4,
+            "denominator": 150,
+            "pct": 2.67,
+            "ci95_low_pct": 1.04,
+            "ci95_high_pct": 6.66
+          },
+          "live_of_evaluable": {
+            "count": 114,
+            "denominator": 146,
+            "pct": 78.08,
+            "ci95_low_pct": 70.7,
+            "ci95_high_pct": 84.03
+          },
+          "hard_unreachable_of_evaluable": {
+            "count": 32,
+            "denominator": 146,
+            "pct": 21.92,
+            "ci95_low_pct": 15.97,
+            "ci95_high_pct": 29.3
+          },
+          "hard_error_breakdown": {
+            "timeout_error": 2,
+            "ssl_tls_error": 27,
+            "http_5xx": 2,
+            "http_404": 1
+          }
+        },
+        "policy_reachability": {
+          "by_policy": {
+            "refund": {
+              "evaluable_stores": 113,
+              "reachable_200": {
+                "count": 24,
+                "denominator": 113,
+                "pct": 21.24,
+                "ci95_low_pct": 14.71,
+                "ci95_high_pct": 29.66
+              },
+              "missing_or_unreachable": {
+                "count": 89,
+                "denominator": 113,
+                "pct": 78.76,
+                "ci95_low_pct": 70.34,
+                "ci95_high_pct": 85.29
+              },
+              "explicit_404": {
+                "count": 84,
+                "denominator": 113,
+                "pct": 74.34,
+                "ci95_low_pct": 65.58,
+                "ci95_high_pct": 81.5
+              },
+              "discovered_on_homepage": {
+                "count": 21,
+                "denominator": 113,
+                "pct": 18.58,
+                "ci95_low_pct": 12.49,
+                "ci95_high_pct": 26.75
+              },
+              "homepage_link_broken": {
+                "count": 0,
+                "denominator": 21,
+                "pct": 0.0,
+                "ci95_low_pct": 0.0,
+                "ci95_high_pct": 15.46
+              }
+            },
+            "shipping": {
+              "evaluable_stores": 113,
+              "reachable_200": {
+                "count": 15,
+                "denominator": 113,
+                "pct": 13.27,
+                "ci95_low_pct": 8.21,
+                "ci95_high_pct": 20.75
+              },
+              "missing_or_unreachable": {
+                "count": 98,
+                "denominator": 113,
+                "pct": 86.73,
+                "ci95_low_pct": 79.25,
+                "ci95_high_pct": 91.79
+              },
+              "explicit_404": {
+                "count": 93,
+                "denominator": 113,
+                "pct": 82.3,
+                "ci95_low_pct": 74.24,
+                "ci95_high_pct": 88.24
+              },
+              "discovered_on_homepage": {
+                "count": 10,
+                "denominator": 113,
+                "pct": 8.85,
+                "ci95_low_pct": 4.88,
+                "ci95_high_pct": 15.53
+              },
+              "homepage_link_broken": {
+                "count": 0,
+                "denominator": 10,
+                "pct": 0.0,
+                "ci95_low_pct": 0.0,
+                "ci95_high_pct": 27.75
+              }
+            },
+            "contact": {
+              "evaluable_stores": 113,
+              "reachable_200": {
+                "count": 98,
+                "denominator": 113,
+                "pct": 86.73,
+                "ci95_low_pct": 79.25,
+                "ci95_high_pct": 91.79
+              },
+              "missing_or_unreachable": {
+                "count": 15,
+                "denominator": 113,
+                "pct": 13.27,
+                "ci95_low_pct": 8.21,
+                "ci95_high_pct": 20.75
+              },
+              "explicit_404": {
+                "count": 12,
+                "denominator": 113,
+                "pct": 10.62,
+                "ci95_low_pct": 6.18,
+                "ci95_high_pct": 17.65
+              },
+              "discovered_on_homepage": {
+                "count": 84,
+                "denominator": 113,
+                "pct": 74.34,
+                "ci95_low_pct": 65.58,
+                "ci95_high_pct": 81.5
+              },
+              "homepage_link_broken": {
+                "count": 2,
+                "denominator": 84,
+                "pct": 2.38,
+                "ci95_low_pct": 0.66,
+                "ci95_high_pct": 8.27
+              }
+            }
+          },
+          "any_core_policy_missing_or_unreachable": {
+            "count": 104,
+            "denominator": 112,
+            "pct": 92.86,
+            "ci95_low_pct": 86.54,
+            "ci95_high_pct": 96.34
+          },
+          "any_core_policy_explicit_404": {
+            "count": 99,
+            "denominator": 112,
+            "pct": 88.39,
+            "ci95_low_pct": 81.15,
+            "ci95_high_pct": 93.09
+          },
+          "any_homepage_policy_link_broken": {
+            "count": 2,
+            "denominator": 112,
+            "pct": 1.79,
+            "ci95_low_pct": 0.49,
+            "ci95_high_pct": 6.28
+          }
+        },
+        "refund_policy_content": {
+          "missing_return_window": {
+            "count": 8,
+            "denominator": 24,
+            "pct": 33.33,
+            "ci95_low_pct": 17.97,
+            "ci95_high_pct": 53.29
+          },
+          "missing_return_shipping_cost_owner": {
+            "count": 14,
+            "denominator": 24,
+            "pct": 58.33,
+            "ci95_low_pct": 38.83,
+            "ci95_high_pct": 75.53
+          },
+          "missing_window_or_shipping_owner": {
+            "count": 14,
+            "denominator": 24,
+            "pct": 58.33,
+            "ci95_low_pct": 38.83,
+            "ci95_high_pct": 75.53
+          },
+          "missing_refund_processing_time": {
+            "count": 15,
+            "denominator": 24,
+            "pct": 62.5,
+            "ci95_low_pct": 42.71,
+            "ci95_high_pct": 78.84
+          },
+          "explicit_no_returns_policy": {
+            "count": 5,
+            "denominator": 24,
+            "pct": 20.83,
+            "ci95_low_pct": 9.24,
+            "ci95_high_pct": 40.47
+          },
+          "refund_unreachable_or_missing_core_clauses_of_live": {
+            "count": 103,
+            "denominator": 113,
+            "pct": 91.15,
+            "ci95_low_pct": 84.47,
+            "ci95_high_pct": 95.12
+          }
+        },
+        "contact_transparency": {
+          "missing_physical_address": {
+            "count": 50,
+            "denominator": 114,
+            "pct": 43.86,
+            "ci95_low_pct": 35.1,
+            "ci95_high_pct": 53.02
+          },
+          "missing_phone_number": {
+            "count": 45,
+            "denominator": 114,
+            "pct": 39.47,
+            "ci95_low_pct": 30.98,
+            "ci95_high_pct": 48.65
+          },
+          "missing_address_or_phone": {
+            "count": 58,
+            "denominator": 114,
+            "pct": 50.88,
+            "ci95_low_pct": 41.82,
+            "ci95_high_pct": 59.87
+          },
+          "untruncated_home_missing_address_or_phone": {
+            "count": 43,
+            "denominator": 77,
+            "pct": 55.84,
+            "ci95_low_pct": 44.74,
+            "ci95_high_pct": 66.39
+          },
+          "homepage_truncated_over_256kb": {
+            "count": 37,
+            "denominator": 114,
+            "pct": 32.46,
+            "ci95_low_pct": 24.56,
+            "ci95_high_pct": 41.5
+          },
+          "missing_both_address_and_phone": {
+            "count": 37,
+            "denominator": 114,
+            "pct": 32.46,
+            "ci95_low_pct": 24.56,
+            "ci95_high_pct": 41.5
+          },
+          "fewer_than_two_contact_channels": {
+            "count": 48,
+            "denominator": 114,
+            "pct": 42.11,
+            "ci95_low_pct": 33.44,
+            "ci95_high_pct": 51.28
+          },
+          "free_webmail_only_among_email_stores": {
+            "count": 2,
+            "denominator": 63,
+            "pct": 3.17,
+            "ci95_low_pct": 0.87,
+            "ci95_high_pct": 10.86
+          }
+        },
+        "product_jsonld_schema": {
+          "missing_product_jsonld": {
+            "count": 23,
+            "denominator": 82,
+            "pct": 28.05,
+            "ci95_low_pct": 19.48,
+            "ci95_high_pct": 38.59
+          },
+          "offer_price_stock_currency_anomaly_among_product_schema": {
+            "count": 1,
+            "denominator": 59,
+            "pct": 1.69,
+            "ci95_low_pct": 0.3,
+            "ci95_high_pct": 9.0
+          },
+          "missing_or_anomalous_product_offer_jsonld": {
+            "count": 24,
+            "denominator": 82,
+            "pct": 29.27,
+            "ci95_low_pct": 20.53,
+            "ci95_high_pct": 39.87
+          },
+          "untruncated_missing_or_anomalous_product_offer_jsonld": {
+            "count": 12,
+            "denominator": 59,
+            "pct": 20.34,
+            "ci95_low_pct": 12.04,
+            "ci95_high_pct": 32.27
+          },
+          "truncated_over_256kb_rate": {
+            "count": 23,
+            "denominator": 82,
+            "pct": 28.05,
+            "ci95_low_pct": 19.48,
+            "ci95_high_pct": 38.59
+          },
+          "offer_field_gaps_among_product_schema": {
+            "missing_valid_price": {
+              "count": 1,
+              "denominator": 59,
+              "pct": 1.69,
+              "ci95_low_pct": 0.3,
+              "ci95_high_pct": 9.0
+            },
+            "missing_valid_currency": {
+              "count": 1,
+              "denominator": 59,
+              "pct": 1.69,
+              "ci95_low_pct": 0.3,
+              "ci95_high_pct": 9.0
+            },
+            "missing_valid_availability": {
+              "count": 1,
+              "denominator": 59,
+              "pct": 1.69,
+              "ci95_low_pct": 0.3,
+              "ci95_high_pct": 9.0
+            },
+            "missing_merchant_return_policy_schema": {
+              "count": 58,
+              "denominator": 59,
+              "pct": 98.31,
+              "ci95_low_pct": 91.0,
+              "ci95_high_pct": 99.7
+            },
+            "missing_shipping_details_schema": {
+              "count": 48,
+              "denominator": 59,
+              "pct": 81.36,
+              "ci95_low_pct": 69.62,
+              "ci95_high_pct": 89.26
+            }
+          }
+        },
+        "composite_gmc_risk": {
+          "any_major_misrepresentation_risk": {
+            "count": 112,
+            "denominator": 114,
+            "pct": 98.25,
+            "ci95_low_pct": 93.83,
+            "ci95_high_pct": 99.52
+          },
+          "two_or_more_major_risks": {
+            "count": 71,
+            "denominator": 114,
+            "pct": 62.28,
+            "ci95_low_pct": 53.12,
+            "ci95_high_pct": 70.64
+          }
+        },
+        "homepage_latency_ms": {
+          "n": 114,
+          "mean": 2869.38,
+          "median": 2509.0,
+          "p90": 4971.0,
+          "max": 6901
+        }
+      },
+      "shopify": {
+        "counts": {
+          "total_sampled": 100,
+          "waf_blocked": 2,
+          "evaluable_non_waf": 98,
+          "hard_unreachable": 7,
+          "non_live_storefront": 0,
+          "live_storefront": 91,
+          "all3_policies_non_waf": 91,
+          "refund_policy_readable": 78,
+          "product_page_fetched_200": 1,
+          "product_page_untruncated": 0
+        },
+        "reachability_rates": {
+          "waf_blocked_of_sampled": {
+            "count": 2,
+            "denominator": 100,
+            "pct": 2.0,
+            "ci95_low_pct": 0.55,
+            "ci95_high_pct": 7.0
+          },
+          "live_of_evaluable": {
+            "count": 91,
+            "denominator": 98,
+            "pct": 92.86,
+            "ci95_low_pct": 85.98,
+            "ci95_high_pct": 96.5
+          },
+          "hard_unreachable_of_evaluable": {
+            "count": 7,
+            "denominator": 98,
+            "pct": 7.14,
+            "ci95_low_pct": 3.5,
+            "ci95_high_pct": 14.02
+          },
+          "hard_error_breakdown": {
+            "ssl_tls_error": 5,
+            "http_404": 2
+          }
+        },
+        "policy_reachability": {
+          "by_policy": {
+            "refund": {
+              "evaluable_stores": 91,
+              "reachable_200": {
+                "count": 78,
+                "denominator": 91,
+                "pct": 85.71,
+                "ci95_low_pct": 77.08,
+                "ci95_high_pct": 91.46
+              },
+              "missing_or_unreachable": {
+                "count": 13,
+                "denominator": 91,
+                "pct": 14.29,
+                "ci95_low_pct": 8.54,
+                "ci95_high_pct": 22.92
+              },
+              "explicit_404": {
+                "count": 11,
+                "denominator": 91,
+                "pct": 12.09,
+                "ci95_low_pct": 6.89,
+                "ci95_high_pct": 20.36
+              },
+              "discovered_on_homepage": {
+                "count": 24,
+                "denominator": 91,
+                "pct": 26.37,
+                "ci95_low_pct": 18.41,
+                "ci95_high_pct": 36.25
+              },
+              "homepage_link_broken": {
+                "count": 0,
+                "denominator": 24,
+                "pct": 0.0,
+                "ci95_low_pct": 0.0,
+                "ci95_high_pct": 13.8
+              }
+            },
+            "shipping": {
+              "evaluable_stores": 91,
+              "reachable_200": {
+                "count": 71,
+                "denominator": 91,
+                "pct": 78.02,
+                "ci95_low_pct": 68.48,
+                "ci95_high_pct": 85.3
+              },
+              "missing_or_unreachable": {
+                "count": 20,
+                "denominator": 91,
+                "pct": 21.98,
+                "ci95_low_pct": 14.7,
+                "ci95_high_pct": 31.52
+              },
+              "explicit_404": {
+                "count": 19,
+                "denominator": 91,
+                "pct": 20.88,
+                "ci95_low_pct": 13.79,
+                "ci95_high_pct": 30.32
+              },
+              "discovered_on_homepage": {
+                "count": 24,
+                "denominator": 91,
+                "pct": 26.37,
+                "ci95_low_pct": 18.41,
+                "ci95_high_pct": 36.25
+              },
+              "homepage_link_broken": {
+                "count": 0,
+                "denominator": 24,
+                "pct": 0.0,
+                "ci95_low_pct": 0.0,
+                "ci95_high_pct": 13.8
+              }
+            },
+            "contact": {
+              "evaluable_stores": 91,
+              "reachable_200": {
+                "count": 80,
+                "denominator": 91,
+                "pct": 87.91,
+                "ci95_low_pct": 79.64,
+                "ci95_high_pct": 93.11
+              },
+              "missing_or_unreachable": {
+                "count": 11,
+                "denominator": 91,
+                "pct": 12.09,
+                "ci95_low_pct": 6.89,
+                "ci95_high_pct": 20.36
+              },
+              "explicit_404": {
+                "count": 10,
+                "denominator": 91,
+                "pct": 10.99,
+                "ci95_low_pct": 6.08,
+                "ci95_high_pct": 19.06
+              },
+              "discovered_on_homepage": {
+                "count": 42,
+                "denominator": 91,
+                "pct": 46.15,
+                "ci95_low_pct": 36.28,
+                "ci95_high_pct": 56.34
+              },
+              "homepage_link_broken": {
+                "count": 0,
+                "denominator": 42,
+                "pct": 0.0,
+                "ci95_low_pct": 0.0,
+                "ci95_high_pct": 8.38
+              }
+            }
+          },
+          "any_core_policy_missing_or_unreachable": {
+            "count": 27,
+            "denominator": 91,
+            "pct": 29.67,
+            "ci95_low_pct": 21.26,
+            "ci95_high_pct": 39.72
+          },
+          "any_core_policy_explicit_404": {
+            "count": 26,
+            "denominator": 91,
+            "pct": 28.57,
+            "ci95_low_pct": 20.31,
+            "ci95_high_pct": 38.57
+          },
+          "any_homepage_policy_link_broken": {
+            "count": 0,
+            "denominator": 91,
+            "pct": 0.0,
+            "ci95_low_pct": 0.0,
+            "ci95_high_pct": 4.05
+          }
+        },
+        "refund_policy_content": {
+          "missing_return_window": {
+            "count": 32,
+            "denominator": 78,
+            "pct": 41.03,
+            "ci95_low_pct": 30.78,
+            "ci95_high_pct": 52.11
+          },
+          "missing_return_shipping_cost_owner": {
+            "count": 40,
+            "denominator": 78,
+            "pct": 51.28,
+            "ci95_low_pct": 40.39,
+            "ci95_high_pct": 62.05
+          },
+          "missing_window_or_shipping_owner": {
+            "count": 41,
+            "denominator": 78,
+            "pct": 52.56,
+            "ci95_low_pct": 41.62,
+            "ci95_high_pct": 63.26
+          },
+          "missing_refund_processing_time": {
+            "count": 44,
+            "denominator": 78,
+            "pct": 56.41,
+            "ci95_low_pct": 45.36,
+            "ci95_high_pct": 66.86
+          },
+          "explicit_no_returns_policy": {
+            "count": 21,
+            "denominator": 78,
+            "pct": 26.92,
+            "ci95_low_pct": 18.34,
+            "ci95_high_pct": 37.68
+          },
+          "refund_unreachable_or_missing_core_clauses_of_live": {
+            "count": 54,
+            "denominator": 91,
+            "pct": 59.34,
+            "ci95_low_pct": 49.07,
+            "ci95_high_pct": 68.86
+          }
+        },
+        "contact_transparency": {
+          "missing_physical_address": {
+            "count": 46,
+            "denominator": 91,
+            "pct": 50.55,
+            "ci95_low_pct": 40.46,
+            "ci95_high_pct": 60.59
+          },
+          "missing_phone_number": {
+            "count": 55,
+            "denominator": 91,
+            "pct": 60.44,
+            "ci95_low_pct": 50.17,
+            "ci95_high_pct": 69.87
+          },
+          "missing_address_or_phone": {
+            "count": 61,
+            "denominator": 91,
+            "pct": 67.03,
+            "ci95_low_pct": 56.86,
+            "ci95_high_pct": 75.83
+          },
+          "untruncated_home_missing_address_or_phone": {
+            "count": 14,
+            "denominator": 23,
+            "pct": 60.87,
+            "ci95_low_pct": 40.79,
+            "ci95_high_pct": 77.84
+          },
+          "homepage_truncated_over_256kb": {
+            "count": 68,
+            "denominator": 91,
+            "pct": 74.73,
+            "ci95_low_pct": 64.92,
+            "ci95_high_pct": 82.53
+          },
+          "missing_both_address_and_phone": {
+            "count": 40,
+            "denominator": 91,
+            "pct": 43.96,
+            "ci95_low_pct": 34.21,
+            "ci95_high_pct": 54.19
+          },
+          "fewer_than_two_contact_channels": {
+            "count": 46,
+            "denominator": 91,
+            "pct": 50.55,
+            "ci95_low_pct": 40.46,
+            "ci95_high_pct": 60.59
+          },
+          "free_webmail_only_among_email_stores": {
+            "count": 3,
+            "denominator": 41,
+            "pct": 7.32,
+            "ci95_low_pct": 2.52,
+            "ci95_high_pct": 19.43
+          }
+        },
+        "product_jsonld_schema": {
+          "missing_product_jsonld": {
+            "count": 0,
+            "denominator": 1,
+            "pct": 0.0,
+            "ci95_low_pct": 0.0,
+            "ci95_high_pct": 79.35
+          },
+          "offer_price_stock_currency_anomaly_among_product_schema": {
+            "count": 0,
+            "denominator": 1,
+            "pct": 0.0,
+            "ci95_low_pct": 0.0,
+            "ci95_high_pct": 79.35
+          },
+          "missing_or_anomalous_product_offer_jsonld": {
+            "count": 0,
+            "denominator": 1,
+            "pct": 0.0,
+            "ci95_low_pct": 0.0,
+            "ci95_high_pct": 79.35
+          },
+          "untruncated_missing_or_anomalous_product_offer_jsonld": {
+            "count": 0,
+            "denominator": 0,
+            "pct": 0.0,
+            "ci95_low_pct": 0.0,
+            "ci95_high_pct": 0.0
+          },
+          "truncated_over_256kb_rate": {
+            "count": 1,
+            "denominator": 1,
+            "pct": 100.0,
+            "ci95_low_pct": 20.65,
+            "ci95_high_pct": 100.0
+          },
+          "offer_field_gaps_among_product_schema": {
+            "missing_valid_price": {
+              "count": 0,
+              "denominator": 1,
+              "pct": 0.0,
+              "ci95_low_pct": 0.0,
+              "ci95_high_pct": 79.35
+            },
+            "missing_valid_currency": {
+              "count": 0,
+              "denominator": 1,
+              "pct": 0.0,
+              "ci95_low_pct": 0.0,
+              "ci95_high_pct": 79.35
+            },
+            "missing_valid_availability": {
+              "count": 0,
+              "denominator": 1,
+              "pct": 0.0,
+              "ci95_low_pct": 0.0,
+              "ci95_high_pct": 79.35
+            },
+            "missing_merchant_return_policy_schema": {
+              "count": 1,
+              "denominator": 1,
+              "pct": 100.0,
+              "ci95_low_pct": 20.65,
+              "ci95_high_pct": 100.0
+            },
+            "missing_shipping_details_schema": {
+              "count": 1,
+              "denominator": 1,
+              "pct": 100.0,
+              "ci95_low_pct": 20.65,
+              "ci95_high_pct": 100.0
+            }
+          }
+        },
+        "composite_gmc_risk": {
+          "any_major_misrepresentation_risk": {
+            "count": 80,
+            "denominator": 91,
+            "pct": 87.91,
+            "ci95_low_pct": 79.64,
+            "ci95_high_pct": 93.11
+          },
+          "two_or_more_major_risks": {
+            "count": 45,
+            "denominator": 91,
+            "pct": 49.45,
+            "ci95_low_pct": 39.41,
+            "ci95_high_pct": 59.54
+          }
+        },
+        "homepage_latency_ms": {
+          "n": 91,
+          "mean": 2436.65,
+          "median": 2154.0,
+          "p90": 3667.0,
+          "max": 4934
+        }
+      }
+    }
+  },
+  "mailshieldcn": {
+    "id": "bec-lookalike-mx-dmarc-audit",
+    "title": "B2B & Cross-Border BEC Exposure: DMARC/SPF & External Lookalike MX Audit (250 Commercial Domains)",
+    "short_title": "250-Domain BEC Lookalike MX & DMARC Audit",
+    "date": "2027-01-01",
+    "methodology": {
+      "random_seed": 20270302,
+      "sample_size_n": 250,
+      "sampling_pools": {
+        "ecommerce_store_eligible": 63981,
+        "b2b_saas_eligible": 1414
+      },
+      "strata_quotas": {
+        "ecommerce_store": 125,
+        "b2b_saas": 125
+      },
+      "doh_endpoint": "https://cloudflare-dns.com/dns-query",
+      "spamhaus_queried": false,
+      "max_concurrency": 10,
+      "total_doh_queries": 3489,
+      "elapsed_sec": 143.59,
+      "lookalike_guardrails": "SLD length >= 5; RFC 7505 Null MX excluded; brand-owned defensive MX excluded; domain-parking/catch-all MX transparently separated from active third-party mail providers",
+      "peak_rss_mb": 52.72
+    },
+    "overall": {
+      "counts": {
+        "total_sampled": 250,
+        "doh_query_error": 0,
+        "nxdomain": 2,
+        "dns_valid_domains": 248,
+        "active_mail_domains_with_mx": 242
+      },
+      "orig_mail_provider_top8": {
+        "Google Workspace": 119,
+        "Microsoft 365": 56,
+        "Custom / ISP / Self-hosted MX": 35,
+        "Proofpoint": 11,
+        "Zoho Mail": 7,
+        "OVH Mail": 2,
+        "Barracuda": 2,
+        "GoDaddy Email": 2
+      },
+      "all_dns_valid": {
+        "denominator": 248,
+        "dmarc": {
+          "no_dmarc": {
+            "count": 30,
+            "denominator": 248,
+            "pct": 12.1,
+            "ci95_low_pct": 8.61,
+            "ci95_high_pct": 16.74
+          },
+          "dmarc_p_none": {
+            "count": 100,
+            "denominator": 248,
+            "pct": 40.32,
+            "ci95_low_pct": 34.41,
+            "ci95_high_pct": 46.53
+          },
+          "dmarc_p_quarantine": {
+            "count": 57,
+            "denominator": 248,
+            "pct": 22.98,
+            "ci95_low_pct": 18.18,
+            "ci95_high_pct": 28.61
+          },
+          "dmarc_p_reject": {
+            "count": 61,
+            "denominator": 248,
+            "pct": 24.6,
+            "ci95_low_pct": 19.65,
+            "ci95_high_pct": 30.32
+          },
+          "missing_or_p_none": {
+            "count": 130,
+            "denominator": 248,
+            "pct": 52.42,
+            "ci95_low_pct": 46.21,
+            "ci95_high_pct": 58.55
+          },
+          "missing_rua_of_all": {
+            "count": 93,
+            "denominator": 248,
+            "pct": 37.5,
+            "ci95_low_pct": 31.71,
+            "ci95_high_pct": 43.67
+          },
+          "missing_rua_among_dmarc_present": {
+            "count": 63,
+            "denominator": 218,
+            "pct": 28.9,
+            "ci95_low_pct": 23.29,
+            "ci95_high_pct": 35.24
+          }
+        },
+        "spf": {
+          "no_spf": {
+            "count": 18,
+            "denominator": 248,
+            "pct": 7.26,
+            "ci95_low_pct": 4.64,
+            "ci95_high_pct": 11.18
+          },
+          "spf_present_count": 230,
+          "exceeds_10_lookups_among_spf": {
+            "count": 10,
+            "denominator": 230,
+            "pct": 4.35,
+            "ci95_low_pct": 2.38,
+            "ci95_high_pct": 7.82
+          },
+          "near_or_over_10_lookups_ge8_among_spf": {
+            "count": 41,
+            "denominator": 230,
+            "pct": 17.83,
+            "ci95_low_pct": 13.42,
+            "ci95_high_pct": 23.29
+          },
+          "exceeds_10_lookups_of_all": {
+            "count": 10,
+            "denominator": 248,
+            "pct": 4.03,
+            "ci95_low_pct": 2.2,
+            "ci95_high_pct": 7.26
+          },
+          "near_or_over_10_lookups_ge8_of_all": {
+            "count": 41,
+            "denominator": 248,
+            "pct": 16.53,
+            "ci95_low_pct": 12.43,
+            "ci95_high_pct": 21.66
+          },
+          "multiple_spf_records_permerror": {
+            "count": 4,
+            "denominator": 230,
+            "pct": 1.74,
+            "ci95_low_pct": 0.68,
+            "ci95_high_pct": 4.39
+          },
+          "permissive_or_missing_all": {
+            "count": 5,
+            "denominator": 230,
+            "pct": 2.17,
+            "ci95_low_pct": 0.93,
+            "ci95_high_pct": 4.99
+          },
+          "dns_lookup_distribution": {
+            "n": 230,
+            "mean": 4.3,
+            "median": 3.5,
+            "p90": 8.0,
+            "max": 18
+          }
+        },
+        "bec_lookalike_mx": {
+          "total_variants_checked": 2441,
+          "total_external_mx_variants_found": 240,
+          "total_active_mail_external_mx_found": 225,
+          "domains_with_any_external_lookalike_mx": {
+            "count": 123,
+            "denominator": 248,
+            "pct": 49.6,
+            "ci95_low_pct": 43.43,
+            "ci95_high_pct": 55.78
+          },
+          "domains_with_active_thirdparty_lookalike_mx": {
+            "count": 117,
+            "denominator": 248,
+            "pct": 47.18,
+            "ci95_low_pct": 41.05,
+            "ci95_high_pct": 53.39
+          },
+          "domains_with_brand_defensive_mx_excluded": {
+            "count": 2,
+            "denominator": 248,
+            "pct": 0.81,
+            "ci95_low_pct": 0.22,
+            "ci95_high_pct": 2.89
+          },
+          "double_exposed_weak_dmarc_and_any_lookalike_mx": {
+            "count": 45,
+            "denominator": 248,
+            "pct": 18.15,
+            "ci95_low_pct": 13.85,
+            "ci95_high_pct": 23.42
+          },
+          "double_exposed_weak_dmarc_and_active_lookalike_mx": {
+            "count": 42,
+            "denominator": 248,
+            "pct": 16.94,
+            "ci95_low_pct": 12.78,
+            "ci95_high_pct": 22.1
+          },
+          "hit_by_variant_kind_any": {
+            "tld_swap": {
+              "count": 115,
+              "denominator": 248,
+              "pct": 46.37,
+              "ci95_low_pct": 40.27,
+              "ci95_high_pct": 52.59
+            },
+            "corp_suffix": {
+              "count": 18,
+              "denominator": 248,
+              "pct": 7.26,
+              "ci95_low_pct": 4.64,
+              "ci95_high_pct": 11.18
+            },
+            "visual_or_typo": {
+              "count": 31,
+              "denominator": 248,
+              "pct": 12.5,
+              "ci95_low_pct": 8.95,
+              "ci95_high_pct": 17.2
+            }
+          },
+          "hit_by_variant_kind_active": {
+            "tld_swap": {
+              "count": 108,
+              "denominator": 248,
+              "pct": 43.55,
+              "ci95_low_pct": 37.52,
+              "ci95_high_pct": 49.77
+            },
+            "corp_suffix": {
+              "count": 18,
+              "denominator": 248,
+              "pct": 7.26,
+              "ci95_low_pct": 4.64,
+              "ci95_high_pct": 11.18
+            },
+            "visual_or_typo": {
+              "count": 29,
+              "denominator": 248,
+              "pct": 11.69,
+              "ci95_low_pct": 8.27,
+              "ci95_high_pct": 16.29
+            }
+          },
+          "external_lookalike_mx_provider_top8": {
+            "Custom / ISP / Self-hosted MX": 75,
+            "Google Workspace": 61,
+            "Microsoft 365": 37,
+            "GoDaddy Email": 19,
+            "Domain Parking / Catch-all MX": 15,
+            "Cloudflare Email Routing": 8,
+            "Hostinger Mail": 5,
+            "Zoho Mail": 3
+          }
+        }
+      },
+      "active_mail_domains": {
+        "denominator": 242,
+        "dmarc": {
+          "no_dmarc": {
+            "count": 24,
+            "denominator": 242,
+            "pct": 9.92,
+            "ci95_low_pct": 6.76,
+            "ci95_high_pct": 14.33
+          },
+          "dmarc_p_none": {
+            "count": 100,
+            "denominator": 242,
+            "pct": 41.32,
+            "ci95_low_pct": 35.3,
+            "ci95_high_pct": 47.61
+          },
+          "dmarc_p_quarantine": {
+            "count": 57,
+            "denominator": 242,
+            "pct": 23.55,
+            "ci95_low_pct": 18.65,
+            "ci95_high_pct": 29.29
+          },
+          "dmarc_p_reject": {
+            "count": 61,
+            "denominator": 242,
+            "pct": 25.21,
+            "ci95_low_pct": 20.15,
+            "ci95_high_pct": 31.04
+          },
+          "missing_or_p_none": {
+            "count": 124,
+            "denominator": 242,
+            "pct": 51.24,
+            "ci95_low_pct": 44.97,
+            "ci95_high_pct": 57.47
+          },
+          "missing_rua_of_all": {
+            "count": 87,
+            "denominator": 242,
+            "pct": 35.95,
+            "ci95_low_pct": 30.17,
+            "ci95_high_pct": 42.17
+          },
+          "missing_rua_among_dmarc_present": {
+            "count": 63,
+            "denominator": 218,
+            "pct": 28.9,
+            "ci95_low_pct": 23.29,
+            "ci95_high_pct": 35.24
+          }
+        },
+        "spf": {
+          "no_spf": {
+            "count": 13,
+            "denominator": 242,
+            "pct": 5.37,
+            "ci95_low_pct": 3.17,
+            "ci95_high_pct": 8.97
+          },
+          "spf_present_count": 229,
+          "exceeds_10_lookups_among_spf": {
+            "count": 10,
+            "denominator": 229,
+            "pct": 4.37,
+            "ci95_low_pct": 2.39,
+            "ci95_high_pct": 7.85
+          },
+          "near_or_over_10_lookups_ge8_among_spf": {
+            "count": 41,
+            "denominator": 229,
+            "pct": 17.9,
+            "ci95_low_pct": 13.48,
+            "ci95_high_pct": 23.39
+          },
+          "exceeds_10_lookups_of_all": {
+            "count": 10,
+            "denominator": 242,
+            "pct": 4.13,
+            "ci95_low_pct": 2.26,
+            "ci95_high_pct": 7.44
+          },
+          "near_or_over_10_lookups_ge8_of_all": {
+            "count": 41,
+            "denominator": 242,
+            "pct": 16.94,
+            "ci95_low_pct": 12.74,
+            "ci95_high_pct": 22.18
+          },
+          "multiple_spf_records_permerror": {
+            "count": 4,
+            "denominator": 229,
+            "pct": 1.75,
+            "ci95_low_pct": 0.68,
+            "ci95_high_pct": 4.4
+          },
+          "permissive_or_missing_all": {
+            "count": 5,
+            "denominator": 229,
+            "pct": 2.18,
+            "ci95_low_pct": 0.94,
+            "ci95_high_pct": 5.01
+          },
+          "dns_lookup_distribution": {
+            "n": 229,
+            "mean": 4.31,
+            "median": 4.0,
+            "p90": 8.0,
+            "max": 18
+          }
+        },
+        "bec_lookalike_mx": {
+          "total_variants_checked": 2383,
+          "total_external_mx_variants_found": 235,
+          "total_active_mail_external_mx_found": 221,
+          "domains_with_any_external_lookalike_mx": {
+            "count": 120,
+            "denominator": 242,
+            "pct": 49.59,
+            "ci95_low_pct": 43.34,
+            "ci95_high_pct": 55.84
+          },
+          "domains_with_active_thirdparty_lookalike_mx": {
+            "count": 115,
+            "denominator": 242,
+            "pct": 47.52,
+            "ci95_low_pct": 41.32,
+            "ci95_high_pct": 53.8
+          },
+          "domains_with_brand_defensive_mx_excluded": {
+            "count": 2,
+            "denominator": 242,
+            "pct": 0.83,
+            "ci95_low_pct": 0.23,
+            "ci95_high_pct": 2.96
+          },
+          "double_exposed_weak_dmarc_and_any_lookalike_mx": {
+            "count": 42,
+            "denominator": 242,
+            "pct": 17.36,
+            "ci95_low_pct": 13.1,
+            "ci95_high_pct": 22.63
+          },
+          "double_exposed_weak_dmarc_and_active_lookalike_mx": {
+            "count": 40,
+            "denominator": 242,
+            "pct": 16.53,
+            "ci95_low_pct": 12.38,
+            "ci95_high_pct": 21.72
+          },
+          "hit_by_variant_kind_any": {
+            "tld_swap": {
+              "count": 112,
+              "denominator": 242,
+              "pct": 46.28,
+              "ci95_low_pct": 40.11,
+              "ci95_high_pct": 52.57
+            },
+            "corp_suffix": {
+              "count": 18,
+              "denominator": 242,
+              "pct": 7.44,
+              "ci95_low_pct": 4.76,
+              "ci95_high_pct": 11.45
+            },
+            "visual_or_typo": {
+              "count": 30,
+              "denominator": 242,
+              "pct": 12.4,
+              "ci95_low_pct": 8.82,
+              "ci95_high_pct": 17.15
+            }
+          },
+          "hit_by_variant_kind_active": {
+            "tld_swap": {
+              "count": 106,
+              "denominator": 242,
+              "pct": 43.8,
+              "ci95_low_pct": 37.7,
+              "ci95_high_pct": 50.1
+            },
+            "corp_suffix": {
+              "count": 18,
+              "denominator": 242,
+              "pct": 7.44,
+              "ci95_low_pct": 4.76,
+              "ci95_high_pct": 11.45
+            },
+            "visual_or_typo": {
+              "count": 28,
+              "denominator": 242,
+              "pct": 11.57,
+              "ci95_low_pct": 8.13,
+              "ci95_high_pct": 16.21
+            }
+          },
+          "external_lookalike_mx_provider_top8": {
+            "Custom / ISP / Self-hosted MX": 72,
+            "Google Workspace": 60,
+            "Microsoft 365": 37,
+            "GoDaddy Email": 19,
+            "Domain Parking / Catch-all MX": 14,
+            "Cloudflare Email Routing": 8,
+            "Hostinger Mail": 5,
+            "Zoho Mail": 3
+          }
+        }
+      }
+    },
+    "by_segment": {
+      "ecommerce_store": {
+        "counts": {
+          "total_sampled": 125,
+          "doh_query_error": 0,
+          "nxdomain": 2,
+          "dns_valid_domains": 123,
+          "active_mail_domains_with_mx": 120
+        },
+        "orig_mail_provider_top8": {
+          "Google Workspace": 39,
+          "Microsoft 365": 31,
+          "Custom / ISP / Self-hosted MX": 30,
+          "Zoho Mail": 7,
+          "Proofpoint": 3,
+          "OVH Mail": 2,
+          "Namecheap PrivateEmail": 1,
+          "Tencent Exmail": 1
+        },
+        "all_dns_valid": {
+          "denominator": 123,
+          "dmarc": {
+            "no_dmarc": {
+              "count": 22,
+              "denominator": 123,
+              "pct": 17.89,
+              "ci95_low_pct": 12.12,
+              "ci95_high_pct": 25.6
+            },
+            "dmarc_p_none": {
+              "count": 75,
+              "denominator": 123,
+              "pct": 60.98,
+              "ci95_low_pct": 52.15,
+              "ci95_high_pct": 69.14
+            },
+            "dmarc_p_quarantine": {
+              "count": 12,
+              "denominator": 123,
+              "pct": 9.76,
+              "ci95_low_pct": 5.67,
+              "ci95_high_pct": 16.28
+            },
+            "dmarc_p_reject": {
+              "count": 14,
+              "denominator": 123,
+              "pct": 11.38,
+              "ci95_low_pct": 6.9,
+              "ci95_high_pct": 18.2
+            },
+            "missing_or_p_none": {
+              "count": 97,
+              "denominator": 123,
+              "pct": 78.86,
+              "ci95_low_pct": 70.83,
+              "ci95_high_pct": 85.15
+            },
+            "missing_rua_of_all": {
+              "count": 72,
+              "denominator": 123,
+              "pct": 58.54,
+              "ci95_low_pct": 49.7,
+              "ci95_high_pct": 66.86
+            },
+            "missing_rua_among_dmarc_present": {
+              "count": 50,
+              "denominator": 101,
+              "pct": 49.5,
+              "ci95_low_pct": 39.95,
+              "ci95_high_pct": 59.09
+            }
+          },
+          "spf": {
+            "no_spf": {
+              "count": 13,
+              "denominator": 123,
+              "pct": 10.57,
+              "ci95_low_pct": 6.28,
+              "ci95_high_pct": 17.25
+            },
+            "spf_present_count": 110,
+            "exceeds_10_lookups_among_spf": {
+              "count": 5,
+              "denominator": 110,
+              "pct": 4.55,
+              "ci95_low_pct": 1.96,
+              "ci95_high_pct": 10.2
+            },
+            "near_or_over_10_lookups_ge8_among_spf": {
+              "count": 16,
+              "denominator": 110,
+              "pct": 14.55,
+              "ci95_low_pct": 9.16,
+              "ci95_high_pct": 22.33
+            },
+            "exceeds_10_lookups_of_all": {
+              "count": 5,
+              "denominator": 123,
+              "pct": 4.07,
+              "ci95_low_pct": 1.75,
+              "ci95_high_pct": 9.16
+            },
+            "near_or_over_10_lookups_ge8_of_all": {
+              "count": 16,
+              "denominator": 123,
+              "pct": 13.01,
+              "ci95_low_pct": 8.17,
+              "ci95_high_pct": 20.09
+            },
+            "multiple_spf_records_permerror": {
+              "count": 4,
+              "denominator": 110,
+              "pct": 3.64,
+              "ci95_low_pct": 1.42,
+              "ci95_high_pct": 8.98
+            },
+            "permissive_or_missing_all": {
+              "count": 3,
+              "denominator": 110,
+              "pct": 2.73,
+              "ci95_low_pct": 0.93,
+              "ci95_high_pct": 7.71
+            },
+            "dns_lookup_distribution": {
+              "n": 110,
+              "mean": 4.02,
+              "median": 3.0,
+              "p90": 8.0,
+              "max": 13
+            }
+          },
+          "bec_lookalike_mx": {
+            "total_variants_checked": 1216,
+            "total_external_mx_variants_found": 56,
+            "total_active_mail_external_mx_found": 52,
+            "domains_with_any_external_lookalike_mx": {
+              "count": 35,
+              "denominator": 123,
+              "pct": 28.46,
+              "ci95_low_pct": 21.23,
+              "ci95_high_pct": 36.99
+            },
+            "domains_with_active_thirdparty_lookalike_mx": {
+              "count": 33,
+              "denominator": 123,
+              "pct": 26.83,
+              "ci95_low_pct": 19.79,
+              "ci95_high_pct": 35.27
+            },
+            "domains_with_brand_defensive_mx_excluded": {
+              "count": 1,
+              "denominator": 123,
+              "pct": 0.81,
+              "ci95_low_pct": 0.14,
+              "ci95_high_pct": 4.46
+            },
+            "double_exposed_weak_dmarc_and_any_lookalike_mx": {
+              "count": 23,
+              "denominator": 123,
+              "pct": 18.7,
+              "ci95_low_pct": 12.8,
+              "ci95_high_pct": 26.5
+            },
+            "double_exposed_weak_dmarc_and_active_lookalike_mx": {
+              "count": 21,
+              "denominator": 123,
+              "pct": 17.07,
+              "ci95_low_pct": 11.45,
+              "ci95_high_pct": 24.69
+            },
+            "hit_by_variant_kind_any": {
+              "tld_swap": {
+                "count": 33,
+                "denominator": 123,
+                "pct": 26.83,
+                "ci95_low_pct": 19.79,
+                "ci95_high_pct": 35.27
+              },
+              "corp_suffix": {
+                "count": 4,
+                "denominator": 123,
+                "pct": 3.25,
+                "ci95_low_pct": 1.27,
+                "ci95_high_pct": 8.06
+              },
+              "visual_or_typo": {
+                "count": 7,
+                "denominator": 123,
+                "pct": 5.69,
+                "ci95_low_pct": 2.78,
+                "ci95_high_pct": 11.28
+              }
+            },
+            "hit_by_variant_kind_active": {
+              "tld_swap": {
+                "count": 30,
+                "denominator": 123,
+                "pct": 24.39,
+                "ci95_low_pct": 17.65,
+                "ci95_high_pct": 32.68
+              },
+              "corp_suffix": {
+                "count": 4,
+                "denominator": 123,
+                "pct": 3.25,
+                "ci95_low_pct": 1.27,
+                "ci95_high_pct": 8.06
+              },
+              "visual_or_typo": {
+                "count": 7,
+                "denominator": 123,
+                "pct": 5.69,
+                "ci95_low_pct": 2.78,
+                "ci95_high_pct": 11.28
+              }
+            },
+            "external_lookalike_mx_provider_top8": {
+              "Custom / ISP / Self-hosted MX": 19,
+              "Google Workspace": 12,
+              "Microsoft 365": 8,
+              "GoDaddy Email": 7,
+              "Domain Parking / Catch-all MX": 4,
+              "Proofpoint": 2,
+              "OVH Mail": 1,
+              "Rackspace Email": 1
+            }
+          }
+        },
+        "active_mail_domains": {
+          "denominator": 120,
+          "dmarc": {
+            "no_dmarc": {
+              "count": 19,
+              "denominator": 120,
+              "pct": 15.83,
+              "ci95_low_pct": 10.38,
+              "ci95_high_pct": 23.41
+            },
+            "dmarc_p_none": {
+              "count": 75,
+              "denominator": 120,
+              "pct": 62.5,
+              "ci95_low_pct": 53.58,
+              "ci95_high_pct": 70.65
+            },
+            "dmarc_p_quarantine": {
+              "count": 12,
+              "denominator": 120,
+              "pct": 10.0,
+              "ci95_low_pct": 5.81,
+              "ci95_high_pct": 16.67
+            },
+            "dmarc_p_reject": {
+              "count": 14,
+              "denominator": 120,
+              "pct": 11.67,
+              "ci95_low_pct": 7.08,
+              "ci95_high_pct": 18.63
+            },
+            "missing_or_p_none": {
+              "count": 94,
+              "denominator": 120,
+              "pct": 78.33,
+              "ci95_low_pct": 70.15,
+              "ci95_high_pct": 84.76
+            },
+            "missing_rua_of_all": {
+              "count": 69,
+              "denominator": 120,
+              "pct": 57.5,
+              "ci95_low_pct": 48.56,
+              "ci95_high_pct": 65.98
+            },
+            "missing_rua_among_dmarc_present": {
+              "count": 50,
+              "denominator": 101,
+              "pct": 49.5,
+              "ci95_low_pct": 39.95,
+              "ci95_high_pct": 59.09
+            }
+          },
+          "spf": {
+            "no_spf": {
+              "count": 10,
+              "denominator": 120,
+              "pct": 8.33,
+              "ci95_low_pct": 4.59,
+              "ci95_high_pct": 14.66
+            },
+            "spf_present_count": 110,
+            "exceeds_10_lookups_among_spf": {
+              "count": 5,
+              "denominator": 110,
+              "pct": 4.55,
+              "ci95_low_pct": 1.96,
+              "ci95_high_pct": 10.2
+            },
+            "near_or_over_10_lookups_ge8_among_spf": {
+              "count": 16,
+              "denominator": 110,
+              "pct": 14.55,
+              "ci95_low_pct": 9.16,
+              "ci95_high_pct": 22.33
+            },
+            "exceeds_10_lookups_of_all": {
+              "count": 5,
+              "denominator": 120,
+              "pct": 4.17,
+              "ci95_low_pct": 1.79,
+              "ci95_high_pct": 9.38
+            },
+            "near_or_over_10_lookups_ge8_of_all": {
+              "count": 16,
+              "denominator": 120,
+              "pct": 13.33,
+              "ci95_low_pct": 8.38,
+              "ci95_high_pct": 20.56
+            },
+            "multiple_spf_records_permerror": {
+              "count": 4,
+              "denominator": 110,
+              "pct": 3.64,
+              "ci95_low_pct": 1.42,
+              "ci95_high_pct": 8.98
+            },
+            "permissive_or_missing_all": {
+              "count": 3,
+              "denominator": 110,
+              "pct": 2.73,
+              "ci95_low_pct": 0.93,
+              "ci95_high_pct": 7.71
+            },
+            "dns_lookup_distribution": {
+              "n": 110,
+              "mean": 4.02,
+              "median": 3.0,
+              "p90": 8.0,
+              "max": 13
+            }
+          },
+          "bec_lookalike_mx": {
+            "total_variants_checked": 1186,
+            "total_external_mx_variants_found": 56,
+            "total_active_mail_external_mx_found": 52,
+            "domains_with_any_external_lookalike_mx": {
+              "count": 35,
+              "denominator": 120,
+              "pct": 29.17,
+              "ci95_low_pct": 21.78,
+              "ci95_high_pct": 37.84
+            },
+            "domains_with_active_thirdparty_lookalike_mx": {
+              "count": 33,
+              "denominator": 120,
+              "pct": 27.5,
+              "ci95_low_pct": 20.3,
+              "ci95_high_pct": 36.09
+            },
+            "domains_with_brand_defensive_mx_excluded": {
+              "count": 1,
+              "denominator": 120,
+              "pct": 0.83,
+              "ci95_low_pct": 0.15,
+              "ci95_high_pct": 4.57
+            },
+            "double_exposed_weak_dmarc_and_any_lookalike_mx": {
+              "count": 23,
+              "denominator": 120,
+              "pct": 19.17,
+              "ci95_low_pct": 13.13,
+              "ci95_high_pct": 27.12
+            },
+            "double_exposed_weak_dmarc_and_active_lookalike_mx": {
+              "count": 21,
+              "denominator": 120,
+              "pct": 17.5,
+              "ci95_low_pct": 11.74,
+              "ci95_high_pct": 25.28
+            },
+            "hit_by_variant_kind_any": {
+              "tld_swap": {
+                "count": 33,
+                "denominator": 120,
+                "pct": 27.5,
+                "ci95_low_pct": 20.3,
+                "ci95_high_pct": 36.09
+              },
+              "corp_suffix": {
+                "count": 4,
+                "denominator": 120,
+                "pct": 3.33,
+                "ci95_low_pct": 1.3,
+                "ci95_high_pct": 8.26
+              },
+              "visual_or_typo": {
+                "count": 7,
+                "denominator": 120,
+                "pct": 5.83,
+                "ci95_low_pct": 2.85,
+                "ci95_high_pct": 11.55
+              }
+            },
+            "hit_by_variant_kind_active": {
+              "tld_swap": {
+                "count": 30,
+                "denominator": 120,
+                "pct": 25.0,
+                "ci95_low_pct": 18.11,
+                "ci95_high_pct": 33.44
+              },
+              "corp_suffix": {
+                "count": 4,
+                "denominator": 120,
+                "pct": 3.33,
+                "ci95_low_pct": 1.3,
+                "ci95_high_pct": 8.26
+              },
+              "visual_or_typo": {
+                "count": 7,
+                "denominator": 120,
+                "pct": 5.83,
+                "ci95_low_pct": 2.85,
+                "ci95_high_pct": 11.55
+              }
+            },
+            "external_lookalike_mx_provider_top8": {
+              "Custom / ISP / Self-hosted MX": 19,
+              "Google Workspace": 12,
+              "Microsoft 365": 8,
+              "GoDaddy Email": 7,
+              "Domain Parking / Catch-all MX": 4,
+              "Proofpoint": 2,
+              "OVH Mail": 1,
+              "Rackspace Email": 1
+            }
+          }
+        }
+      },
+      "b2b_saas": {
+        "counts": {
+          "total_sampled": 125,
+          "doh_query_error": 0,
+          "nxdomain": 0,
+          "dns_valid_domains": 125,
+          "active_mail_domains_with_mx": 122
+        },
+        "orig_mail_provider_top8": {
+          "Google Workspace": 80,
+          "Microsoft 365": 25,
+          "Proofpoint": 8,
+          "Custom / ISP / Self-hosted MX": 5,
+          "Mimecast": 2,
+          "GoDaddy Email": 1,
+          "Barracuda": 1
+        },
+        "all_dns_valid": {
+          "denominator": 125,
+          "dmarc": {
+            "no_dmarc": {
+              "count": 8,
+              "denominator": 125,
+              "pct": 6.4,
+              "ci95_low_pct": 3.28,
+              "ci95_high_pct": 12.12
+            },
+            "dmarc_p_none": {
+              "count": 25,
+              "denominator": 125,
+              "pct": 20.0,
+              "ci95_low_pct": 13.93,
+              "ci95_high_pct": 27.86
+            },
+            "dmarc_p_quarantine": {
+              "count": 45,
+              "denominator": 125,
+              "pct": 36.0,
+              "ci95_low_pct": 28.12,
+              "ci95_high_pct": 44.72
+            },
+            "dmarc_p_reject": {
+              "count": 47,
+              "denominator": 125,
+              "pct": 37.6,
+              "ci95_low_pct": 29.6,
+              "ci95_high_pct": 46.34
+            },
+            "missing_or_p_none": {
+              "count": 33,
+              "denominator": 125,
+              "pct": 26.4,
+              "ci95_low_pct": 19.46,
+              "ci95_high_pct": 34.75
+            },
+            "missing_rua_of_all": {
+              "count": 21,
+              "denominator": 125,
+              "pct": 16.8,
+              "ci95_low_pct": 11.26,
+              "ci95_high_pct": 24.32
+            },
+            "missing_rua_among_dmarc_present": {
+              "count": 13,
+              "denominator": 117,
+              "pct": 11.11,
+              "ci95_low_pct": 6.61,
+              "ci95_high_pct": 18.09
+            }
+          },
+          "spf": {
+            "no_spf": {
+              "count": 5,
+              "denominator": 125,
+              "pct": 4.0,
+              "ci95_low_pct": 1.72,
+              "ci95_high_pct": 9.02
+            },
+            "spf_present_count": 120,
+            "exceeds_10_lookups_among_spf": {
+              "count": 5,
+              "denominator": 120,
+              "pct": 4.17,
+              "ci95_low_pct": 1.79,
+              "ci95_high_pct": 9.38
+            },
+            "near_or_over_10_lookups_ge8_among_spf": {
+              "count": 25,
+              "denominator": 120,
+              "pct": 20.83,
+              "ci95_low_pct": 14.53,
+              "ci95_high_pct": 28.95
+            },
+            "exceeds_10_lookups_of_all": {
+              "count": 5,
+              "denominator": 125,
+              "pct": 4.0,
+              "ci95_low_pct": 1.72,
+              "ci95_high_pct": 9.02
+            },
+            "near_or_over_10_lookups_ge8_of_all": {
+              "count": 25,
+              "denominator": 125,
+              "pct": 20.0,
+              "ci95_low_pct": 13.93,
+              "ci95_high_pct": 27.86
+            },
+            "multiple_spf_records_permerror": {
+              "count": 0,
+              "denominator": 120,
+              "pct": 0.0,
+              "ci95_low_pct": 0.0,
+              "ci95_high_pct": 3.1
+            },
+            "permissive_or_missing_all": {
+              "count": 2,
+              "denominator": 120,
+              "pct": 1.67,
+              "ci95_low_pct": 0.46,
+              "ci95_high_pct": 5.87
+            },
+            "dns_lookup_distribution": {
+              "n": 120,
+              "mean": 4.55,
+              "median": 4.0,
+              "p90": 8.0,
+              "max": 18
+            }
+          },
+          "bec_lookalike_mx": {
+            "total_variants_checked": 1225,
+            "total_external_mx_variants_found": 184,
+            "total_active_mail_external_mx_found": 173,
+            "domains_with_any_external_lookalike_mx": {
+              "count": 88,
+              "denominator": 125,
+              "pct": 70.4,
+              "ci95_low_pct": 61.89,
+              "ci95_high_pct": 77.7
+            },
+            "domains_with_active_thirdparty_lookalike_mx": {
+              "count": 84,
+              "denominator": 125,
+              "pct": 67.2,
+              "ci95_low_pct": 58.56,
+              "ci95_high_pct": 74.81
+            },
+            "domains_with_brand_defensive_mx_excluded": {
+              "count": 1,
+              "denominator": 125,
+              "pct": 0.8,
+              "ci95_low_pct": 0.14,
+              "ci95_high_pct": 4.39
+            },
+            "double_exposed_weak_dmarc_and_any_lookalike_mx": {
+              "count": 22,
+              "denominator": 125,
+              "pct": 17.6,
+              "ci95_low_pct": 11.92,
+              "ci95_high_pct": 25.21
+            },
+            "double_exposed_weak_dmarc_and_active_lookalike_mx": {
+              "count": 21,
+              "denominator": 125,
+              "pct": 16.8,
+              "ci95_low_pct": 11.26,
+              "ci95_high_pct": 24.32
+            },
+            "hit_by_variant_kind_any": {
+              "tld_swap": {
+                "count": 82,
+                "denominator": 125,
+                "pct": 65.6,
+                "ci95_low_pct": 56.92,
+                "ci95_high_pct": 73.35
+              },
+              "corp_suffix": {
+                "count": 14,
+                "denominator": 125,
+                "pct": 11.2,
+                "ci95_low_pct": 6.79,
+                "ci95_high_pct": 17.92
+              },
+              "visual_or_typo": {
+                "count": 24,
+                "denominator": 125,
+                "pct": 19.2,
+                "ci95_low_pct": 13.26,
+                "ci95_high_pct": 26.98
+              }
+            },
+            "hit_by_variant_kind_active": {
+              "tld_swap": {
+                "count": 78,
+                "denominator": 125,
+                "pct": 62.4,
+                "ci95_low_pct": 53.66,
+                "ci95_high_pct": 70.4
+              },
+              "corp_suffix": {
+                "count": 14,
+                "denominator": 125,
+                "pct": 11.2,
+                "ci95_low_pct": 6.79,
+                "ci95_high_pct": 17.92
+              },
+              "visual_or_typo": {
+                "count": 22,
+                "denominator": 125,
+                "pct": 17.6,
+                "ci95_low_pct": 11.92,
+                "ci95_high_pct": 25.21
+              }
+            },
+            "external_lookalike_mx_provider_top8": {
+              "Custom / ISP / Self-hosted MX": 56,
+              "Google Workspace": 49,
+              "Microsoft 365": 29,
+              "GoDaddy Email": 12,
+              "Domain Parking / Catch-all MX": 11,
+              "Cloudflare Email Routing": 7,
+              "Hostinger Mail": 4,
+              "Zoho Mail": 3
+            }
+          }
+        },
+        "active_mail_domains": {
+          "denominator": 122,
+          "dmarc": {
+            "no_dmarc": {
+              "count": 5,
+              "denominator": 122,
+              "pct": 4.1,
+              "ci95_low_pct": 1.76,
+              "ci95_high_pct": 9.24
+            },
+            "dmarc_p_none": {
+              "count": 25,
+              "denominator": 122,
+              "pct": 20.49,
+              "ci95_low_pct": 14.28,
+              "ci95_high_pct": 28.5
+            },
+            "dmarc_p_quarantine": {
+              "count": 45,
+              "denominator": 122,
+              "pct": 36.89,
+              "ci95_low_pct": 28.85,
+              "ci95_high_pct": 45.73
+            },
+            "dmarc_p_reject": {
+              "count": 47,
+              "denominator": 122,
+              "pct": 38.52,
+              "ci95_low_pct": 30.36,
+              "ci95_high_pct": 47.38
+            },
+            "missing_or_p_none": {
+              "count": 30,
+              "denominator": 122,
+              "pct": 24.59,
+              "ci95_low_pct": 17.8,
+              "ci95_high_pct": 32.93
+            },
+            "missing_rua_of_all": {
+              "count": 18,
+              "denominator": 122,
+              "pct": 14.75,
+              "ci95_low_pct": 9.54,
+              "ci95_high_pct": 22.12
+            },
+            "missing_rua_among_dmarc_present": {
+              "count": 13,
+              "denominator": 117,
+              "pct": 11.11,
+              "ci95_low_pct": 6.61,
+              "ci95_high_pct": 18.09
+            }
+          },
+          "spf": {
+            "no_spf": {
+              "count": 3,
+              "denominator": 122,
+              "pct": 2.46,
+              "ci95_low_pct": 0.84,
+              "ci95_high_pct": 6.98
+            },
+            "spf_present_count": 119,
+            "exceeds_10_lookups_among_spf": {
+              "count": 5,
+              "denominator": 119,
+              "pct": 4.2,
+              "ci95_low_pct": 1.81,
+              "ci95_high_pct": 9.46
+            },
+            "near_or_over_10_lookups_ge8_among_spf": {
+              "count": 25,
+              "denominator": 119,
+              "pct": 21.01,
+              "ci95_low_pct": 14.65,
+              "ci95_high_pct": 29.18
+            },
+            "exceeds_10_lookups_of_all": {
+              "count": 5,
+              "denominator": 122,
+              "pct": 4.1,
+              "ci95_low_pct": 1.76,
+              "ci95_high_pct": 9.24
+            },
+            "near_or_over_10_lookups_ge8_of_all": {
+              "count": 25,
+              "denominator": 122,
+              "pct": 20.49,
+              "ci95_low_pct": 14.28,
+              "ci95_high_pct": 28.5
+            },
+            "multiple_spf_records_permerror": {
+              "count": 0,
+              "denominator": 119,
+              "pct": 0.0,
+              "ci95_low_pct": 0.0,
+              "ci95_high_pct": 3.13
+            },
+            "permissive_or_missing_all": {
+              "count": 2,
+              "denominator": 119,
+              "pct": 1.68,
+              "ci95_low_pct": 0.46,
+              "ci95_high_pct": 5.92
+            },
+            "dns_lookup_distribution": {
+              "n": 119,
+              "mean": 4.59,
+              "median": 4.0,
+              "p90": 9.0,
+              "max": 18
+            }
+          },
+          "bec_lookalike_mx": {
+            "total_variants_checked": 1197,
+            "total_external_mx_variants_found": 179,
+            "total_active_mail_external_mx_found": 169,
+            "domains_with_any_external_lookalike_mx": {
+              "count": 85,
+              "denominator": 122,
+              "pct": 69.67,
+              "ci95_low_pct": 61.02,
+              "ci95_high_pct": 77.13
+            },
+            "domains_with_active_thirdparty_lookalike_mx": {
+              "count": 82,
+              "denominator": 122,
+              "pct": 67.21,
+              "ci95_low_pct": 58.47,
+              "ci95_high_pct": 74.91
+            },
+            "domains_with_brand_defensive_mx_excluded": {
+              "count": 1,
+              "denominator": 122,
+              "pct": 0.82,
+              "ci95_low_pct": 0.14,
+              "ci95_high_pct": 4.5
+            },
+            "double_exposed_weak_dmarc_and_any_lookalike_mx": {
+              "count": 19,
+              "denominator": 122,
+              "pct": 15.57,
+              "ci95_low_pct": 10.2,
+              "ci95_high_pct": 23.05
+            },
+            "double_exposed_weak_dmarc_and_active_lookalike_mx": {
+              "count": 19,
+              "denominator": 122,
+              "pct": 15.57,
+              "ci95_low_pct": 10.2,
+              "ci95_high_pct": 23.05
+            },
+            "hit_by_variant_kind_any": {
+              "tld_swap": {
+                "count": 79,
+                "denominator": 122,
+                "pct": 64.75,
+                "ci95_low_pct": 55.94,
+                "ci95_high_pct": 72.66
+              },
+              "corp_suffix": {
+                "count": 14,
+                "denominator": 122,
+                "pct": 11.48,
+                "ci95_low_pct": 6.96,
+                "ci95_high_pct": 18.34
+              },
+              "visual_or_typo": {
+                "count": 23,
+                "denominator": 122,
+                "pct": 18.85,
+                "ci95_low_pct": 12.9,
+                "ci95_high_pct": 26.7
+              }
+            },
+            "hit_by_variant_kind_active": {
+              "tld_swap": {
+                "count": 76,
+                "denominator": 122,
+                "pct": 62.3,
+                "ci95_low_pct": 53.44,
+                "ci95_high_pct": 70.4
+              },
+              "corp_suffix": {
+                "count": 14,
+                "denominator": 122,
+                "pct": 11.48,
+                "ci95_low_pct": 6.96,
+                "ci95_high_pct": 18.34
+              },
+              "visual_or_typo": {
+                "count": 21,
+                "denominator": 122,
+                "pct": 17.21,
+                "ci95_low_pct": 11.54,
+                "ci95_high_pct": 24.88
+              }
+            },
+            "external_lookalike_mx_provider_top8": {
+              "Custom / ISP / Self-hosted MX": 53,
+              "Google Workspace": 48,
+              "Microsoft 365": 29,
+              "GoDaddy Email": 12,
+              "Domain Parking / Catch-all MX": 10,
+              "Cloudflare Email Routing": 7,
+              "Hostinger Mail": 4,
+              "Zoho Mail": 3
+            }
+          }
+        }
+      }
+    }
+  },
+  "paypageguard": {
+    "id": "pci-dss-checkout-csp-sri-audit",
+    "title": "PCI DSS v4.0.1 (6.4.3 & 11.6.1) Pre-Checkout CSP, Security Headers & Third-Party SRI Audit (250 Live Sites)",
+    "short_title": "250-Site PCI DSS Checkout CSP & SRI Audit",
+    "date": "2027-01-01",
+    "methodology": {
+      "random_seed": 20270303,
+      "sample_size_n": 250,
+      "sampling_pools": {
+        "woocommerce_self_hosted_eligible": 14854,
+        "b2b_saas_eligible": 1549
+      },
+      "strata_quotas": {
+        "woocommerce_self_hosted": 150,
+        "b2b_saas": 100
+      },
+      "max_concurrency": 12,
+      "timeout_sec": 8.0,
+      "max_response_bytes": 262144,
+      "total_http_requests": 382,
+      "elapsed_sec": 91.33,
+      "zero_sensitive_probing": true,
+      "waf_policy": "HTTP 403/429 and Cloudflare/CAPTCHA challenges immediately counted as waf_blocked with zero bypass",
+      "peak_rss_mb": 55.61
+    },
+    "overall": {
+      "counts": {
+        "total_sampled": 250,
+        "waf_blocked": 20,
+        "evaluable_non_waf": 230,
+        "hard_unreachable": 31,
+        "non_live_site": 0,
+        "live_200": 199,
+        "pre_checkout_or_pricing_audited": 80,
+        "homepage_fallback_audited": 119
+      },
+      "reachability_rates": {
+        "waf_blocked_of_sampled": {
+          "count": 20,
+          "denominator": 250,
+          "pct": 8.0,
+          "ci95_low_pct": 5.24,
+          "ci95_high_pct": 12.03
+        },
+        "live_of_evaluable": {
+          "count": 199,
+          "denominator": 230,
+          "pct": 86.52,
+          "ci95_low_pct": 81.5,
+          "ci95_high_pct": 90.34
+        },
+        "pre_checkout_discovery_of_live": {
+          "count": 80,
+          "denominator": 199,
+          "pct": 40.2,
+          "ci95_low_pct": 33.64,
+          "ci95_high_pct": 47.14
+        }
+      },
+      "primary_paypage_surface": {
+        "pages_audited": 199,
+        "csp_security": {
+          "missing_csp_header": {
+            "count": 147,
+            "denominator": 199,
+            "pct": 73.87,
+            "ci95_low_pct": 67.35,
+            "ci95_high_pct": 79.48
+          },
+          "missing_csp_effective": {
+            "count": 146,
+            "denominator": 199,
+            "pct": 73.37,
+            "ci95_low_pct": 66.83,
+            "ci95_high_pct": 79.02
+          },
+          "csp_report_only_only": {
+            "count": 3,
+            "denominator": 199,
+            "pct": 1.51,
+            "ci95_low_pct": 0.51,
+            "ci95_high_pct": 4.34
+          },
+          "csp_present_but_weak_unsafe": {
+            "count": 52,
+            "denominator": 199,
+            "pct": 26.13,
+            "ci95_low_pct": 20.52,
+            "ci95_high_pct": 32.65
+          },
+          "missing_or_weak_csp": {
+            "count": 198,
+            "denominator": 199,
+            "pct": 99.5,
+            "ci95_low_pct": 97.21,
+            "ci95_high_pct": 99.91
+          }
+        },
+        "third_party_scripts_and_sri": {
+          "sites_loading_external_scripts": {
+            "count": 135,
+            "denominator": 199,
+            "pct": 67.84,
+            "ci95_low_pct": 61.06,
+            "ci95_high_pct": 73.94
+          },
+          "zero_sri_among_external_script_sites": {
+            "count": 108,
+            "denominator": 135,
+            "pct": 80.0,
+            "ci95_low_pct": 72.46,
+            "ci95_high_pct": 85.88
+          },
+          "partial_sri_among_external_script_sites": {
+            "count": 23,
+            "denominator": 135,
+            "pct": 17.04,
+            "ci95_low_pct": 11.63,
+            "ci95_high_pct": 24.27
+          },
+          "full_sri_among_external_script_sites": {
+            "count": 4,
+            "denominator": 135,
+            "pct": 2.96,
+            "ci95_low_pct": 1.16,
+            "ci95_high_pct": 7.37
+          },
+          "script_level_sri_coverage": {
+            "count": 57,
+            "denominator": 524,
+            "pct": 10.88,
+            "ci95_low_pct": 8.49,
+            "ci95_high_pct": 13.83
+          },
+          "total_external_scripts_observed": 524,
+          "total_first_party_scripts_observed": 3847,
+          "external_scripts_per_site": {
+            "n": 199,
+            "mean": 2.63,
+            "median": 1.0,
+            "p90": 6.0,
+            "max": 38
+          },
+          "external_scripts_per_site_with_ext": {
+            "n": 135,
+            "mean": 3.88,
+            "median": 2.0,
+            "p90": 8.0,
+            "max": 38
+          },
+          "external_domains_per_site": {
+            "n": 199,
+            "mean": 1.64,
+            "median": 1.0,
+            "p90": 4.0,
+            "max": 8
+          },
+          "ecosystem_presence_rate": {
+            "Other Third-Party Script Domains": {
+              "count": 85,
+              "denominator": 199,
+              "pct": 42.71,
+              "ci95_low_pct": 36.04,
+              "ci95_high_pct": 49.66
+            },
+            "Google Tags / Analytics / Ads": {
+              "count": 70,
+              "denominator": 199,
+              "pct": 35.18,
+              "ci95_low_pct": 28.88,
+              "ci95_high_pct": 42.03
+            },
+            "Public JS CDNs (cdnjs/jsdelivr/unpkg/jQuery)": {
+              "count": 36,
+              "denominator": 199,
+              "pct": 18.09,
+              "ci95_low_pct": 13.36,
+              "ci95_high_pct": 24.03
+            },
+            "Cloudflare Insights / Security Scripts": {
+              "count": 11,
+              "denominator": 199,
+              "pct": 5.53,
+              "ci95_low_pct": 3.11,
+              "ci95_high_pct": 9.63
+            },
+            "Session Replay / Analytics / Marketing": {
+              "count": 10,
+              "denominator": 199,
+              "pct": 5.03,
+              "ci95_low_pct": 2.75,
+              "ci95_high_pct": 9.0
+            },
+            "Payment & Checkout SDKs (Stripe/PayPal/Klarna/Square)": {
+              "count": 9,
+              "denominator": 199,
+              "pct": 4.52,
+              "ci95_low_pct": 2.4,
+              "ci95_high_pct": 8.37
+            },
+            "Chat / Support / CRM Widgets": {
+              "count": 5,
+              "denominator": 199,
+              "pct": 2.51,
+              "ci95_low_pct": 1.08,
+              "ci95_high_pct": 5.75
+            }
+          }
+        },
+        "security_headers_missing": {
+          "missing_hsts": {
+            "count": 106,
+            "denominator": 199,
+            "pct": 53.27,
+            "ci95_low_pct": 46.34,
+            "ci95_high_pct": 60.07
+          },
+          "missing_x_frame_options": {
+            "count": 140,
+            "denominator": 199,
+            "pct": 70.35,
+            "ci95_low_pct": 63.67,
+            "ci95_high_pct": 76.26
+          },
+          "missing_clickjacking_protection": {
+            "count": 134,
+            "denominator": 199,
+            "pct": 67.34,
+            "ci95_low_pct": 60.55,
+            "ci95_high_pct": 73.47
+          },
+          "missing_x_content_type_options": {
+            "count": 123,
+            "denominator": 199,
+            "pct": 61.81,
+            "ci95_low_pct": 54.9,
+            "ci95_high_pct": 68.28
+          },
+          "missing_referrer_policy": {
+            "count": 159,
+            "denominator": 199,
+            "pct": 79.9,
+            "ci95_low_pct": 73.79,
+            "ci95_high_pct": 84.88
+          },
+          "missing_permissions_policy": {
+            "count": 168,
+            "denominator": 199,
+            "pct": 84.42,
+            "ci95_low_pct": 78.74,
+            "ci95_high_pct": 88.8
+          }
+        },
+        "pci_dss_composite_exposure": {
+          "no_csp_and_zero_sri_among_all": {
+            "count": 84,
+            "denominator": 199,
+            "pct": 42.21,
+            "ci95_low_pct": 35.56,
+            "ci95_high_pct": 49.16
+          },
+          "no_csp_and_zero_sri_among_ext_sites": {
+            "count": 84,
+            "denominator": 135,
+            "pct": 62.22,
+            "ci95_low_pct": 53.81,
+            "ci95_high_pct": 69.96
+          },
+          "missing_hsts_or_xfo": {
+            "count": 149,
+            "denominator": 199,
+            "pct": 74.87,
+            "ci95_low_pct": 68.42,
+            "ci95_high_pct": 80.39
+          },
+          "missing_both_hsts_and_clickjacking": {
+            "count": 94,
+            "denominator": 199,
+            "pct": 47.24,
+            "ci95_low_pct": 40.42,
+            "ci95_high_pct": 54.16
+          }
+        },
+        "truncated_over_256kb": {
+          "count": 67,
+          "denominator": 199,
+          "pct": 33.67,
+          "ci95_low_pct": 27.47,
+          "ci95_high_pct": 40.49
+        },
+        "latency_ms": {
+          "n": 199,
+          "mean": 2932.62,
+          "median": 2561.0,
+          "p90": 5443.0,
+          "max": 11577
+        }
+      },
+      "dedicated_pre_checkout_subset": {
+        "pages_audited": 80,
+        "csp_security": {
+          "missing_csp_header": {
+            "count": 55,
+            "denominator": 80,
+            "pct": 68.75,
+            "ci95_low_pct": 57.93,
+            "ci95_high_pct": 77.85
+          },
+          "missing_csp_effective": {
+            "count": 55,
+            "denominator": 80,
+            "pct": 68.75,
+            "ci95_low_pct": 57.93,
+            "ci95_high_pct": 77.85
+          },
+          "csp_report_only_only": {
+            "count": 1,
+            "denominator": 80,
+            "pct": 1.25,
+            "ci95_low_pct": 0.22,
+            "ci95_high_pct": 6.75
+          },
+          "csp_present_but_weak_unsafe": {
+            "count": 25,
+            "denominator": 80,
+            "pct": 31.25,
+            "ci95_low_pct": 22.15,
+            "ci95_high_pct": 42.07
+          },
+          "missing_or_weak_csp": {
+            "count": 80,
+            "denominator": 80,
+            "pct": 100.0,
+            "ci95_low_pct": 95.42,
+            "ci95_high_pct": 100.0
+          }
+        },
+        "third_party_scripts_and_sri": {
+          "sites_loading_external_scripts": {
+            "count": 57,
+            "denominator": 80,
+            "pct": 71.25,
+            "ci95_low_pct": 60.54,
+            "ci95_high_pct": 80.01
+          },
+          "zero_sri_among_external_script_sites": {
+            "count": 47,
+            "denominator": 57,
+            "pct": 82.46,
+            "ci95_low_pct": 70.63,
+            "ci95_high_pct": 90.18
+          },
+          "partial_sri_among_external_script_sites": {
+            "count": 9,
+            "denominator": 57,
+            "pct": 15.79,
+            "ci95_low_pct": 8.54,
+            "ci95_high_pct": 27.36
+          },
+          "full_sri_among_external_script_sites": {
+            "count": 1,
+            "denominator": 57,
+            "pct": 1.75,
+            "ci95_low_pct": 0.31,
+            "ci95_high_pct": 9.29
+          },
+          "script_level_sri_coverage": {
+            "count": 14,
+            "denominator": 182,
+            "pct": 7.69,
+            "ci95_low_pct": 4.64,
+            "ci95_high_pct": 12.5
+          },
+          "total_external_scripts_observed": 182,
+          "total_first_party_scripts_observed": 2439,
+          "external_scripts_per_site": {
+            "n": 80,
+            "mean": 2.27,
+            "median": 1.0,
+            "p90": 6.0,
+            "max": 29
+          },
+          "external_scripts_per_site_with_ext": {
+            "n": 57,
+            "mean": 3.19,
+            "median": 2.0,
+            "p90": 6.0,
+            "max": 29
+          },
+          "external_domains_per_site": {
+            "n": 80,
+            "mean": 1.62,
+            "median": 1.0,
+            "p90": 3.0,
+            "max": 7
+          },
+          "ecosystem_presence_rate": {
+            "Other Third-Party Script Domains": {
+              "count": 33,
+              "denominator": 80,
+              "pct": 41.25,
+              "ci95_low_pct": 31.11,
+              "ci95_high_pct": 52.2
+            },
+            "Google Tags / Analytics / Ads": {
+              "count": 31,
+              "denominator": 80,
+              "pct": 38.75,
+              "ci95_low_pct": 28.82,
+              "ci95_high_pct": 49.71
+            },
+            "Public JS CDNs (cdnjs/jsdelivr/unpkg/jQuery)": {
+              "count": 13,
+              "denominator": 80,
+              "pct": 16.25,
+              "ci95_low_pct": 9.75,
+              "ci95_high_pct": 25.84
+            },
+            "Payment & Checkout SDKs (Stripe/PayPal/Klarna/Square)": {
+              "count": 8,
+              "denominator": 80,
+              "pct": 10.0,
+              "ci95_low_pct": 5.15,
+              "ci95_high_pct": 18.51
+            },
+            "Cloudflare Insights / Security Scripts": {
+              "count": 6,
+              "denominator": 80,
+              "pct": 7.5,
+              "ci95_low_pct": 3.48,
+              "ci95_high_pct": 15.41
+            },
+            "Session Replay / Analytics / Marketing": {
+              "count": 4,
+              "denominator": 80,
+              "pct": 5.0,
+              "ci95_low_pct": 1.96,
+              "ci95_high_pct": 12.16
+            },
+            "Chat / Support / CRM Widgets": {
+              "count": 3,
+              "denominator": 80,
+              "pct": 3.75,
+              "ci95_low_pct": 1.28,
+              "ci95_high_pct": 10.45
+            }
+          }
+        },
+        "security_headers_missing": {
+          "missing_hsts": {
+            "count": 48,
+            "denominator": 80,
+            "pct": 60.0,
+            "ci95_low_pct": 49.05,
+            "ci95_high_pct": 70.04
+          },
+          "missing_x_frame_options": {
+            "count": 59,
+            "denominator": 80,
+            "pct": 73.75,
+            "ci95_low_pct": 63.18,
+            "ci95_high_pct": 82.14
+          },
+          "missing_clickjacking_protection": {
+            "count": 57,
+            "denominator": 80,
+            "pct": 71.25,
+            "ci95_low_pct": 60.54,
+            "ci95_high_pct": 80.01
+          },
+          "missing_x_content_type_options": {
+            "count": 54,
+            "denominator": 80,
+            "pct": 67.5,
+            "ci95_low_pct": 56.64,
+            "ci95_high_pct": 76.76
+          },
+          "missing_referrer_policy": {
+            "count": 63,
+            "denominator": 80,
+            "pct": 78.75,
+            "ci95_low_pct": 68.58,
+            "ci95_high_pct": 86.29
+          },
+          "missing_permissions_policy": {
+            "count": 62,
+            "denominator": 80,
+            "pct": 77.5,
+            "ci95_low_pct": 67.21,
+            "ci95_high_pct": 85.27
+          }
+        },
+        "pci_dss_composite_exposure": {
+          "no_csp_and_zero_sri_among_all": {
+            "count": 35,
+            "denominator": 80,
+            "pct": 43.75,
+            "ci95_low_pct": 33.41,
+            "ci95_high_pct": 54.66
+          },
+          "no_csp_and_zero_sri_among_ext_sites": {
+            "count": 35,
+            "denominator": 57,
+            "pct": 61.4,
+            "ci95_low_pct": 48.43,
+            "ci95_high_pct": 72.94
+          },
+          "missing_hsts_or_xfo": {
+            "count": 61,
+            "denominator": 80,
+            "pct": 76.25,
+            "ci95_low_pct": 65.86,
+            "ci95_high_pct": 84.24
+          },
+          "missing_both_hsts_and_clickjacking": {
+            "count": 44,
+            "denominator": 80,
+            "pct": 55.0,
+            "ci95_low_pct": 44.12,
+            "ci95_high_pct": 65.42
+          }
+        },
+        "truncated_over_256kb": {
+          "count": 28,
+          "denominator": 80,
+          "pct": 35.0,
+          "ci95_low_pct": 25.45,
+          "ci95_high_pct": 45.92
+        },
+        "latency_ms": {
+          "n": 80,
+          "mean": 3114.9,
+          "median": 2604.5,
+          "p90": 5443.0,
+          "max": 11577
+        }
+      },
+      "homepage_baseline": {
+        "pages_audited": 199,
+        "csp_security": {
+          "missing_csp_header": {
+            "count": 147,
+            "denominator": 199,
+            "pct": 73.87,
+            "ci95_low_pct": 67.35,
+            "ci95_high_pct": 79.48
+          },
+          "missing_csp_effective": {
+            "count": 146,
+            "denominator": 199,
+            "pct": 73.37,
+            "ci95_low_pct": 66.83,
+            "ci95_high_pct": 79.02
+          },
+          "csp_report_only_only": {
+            "count": 3,
+            "denominator": 199,
+            "pct": 1.51,
+            "ci95_low_pct": 0.51,
+            "ci95_high_pct": 4.34
+          },
+          "csp_present_but_weak_unsafe": {
+            "count": 52,
+            "denominator": 199,
+            "pct": 26.13,
+            "ci95_low_pct": 20.52,
+            "ci95_high_pct": 32.65
+          },
+          "missing_or_weak_csp": {
+            "count": 198,
+            "denominator": 199,
+            "pct": 99.5,
+            "ci95_low_pct": 97.21,
+            "ci95_high_pct": 99.91
+          }
+        },
+        "third_party_scripts_and_sri": {
+          "sites_loading_external_scripts": {
+            "count": 126,
+            "denominator": 199,
+            "pct": 63.32,
+            "ci95_low_pct": 56.43,
+            "ci95_high_pct": 69.7
+          },
+          "zero_sri_among_external_script_sites": {
+            "count": 104,
+            "denominator": 126,
+            "pct": 82.54,
+            "ci95_low_pct": 74.98,
+            "ci95_high_pct": 88.18
+          },
+          "partial_sri_among_external_script_sites": {
+            "count": 18,
+            "denominator": 126,
+            "pct": 14.29,
+            "ci95_low_pct": 9.23,
+            "ci95_high_pct": 21.45
+          },
+          "full_sri_among_external_script_sites": {
+            "count": 4,
+            "denominator": 126,
+            "pct": 3.17,
+            "ci95_low_pct": 1.24,
+            "ci95_high_pct": 7.88
+          },
+          "script_level_sri_coverage": {
+            "count": 51,
+            "denominator": 490,
+            "pct": 10.41,
+            "ci95_low_pct": 8.01,
+            "ci95_high_pct": 13.43
+          },
+          "total_external_scripts_observed": 490,
+          "total_first_party_scripts_observed": 3302,
+          "external_scripts_per_site": {
+            "n": 199,
+            "mean": 2.46,
+            "median": 1.0,
+            "p90": 7.0,
+            "max": 38
+          },
+          "external_scripts_per_site_with_ext": {
+            "n": 126,
+            "mean": 3.89,
+            "median": 2.0,
+            "p90": 8.0,
+            "max": 38
+          },
+          "external_domains_per_site": {
+            "n": 199,
+            "mean": 1.56,
+            "median": 1.0,
+            "p90": 4.0,
+            "max": 8
+          },
+          "ecosystem_presence_rate": {
+            "Other Third-Party Script Domains": {
+              "count": 82,
+              "denominator": 199,
+              "pct": 41.21,
+              "ci95_low_pct": 34.6,
+              "ci95_high_pct": 48.15
+            },
+            "Google Tags / Analytics / Ads": {
+              "count": 67,
+              "denominator": 199,
+              "pct": 33.67,
+              "ci95_low_pct": 27.47,
+              "ci95_high_pct": 40.49
+            },
+            "Public JS CDNs (cdnjs/jsdelivr/unpkg/jQuery)": {
+              "count": 37,
+              "denominator": 199,
+              "pct": 18.59,
+              "ci95_low_pct": 13.8,
+              "ci95_high_pct": 24.57
+            },
+            "Session Replay / Analytics / Marketing": {
+              "count": 9,
+              "denominator": 199,
+              "pct": 4.52,
+              "ci95_low_pct": 2.4,
+              "ci95_high_pct": 8.37
+            },
+            "Cloudflare Insights / Security Scripts": {
+              "count": 7,
+              "denominator": 199,
+              "pct": 3.52,
+              "ci95_low_pct": 1.71,
+              "ci95_high_pct": 7.08
+            },
+            "Payment & Checkout SDKs (Stripe/PayPal/Klarna/Square)": {
+              "count": 3,
+              "denominator": 199,
+              "pct": 1.51,
+              "ci95_low_pct": 0.51,
+              "ci95_high_pct": 4.34
+            },
+            "Chat / Support / CRM Widgets": {
+              "count": 3,
+              "denominator": 199,
+              "pct": 1.51,
+              "ci95_low_pct": 0.51,
+              "ci95_high_pct": 4.34
+            },
+            "Meta / Facebook Pixel & SDK": {
+              "count": 1,
+              "denominator": 199,
+              "pct": 0.5,
+              "ci95_low_pct": 0.09,
+              "ci95_high_pct": 2.79
+            }
+          }
+        },
+        "security_headers_missing": {
+          "missing_hsts": {
+            "count": 105,
+            "denominator": 199,
+            "pct": 52.76,
+            "ci95_low_pct": 45.84,
+            "ci95_high_pct": 59.58
+          },
+          "missing_x_frame_options": {
+            "count": 138,
+            "denominator": 199,
+            "pct": 69.35,
+            "ci95_low_pct": 62.62,
+            "ci95_high_pct": 75.34
+          },
+          "missing_clickjacking_protection": {
+            "count": 132,
+            "denominator": 199,
+            "pct": 66.33,
+            "ci95_low_pct": 59.51,
+            "ci95_high_pct": 72.53
+          },
+          "missing_x_content_type_options": {
+            "count": 121,
+            "denominator": 199,
+            "pct": 60.8,
+            "ci95_low_pct": 53.88,
+            "ci95_high_pct": 67.32
+          },
+          "missing_referrer_policy": {
+            "count": 156,
+            "denominator": 199,
+            "pct": 78.39,
+            "ci95_low_pct": 72.16,
+            "ci95_high_pct": 83.54
+          },
+          "missing_permissions_policy": {
+            "count": 166,
+            "denominator": 199,
+            "pct": 83.42,
+            "ci95_low_pct": 77.63,
+            "ci95_high_pct": 87.94
+          }
+        },
+        "pci_dss_composite_exposure": {
+          "no_csp_and_zero_sri_among_all": {
+            "count": 81,
+            "denominator": 199,
+            "pct": 40.7,
+            "ci95_low_pct": 34.12,
+            "ci95_high_pct": 47.64
+          },
+          "no_csp_and_zero_sri_among_ext_sites": {
+            "count": 81,
+            "denominator": 126,
+            "pct": 64.29,
+            "ci95_low_pct": 55.61,
+            "ci95_high_pct": 72.12
+          },
+          "missing_hsts_or_xfo": {
+            "count": 148,
+            "denominator": 199,
+            "pct": 74.37,
+            "ci95_low_pct": 67.88,
+            "ci95_high_pct": 79.94
+          },
+          "missing_both_hsts_and_clickjacking": {
+            "count": 92,
+            "denominator": 199,
+            "pct": 46.23,
+            "ci95_low_pct": 39.44,
+            "ci95_high_pct": 53.16
+          }
+        },
+        "truncated_over_256kb": {
+          "count": 74,
+          "denominator": 199,
+          "pct": 37.19,
+          "ci95_low_pct": 30.77,
+          "ci95_high_pct": 44.08
+        },
+        "latency_ms": {
+          "n": 199,
+          "mean": 2793.66,
+          "median": 2448.0,
+          "p90": 5242.0,
+          "max": 10166
+        }
+      }
+    },
+    "by_segment": {
+      "woocommerce_self_hosted": {
+        "counts": {
+          "total_sampled": 150,
+          "waf_blocked": 10,
+          "evaluable_non_waf": 140,
+          "hard_unreachable": 24,
+          "non_live_site": 0,
+          "live_200": 116,
+          "pre_checkout_or_pricing_audited": 64,
+          "homepage_fallback_audited": 52
+        },
+        "reachability_rates": {
+          "waf_blocked_of_sampled": {
+            "count": 10,
+            "denominator": 150,
+            "pct": 6.67,
+            "ci95_low_pct": 3.66,
+            "ci95_high_pct": 11.84
+          },
+          "live_of_evaluable": {
+            "count": 116,
+            "denominator": 140,
+            "pct": 82.86,
+            "ci95_low_pct": 75.76,
+            "ci95_high_pct": 88.2
+          },
+          "pre_checkout_discovery_of_live": {
+            "count": 64,
+            "denominator": 116,
+            "pct": 55.17,
+            "ci95_low_pct": 46.1,
+            "ci95_high_pct": 63.91
+          }
+        },
+        "primary_paypage_surface": {
+          "pages_audited": 116,
+          "csp_security": {
+            "missing_csp_header": {
+              "count": 91,
+              "denominator": 116,
+              "pct": 78.45,
+              "ci95_low_pct": 70.12,
+              "ci95_high_pct": 84.95
+            },
+            "missing_csp_effective": {
+              "count": 91,
+              "denominator": 116,
+              "pct": 78.45,
+              "ci95_low_pct": 70.12,
+              "ci95_high_pct": 84.95
+            },
+            "csp_report_only_only": {
+              "count": 0,
+              "denominator": 116,
+              "pct": 0.0,
+              "ci95_low_pct": 0.0,
+              "ci95_high_pct": 3.21
+            },
+            "csp_present_but_weak_unsafe": {
+              "count": 25,
+              "denominator": 116,
+              "pct": 21.55,
+              "ci95_low_pct": 15.05,
+              "ci95_high_pct": 29.88
+            },
+            "missing_or_weak_csp": {
+              "count": 116,
+              "denominator": 116,
+              "pct": 100.0,
+              "ci95_low_pct": 96.79,
+              "ci95_high_pct": 100.0
+            }
+          },
+          "third_party_scripts_and_sri": {
+            "sites_loading_external_scripts": {
+              "count": 86,
+              "denominator": 116,
+              "pct": 74.14,
+              "ci95_low_pct": 65.49,
+              "ci95_high_pct": 81.24
+            },
+            "zero_sri_among_external_script_sites": {
+              "count": 74,
+              "denominator": 86,
+              "pct": 86.05,
+              "ci95_low_pct": 77.18,
+              "ci95_high_pct": 91.83
+            },
+            "partial_sri_among_external_script_sites": {
+              "count": 10,
+              "denominator": 86,
+              "pct": 11.63,
+              "ci95_low_pct": 6.44,
+              "ci95_high_pct": 20.1
+            },
+            "full_sri_among_external_script_sites": {
+              "count": 2,
+              "denominator": 86,
+              "pct": 2.33,
+              "ci95_low_pct": 0.64,
+              "ci95_high_pct": 8.09
+            },
+            "script_level_sri_coverage": {
+              "count": 13,
+              "denominator": 307,
+              "pct": 4.23,
+              "ci95_low_pct": 2.49,
+              "ci95_high_pct": 7.11
+            },
+            "total_external_scripts_observed": 307,
+            "total_first_party_scripts_observed": 3056,
+            "external_scripts_per_site": {
+              "n": 116,
+              "mean": 2.65,
+              "median": 2.0,
+              "p90": 6.0,
+              "max": 38
+            },
+            "external_scripts_per_site_with_ext": {
+              "n": 86,
+              "mean": 3.57,
+              "median": 2.0,
+              "p90": 6.0,
+              "max": 38
+            },
+            "external_domains_per_site": {
+              "n": 116,
+              "mean": 1.67,
+              "median": 1.5,
+              "p90": 4.0,
+              "max": 7
+            },
+            "ecosystem_presence_rate": {
+              "Google Tags / Analytics / Ads": {
+                "count": 59,
+                "denominator": 116,
+                "pct": 50.86,
+                "ci95_low_pct": 41.88,
+                "ci95_high_pct": 59.79
+              },
+              "Other Third-Party Script Domains": {
+                "count": 48,
+                "denominator": 116,
+                "pct": 41.38,
+                "ci95_low_pct": 32.83,
+                "ci95_high_pct": 50.48
+              },
+              "Public JS CDNs (cdnjs/jsdelivr/unpkg/jQuery)": {
+                "count": 17,
+                "denominator": 116,
+                "pct": 14.66,
+                "ci95_low_pct": 9.36,
+                "ci95_high_pct": 22.22
+              },
+              "Payment & Checkout SDKs (Stripe/PayPal/Klarna/Square)": {
+                "count": 9,
+                "denominator": 116,
+                "pct": 7.76,
+                "ci95_low_pct": 4.14,
+                "ci95_high_pct": 14.09
+              },
+              "Cloudflare Insights / Security Scripts": {
+                "count": 8,
+                "denominator": 116,
+                "pct": 6.9,
+                "ci95_low_pct": 3.54,
+                "ci95_high_pct": 13.02
+              },
+              "Session Replay / Analytics / Marketing": {
+                "count": 4,
+                "denominator": 116,
+                "pct": 3.45,
+                "ci95_low_pct": 1.35,
+                "ci95_high_pct": 8.53
+              },
+              "Chat / Support / CRM Widgets": {
+                "count": 1,
+                "denominator": 116,
+                "pct": 0.86,
+                "ci95_low_pct": 0.15,
+                "ci95_high_pct": 4.72
+              }
+            }
+          },
+          "security_headers_missing": {
+            "missing_hsts": {
+              "count": 78,
+              "denominator": 116,
+              "pct": 67.24,
+              "ci95_low_pct": 58.27,
+              "ci95_high_pct": 75.11
+            },
+            "missing_x_frame_options": {
+              "count": 90,
+              "denominator": 116,
+              "pct": 77.59,
+              "ci95_low_pct": 69.18,
+              "ci95_high_pct": 84.22
+            },
+            "missing_clickjacking_protection": {
+              "count": 89,
+              "denominator": 116,
+              "pct": 76.72,
+              "ci95_low_pct": 68.25,
+              "ci95_high_pct": 83.48
+            },
+            "missing_x_content_type_options": {
+              "count": 83,
+              "denominator": 116,
+              "pct": 71.55,
+              "ci95_low_pct": 62.75,
+              "ci95_high_pct": 78.97
+            },
+            "missing_referrer_policy": {
+              "count": 97,
+              "denominator": 116,
+              "pct": 83.62,
+              "ci95_low_pct": 75.83,
+              "ci95_high_pct": 89.26
+            },
+            "missing_permissions_policy": {
+              "count": 97,
+              "denominator": 116,
+              "pct": 83.62,
+              "ci95_low_pct": 75.83,
+              "ci95_high_pct": 89.26
+            }
+          },
+          "pci_dss_composite_exposure": {
+            "no_csp_and_zero_sri_among_all": {
+              "count": 61,
+              "denominator": 116,
+              "pct": 52.59,
+              "ci95_low_pct": 43.56,
+              "ci95_high_pct": 61.44
+            },
+            "no_csp_and_zero_sri_among_ext_sites": {
+              "count": 61,
+              "denominator": 86,
+              "pct": 70.93,
+              "ci95_low_pct": 60.6,
+              "ci95_high_pct": 79.47
+            },
+            "missing_hsts_or_xfo": {
+              "count": 93,
+              "denominator": 116,
+              "pct": 80.17,
+              "ci95_low_pct": 72.0,
+              "ci95_high_pct": 86.41
+            },
+            "missing_both_hsts_and_clickjacking": {
+              "count": 74,
+              "denominator": 116,
+              "pct": 63.79,
+              "ci95_low_pct": 54.74,
+              "ci95_high_pct": 71.97
+            }
+          },
+          "truncated_over_256kb": {
+            "count": 35,
+            "denominator": 116,
+            "pct": 30.17,
+            "ci95_low_pct": 22.57,
+            "ci95_high_pct": 39.05
+          },
+          "latency_ms": {
+            "n": 116,
+            "mean": 3455.29,
+            "median": 2838.0,
+            "p90": 6572.0,
+            "max": 11577
+          }
+        },
+        "dedicated_pre_checkout_subset": {
+          "pages_audited": 64,
+          "csp_security": {
+            "missing_csp_header": {
+              "count": 46,
+              "denominator": 64,
+              "pct": 71.88,
+              "ci95_low_pct": 59.87,
+              "ci95_high_pct": 81.41
+            },
+            "missing_csp_effective": {
+              "count": 46,
+              "denominator": 64,
+              "pct": 71.88,
+              "ci95_low_pct": 59.87,
+              "ci95_high_pct": 81.41
+            },
+            "csp_report_only_only": {
+              "count": 0,
+              "denominator": 64,
+              "pct": 0.0,
+              "ci95_low_pct": 0.0,
+              "ci95_high_pct": 5.66
+            },
+            "csp_present_but_weak_unsafe": {
+              "count": 18,
+              "denominator": 64,
+              "pct": 28.12,
+              "ci95_low_pct": 18.59,
+              "ci95_high_pct": 40.13
+            },
+            "missing_or_weak_csp": {
+              "count": 64,
+              "denominator": 64,
+              "pct": 100.0,
+              "ci95_low_pct": 94.34,
+              "ci95_high_pct": 100.0
+            }
+          },
+          "third_party_scripts_and_sri": {
+            "sites_loading_external_scripts": {
+              "count": 49,
+              "denominator": 64,
+              "pct": 76.56,
+              "ci95_low_pct": 64.87,
+              "ci95_high_pct": 85.25
+            },
+            "zero_sri_among_external_script_sites": {
+              "count": 42,
+              "denominator": 49,
+              "pct": 85.71,
+              "ci95_low_pct": 73.33,
+              "ci95_high_pct": 92.9
+            },
+            "partial_sri_among_external_script_sites": {
+              "count": 7,
+              "denominator": 49,
+              "pct": 14.29,
+              "ci95_low_pct": 7.1,
+              "ci95_high_pct": 26.67
+            },
+            "full_sri_among_external_script_sites": {
+              "count": 0,
+              "denominator": 49,
+              "pct": 0.0,
+              "ci95_low_pct": 0.0,
+              "ci95_high_pct": 7.27
+            },
+            "script_level_sri_coverage": {
+              "count": 7,
+              "denominator": 152,
+              "pct": 4.61,
+              "ci95_low_pct": 2.25,
+              "ci95_high_pct": 9.2
+            },
+            "total_external_scripts_observed": 152,
+            "total_first_party_scripts_observed": 2245,
+            "external_scripts_per_site": {
+              "n": 64,
+              "mean": 2.38,
+              "median": 2.0,
+              "p90": 6.0,
+              "max": 29
+            },
+            "external_scripts_per_site_with_ext": {
+              "n": 49,
+              "mean": 3.1,
+              "median": 2.0,
+              "p90": 6.0,
+              "max": 29
+            },
+            "external_domains_per_site": {
+              "n": 64,
+              "mean": 1.72,
+              "median": 2.0,
+              "p90": 3.0,
+              "max": 7
+            },
+            "ecosystem_presence_rate": {
+              "Google Tags / Analytics / Ads": {
+                "count": 31,
+                "denominator": 64,
+                "pct": 48.44,
+                "ci95_low_pct": 36.63,
+                "ci95_high_pct": 60.42
+              },
+              "Other Third-Party Script Domains": {
+                "count": 29,
+                "denominator": 64,
+                "pct": 45.31,
+                "ci95_low_pct": 33.73,
+                "ci95_high_pct": 57.43
+              },
+              "Public JS CDNs (cdnjs/jsdelivr/unpkg/jQuery)": {
+                "count": 10,
+                "denominator": 64,
+                "pct": 15.62,
+                "ci95_low_pct": 8.71,
+                "ci95_high_pct": 26.43
+              },
+              "Payment & Checkout SDKs (Stripe/PayPal/Klarna/Square)": {
+                "count": 8,
+                "denominator": 64,
+                "pct": 12.5,
+                "ci95_low_pct": 6.47,
+                "ci95_high_pct": 22.77
+              },
+              "Cloudflare Insights / Security Scripts": {
+                "count": 5,
+                "denominator": 64,
+                "pct": 7.81,
+                "ci95_low_pct": 3.38,
+                "ci95_high_pct": 17.02
+              },
+              "Session Replay / Analytics / Marketing": {
+                "count": 2,
+                "denominator": 64,
+                "pct": 3.12,
+                "ci95_low_pct": 0.86,
+                "ci95_high_pct": 10.7
+              },
+              "Chat / Support / CRM Widgets": {
+                "count": 1,
+                "denominator": 64,
+                "pct": 1.56,
+                "ci95_low_pct": 0.28,
+                "ci95_high_pct": 8.33
+              }
+            }
+          },
+          "security_headers_missing": {
+            "missing_hsts": {
+              "count": 45,
+              "denominator": 64,
+              "pct": 70.31,
+              "ci95_low_pct": 58.23,
+              "ci95_high_pct": 80.09
+            },
+            "missing_x_frame_options": {
+              "count": 51,
+              "denominator": 64,
+              "pct": 79.69,
+              "ci95_low_pct": 68.29,
+              "ci95_high_pct": 87.73
+            },
+            "missing_clickjacking_protection": {
+              "count": 50,
+              "denominator": 64,
+              "pct": 78.12,
+              "ci95_low_pct": 66.57,
+              "ci95_high_pct": 86.5
+            },
+            "missing_x_content_type_options": {
+              "count": 47,
+              "denominator": 64,
+              "pct": 73.44,
+              "ci95_low_pct": 61.52,
+              "ci95_high_pct": 82.7
+            },
+            "missing_referrer_policy": {
+              "count": 54,
+              "denominator": 64,
+              "pct": 84.38,
+              "ci95_low_pct": 73.57,
+              "ci95_high_pct": 91.29
+            },
+            "missing_permissions_policy": {
+              "count": 49,
+              "denominator": 64,
+              "pct": 76.56,
+              "ci95_low_pct": 64.87,
+              "ci95_high_pct": 85.25
+            }
+          },
+          "pci_dss_composite_exposure": {
+            "no_csp_and_zero_sri_among_all": {
+              "count": 32,
+              "denominator": 64,
+              "pct": 50.0,
+              "ci95_low_pct": 38.1,
+              "ci95_high_pct": 61.9
+            },
+            "no_csp_and_zero_sri_among_ext_sites": {
+              "count": 32,
+              "denominator": 49,
+              "pct": 65.31,
+              "ci95_low_pct": 51.31,
+              "ci95_high_pct": 77.08
+            },
+            "missing_hsts_or_xfo": {
+              "count": 52,
+              "denominator": 64,
+              "pct": 81.25,
+              "ci95_low_pct": 70.03,
+              "ci95_high_pct": 88.94
+            },
+            "missing_both_hsts_and_clickjacking": {
+              "count": 43,
+              "denominator": 64,
+              "pct": 67.19,
+              "ci95_low_pct": 55.0,
+              "ci95_high_pct": 77.43
+            }
+          },
+          "truncated_over_256kb": {
+            "count": 17,
+            "denominator": 64,
+            "pct": 26.56,
+            "ci95_low_pct": 17.3,
+            "ci95_high_pct": 38.48
+          },
+          "latency_ms": {
+            "n": 64,
+            "mean": 3550.19,
+            "median": 2934.5,
+            "p90": 5878.0,
+            "max": 11577
+          }
+        },
+        "homepage_baseline": {
+          "pages_audited": 116,
+          "csp_security": {
+            "missing_csp_header": {
+              "count": 91,
+              "denominator": 116,
+              "pct": 78.45,
+              "ci95_low_pct": 70.12,
+              "ci95_high_pct": 84.95
+            },
+            "missing_csp_effective": {
+              "count": 91,
+              "denominator": 116,
+              "pct": 78.45,
+              "ci95_low_pct": 70.12,
+              "ci95_high_pct": 84.95
+            },
+            "csp_report_only_only": {
+              "count": 0,
+              "denominator": 116,
+              "pct": 0.0,
+              "ci95_low_pct": 0.0,
+              "ci95_high_pct": 3.21
+            },
+            "csp_present_but_weak_unsafe": {
+              "count": 25,
+              "denominator": 116,
+              "pct": 21.55,
+              "ci95_low_pct": 15.05,
+              "ci95_high_pct": 29.88
+            },
+            "missing_or_weak_csp": {
+              "count": 116,
+              "denominator": 116,
+              "pct": 100.0,
+              "ci95_low_pct": 96.79,
+              "ci95_high_pct": 100.0
+            }
+          },
+          "third_party_scripts_and_sri": {
+            "sites_loading_external_scripts": {
+              "count": 77,
+              "denominator": 116,
+              "pct": 66.38,
+              "ci95_low_pct": 57.38,
+              "ci95_high_pct": 74.33
+            },
+            "zero_sri_among_external_script_sites": {
+              "count": 69,
+              "denominator": 77,
+              "pct": 89.61,
+              "ci95_low_pct": 80.82,
+              "ci95_high_pct": 94.64
+            },
+            "partial_sri_among_external_script_sites": {
+              "count": 6,
+              "denominator": 77,
+              "pct": 7.79,
+              "ci95_low_pct": 3.62,
+              "ci95_high_pct": 15.98
+            },
+            "full_sri_among_external_script_sites": {
+              "count": 2,
+              "denominator": 77,
+              "pct": 2.6,
+              "ci95_low_pct": 0.72,
+              "ci95_high_pct": 8.98
+            },
+            "script_level_sri_coverage": {
+              "count": 9,
+              "denominator": 280,
+              "pct": 3.21,
+              "ci95_low_pct": 1.7,
+              "ci95_high_pct": 5.99
+            },
+            "total_external_scripts_observed": 280,
+            "total_first_party_scripts_observed": 2486,
+            "external_scripts_per_site": {
+              "n": 116,
+              "mean": 2.41,
+              "median": 1.0,
+              "p90": 6.0,
+              "max": 38
+            },
+            "external_scripts_per_site_with_ext": {
+              "n": 77,
+              "mean": 3.64,
+              "median": 2.0,
+              "p90": 7.0,
+              "max": 38
+            },
+            "external_domains_per_site": {
+              "n": 116,
+              "mean": 1.56,
+              "median": 1.0,
+              "p90": 3.0,
+              "max": 7
+            },
+            "ecosystem_presence_rate": {
+              "Google Tags / Analytics / Ads": {
+                "count": 55,
+                "denominator": 116,
+                "pct": 47.41,
+                "ci95_low_pct": 38.56,
+                "ci95_high_pct": 56.44
+              },
+              "Other Third-Party Script Domains": {
+                "count": 46,
+                "denominator": 116,
+                "pct": 39.66,
+                "ci95_low_pct": 31.22,
+                "ci95_high_pct": 48.75
+              },
+              "Public JS CDNs (cdnjs/jsdelivr/unpkg/jQuery)": {
+                "count": 18,
+                "denominator": 116,
+                "pct": 15.52,
+                "ci95_low_pct": 10.05,
+                "ci95_high_pct": 23.2
+              },
+              "Cloudflare Insights / Security Scripts": {
+                "count": 4,
+                "denominator": 116,
+                "pct": 3.45,
+                "ci95_low_pct": 1.35,
+                "ci95_high_pct": 8.53
+              },
+              "Session Replay / Analytics / Marketing": {
+                "count": 3,
+                "denominator": 116,
+                "pct": 2.59,
+                "ci95_low_pct": 0.88,
+                "ci95_high_pct": 7.33
+              },
+              "Payment & Checkout SDKs (Stripe/PayPal/Klarna/Square)": {
+                "count": 3,
+                "denominator": 116,
+                "pct": 2.59,
+                "ci95_low_pct": 0.88,
+                "ci95_high_pct": 7.33
+              },
+              "Meta / Facebook Pixel & SDK": {
+                "count": 1,
+                "denominator": 116,
+                "pct": 0.86,
+                "ci95_low_pct": 0.15,
+                "ci95_high_pct": 4.72
+              }
+            }
+          },
+          "security_headers_missing": {
+            "missing_hsts": {
+              "count": 77,
+              "denominator": 116,
+              "pct": 66.38,
+              "ci95_low_pct": 57.38,
+              "ci95_high_pct": 74.33
+            },
+            "missing_x_frame_options": {
+              "count": 88,
+              "denominator": 116,
+              "pct": 75.86,
+              "ci95_low_pct": 67.33,
+              "ci95_high_pct": 82.74
+            },
+            "missing_clickjacking_protection": {
+              "count": 87,
+              "denominator": 116,
+              "pct": 75.0,
+              "ci95_low_pct": 66.4,
+              "ci95_high_pct": 81.99
+            },
+            "missing_x_content_type_options": {
+              "count": 81,
+              "denominator": 116,
+              "pct": 69.83,
+              "ci95_low_pct": 60.95,
+              "ci95_high_pct": 77.43
+            },
+            "missing_referrer_policy": {
+              "count": 94,
+              "denominator": 116,
+              "pct": 81.03,
+              "ci95_low_pct": 72.95,
+              "ci95_high_pct": 87.13
+            },
+            "missing_permissions_policy": {
+              "count": 95,
+              "denominator": 116,
+              "pct": 81.9,
+              "ci95_low_pct": 73.9,
+              "ci95_high_pct": 87.84
+            }
+          },
+          "pci_dss_composite_exposure": {
+            "no_csp_and_zero_sri_among_all": {
+              "count": 58,
+              "denominator": 116,
+              "pct": 50.0,
+              "ci95_low_pct": 41.05,
+              "ci95_high_pct": 58.95
+            },
+            "no_csp_and_zero_sri_among_ext_sites": {
+              "count": 58,
+              "denominator": 77,
+              "pct": 75.32,
+              "ci95_low_pct": 64.65,
+              "ci95_high_pct": 83.6
+            },
+            "missing_hsts_or_xfo": {
+              "count": 92,
+              "denominator": 116,
+              "pct": 79.31,
+              "ci95_low_pct": 71.06,
+              "ci95_high_pct": 85.68
+            },
+            "missing_both_hsts_and_clickjacking": {
+              "count": 72,
+              "denominator": 116,
+              "pct": 62.07,
+              "ci95_low_pct": 52.99,
+              "ci95_high_pct": 70.38
+            }
+          },
+          "truncated_over_256kb": {
+            "count": 43,
+            "denominator": 116,
+            "pct": 37.07,
+            "ci95_low_pct": 28.83,
+            "ci95_high_pct": 46.14
+          },
+          "latency_ms": {
+            "n": 116,
+            "mean": 3122.33,
+            "median": 2414.0,
+            "p90": 6545.0,
+            "max": 10166
+          }
+        }
+      },
+      "b2b_saas": {
+        "counts": {
+          "total_sampled": 100,
+          "waf_blocked": 10,
+          "evaluable_non_waf": 90,
+          "hard_unreachable": 7,
+          "non_live_site": 0,
+          "live_200": 83,
+          "pre_checkout_or_pricing_audited": 16,
+          "homepage_fallback_audited": 67
+        },
+        "reachability_rates": {
+          "waf_blocked_of_sampled": {
+            "count": 10,
+            "denominator": 100,
+            "pct": 10.0,
+            "ci95_low_pct": 5.52,
+            "ci95_high_pct": 17.44
+          },
+          "live_of_evaluable": {
+            "count": 83,
+            "denominator": 90,
+            "pct": 92.22,
+            "ci95_low_pct": 84.81,
+            "ci95_high_pct": 96.18
+          },
+          "pre_checkout_discovery_of_live": {
+            "count": 16,
+            "denominator": 83,
+            "pct": 19.28,
+            "ci95_low_pct": 12.23,
+            "ci95_high_pct": 29.04
+          }
+        },
+        "primary_paypage_surface": {
+          "pages_audited": 83,
+          "csp_security": {
+            "missing_csp_header": {
+              "count": 56,
+              "denominator": 83,
+              "pct": 67.47,
+              "ci95_low_pct": 56.81,
+              "ci95_high_pct": 76.58
+            },
+            "missing_csp_effective": {
+              "count": 55,
+              "denominator": 83,
+              "pct": 66.27,
+              "ci95_low_pct": 55.58,
+              "ci95_high_pct": 75.52
+            },
+            "csp_report_only_only": {
+              "count": 3,
+              "denominator": 83,
+              "pct": 3.61,
+              "ci95_low_pct": 1.24,
+              "ci95_high_pct": 10.1
+            },
+            "csp_present_but_weak_unsafe": {
+              "count": 27,
+              "denominator": 83,
+              "pct": 32.53,
+              "ci95_low_pct": 23.42,
+              "ci95_high_pct": 43.19
+            },
+            "missing_or_weak_csp": {
+              "count": 82,
+              "denominator": 83,
+              "pct": 98.8,
+              "ci95_low_pct": 93.49,
+              "ci95_high_pct": 99.79
+            }
+          },
+          "third_party_scripts_and_sri": {
+            "sites_loading_external_scripts": {
+              "count": 49,
+              "denominator": 83,
+              "pct": 59.04,
+              "ci95_low_pct": 48.29,
+              "ci95_high_pct": 68.99
+            },
+            "zero_sri_among_external_script_sites": {
+              "count": 34,
+              "denominator": 49,
+              "pct": 69.39,
+              "ci95_low_pct": 55.47,
+              "ci95_high_pct": 80.48
+            },
+            "partial_sri_among_external_script_sites": {
+              "count": 13,
+              "denominator": 49,
+              "pct": 26.53,
+              "ci95_low_pct": 16.21,
+              "ci95_high_pct": 40.26
+            },
+            "full_sri_among_external_script_sites": {
+              "count": 2,
+              "denominator": 49,
+              "pct": 4.08,
+              "ci95_low_pct": 1.13,
+              "ci95_high_pct": 13.71
+            },
+            "script_level_sri_coverage": {
+              "count": 44,
+              "denominator": 217,
+              "pct": 20.28,
+              "ci95_low_pct": 15.47,
+              "ci95_high_pct": 26.12
+            },
+            "total_external_scripts_observed": 217,
+            "total_first_party_scripts_observed": 791,
+            "external_scripts_per_site": {
+              "n": 83,
+              "mean": 2.61,
+              "median": 1.0,
+              "p90": 8.0,
+              "max": 24
+            },
+            "external_scripts_per_site_with_ext": {
+              "n": 49,
+              "mean": 4.43,
+              "median": 3.0,
+              "p90": 10.0,
+              "max": 24
+            },
+            "external_domains_per_site": {
+              "n": 83,
+              "mean": 1.6,
+              "median": 1.0,
+              "p90": 4.0,
+              "max": 8
+            },
+            "ecosystem_presence_rate": {
+              "Other Third-Party Script Domains": {
+                "count": 37,
+                "denominator": 83,
+                "pct": 44.58,
+                "ci95_low_pct": 34.36,
+                "ci95_high_pct": 55.27
+              },
+              "Public JS CDNs (cdnjs/jsdelivr/unpkg/jQuery)": {
+                "count": 19,
+                "denominator": 83,
+                "pct": 22.89,
+                "ci95_low_pct": 15.17,
+                "ci95_high_pct": 33.01
+              },
+              "Google Tags / Analytics / Ads": {
+                "count": 11,
+                "denominator": 83,
+                "pct": 13.25,
+                "ci95_low_pct": 7.56,
+                "ci95_high_pct": 22.19
+              },
+              "Session Replay / Analytics / Marketing": {
+                "count": 6,
+                "denominator": 83,
+                "pct": 7.23,
+                "ci95_low_pct": 3.36,
+                "ci95_high_pct": 14.89
+              },
+              "Chat / Support / CRM Widgets": {
+                "count": 4,
+                "denominator": 83,
+                "pct": 4.82,
+                "ci95_low_pct": 1.89,
+                "ci95_high_pct": 11.75
+              },
+              "Cloudflare Insights / Security Scripts": {
+                "count": 3,
+                "denominator": 83,
+                "pct": 3.61,
+                "ci95_low_pct": 1.24,
+                "ci95_high_pct": 10.1
+              }
+            }
+          },
+          "security_headers_missing": {
+            "missing_hsts": {
+              "count": 28,
+              "denominator": 83,
+              "pct": 33.73,
+              "ci95_low_pct": 24.48,
+              "ci95_high_pct": 44.42
+            },
+            "missing_x_frame_options": {
+              "count": 50,
+              "denominator": 83,
+              "pct": 60.24,
+              "ci95_low_pct": 49.48,
+              "ci95_high_pct": 70.09
+            },
+            "missing_clickjacking_protection": {
+              "count": 45,
+              "denominator": 83,
+              "pct": 54.22,
+              "ci95_low_pct": 43.55,
+              "ci95_high_pct": 64.51
+            },
+            "missing_x_content_type_options": {
+              "count": 40,
+              "denominator": 83,
+              "pct": 48.19,
+              "ci95_low_pct": 37.76,
+              "ci95_high_pct": 58.78
+            },
+            "missing_referrer_policy": {
+              "count": 62,
+              "denominator": 83,
+              "pct": 74.7,
+              "ci95_low_pct": 64.4,
+              "ci95_high_pct": 82.81
+            },
+            "missing_permissions_policy": {
+              "count": 71,
+              "denominator": 83,
+              "pct": 85.54,
+              "ci95_low_pct": 76.41,
+              "ci95_high_pct": 91.53
+            }
+          },
+          "pci_dss_composite_exposure": {
+            "no_csp_and_zero_sri_among_all": {
+              "count": 23,
+              "denominator": 83,
+              "pct": 27.71,
+              "ci95_low_pct": 19.23,
+              "ci95_high_pct": 38.16
+            },
+            "no_csp_and_zero_sri_among_ext_sites": {
+              "count": 23,
+              "denominator": 49,
+              "pct": 46.94,
+              "ci95_low_pct": 33.7,
+              "ci95_high_pct": 60.62
+            },
+            "missing_hsts_or_xfo": {
+              "count": 56,
+              "denominator": 83,
+              "pct": 67.47,
+              "ci95_low_pct": 56.81,
+              "ci95_high_pct": 76.58
+            },
+            "missing_both_hsts_and_clickjacking": {
+              "count": 20,
+              "denominator": 83,
+              "pct": 24.1,
+              "ci95_low_pct": 16.17,
+              "ci95_high_pct": 34.31
+            }
+          },
+          "truncated_over_256kb": {
+            "count": 32,
+            "denominator": 83,
+            "pct": 38.55,
+            "ci95_low_pct": 28.81,
+            "ci95_high_pct": 49.31
+          },
+          "latency_ms": {
+            "n": 83,
+            "mean": 2202.14,
+            "median": 2239.0,
+            "p90": 3427.0,
+            "max": 4630
+          }
+        },
+        "dedicated_pre_checkout_subset": {
+          "pages_audited": 16,
+          "csp_security": {
+            "missing_csp_header": {
+              "count": 9,
+              "denominator": 16,
+              "pct": 56.25,
+              "ci95_low_pct": 33.18,
+              "ci95_high_pct": 76.9
+            },
+            "missing_csp_effective": {
+              "count": 9,
+              "denominator": 16,
+              "pct": 56.25,
+              "ci95_low_pct": 33.18,
+              "ci95_high_pct": 76.9
+            },
+            "csp_report_only_only": {
+              "count": 1,
+              "denominator": 16,
+              "pct": 6.25,
+              "ci95_low_pct": 1.11,
+              "ci95_high_pct": 28.33
+            },
+            "csp_present_but_weak_unsafe": {
+              "count": 7,
+              "denominator": 16,
+              "pct": 43.75,
+              "ci95_low_pct": 23.1,
+              "ci95_high_pct": 66.82
+            },
+            "missing_or_weak_csp": {
+              "count": 16,
+              "denominator": 16,
+              "pct": 100.0,
+              "ci95_low_pct": 80.64,
+              "ci95_high_pct": 100.0
+            }
+          },
+          "third_party_scripts_and_sri": {
+            "sites_loading_external_scripts": {
+              "count": 8,
+              "denominator": 16,
+              "pct": 50.0,
+              "ci95_low_pct": 28.0,
+              "ci95_high_pct": 72.0
+            },
+            "zero_sri_among_external_script_sites": {
+              "count": 5,
+              "denominator": 8,
+              "pct": 62.5,
+              "ci95_low_pct": 30.57,
+              "ci95_high_pct": 86.32
+            },
+            "partial_sri_among_external_script_sites": {
+              "count": 2,
+              "denominator": 8,
+              "pct": 25.0,
+              "ci95_low_pct": 7.15,
+              "ci95_high_pct": 59.07
+            },
+            "full_sri_among_external_script_sites": {
+              "count": 1,
+              "denominator": 8,
+              "pct": 12.5,
+              "ci95_low_pct": 2.24,
+              "ci95_high_pct": 47.09
+            },
+            "script_level_sri_coverage": {
+              "count": 7,
+              "denominator": 30,
+              "pct": 23.33,
+              "ci95_low_pct": 11.79,
+              "ci95_high_pct": 40.93
+            },
+            "total_external_scripts_observed": 30,
+            "total_first_party_scripts_observed": 194,
+            "external_scripts_per_site": {
+              "n": 16,
+              "mean": 1.88,
+              "median": 0.5,
+              "p90": 8.0,
+              "max": 10
+            },
+            "external_scripts_per_site_with_ext": {
+              "n": 8,
+              "mean": 3.75,
+              "median": 3.0,
+              "p90": 10.0,
+              "max": 10
+            },
+            "external_domains_per_site": {
+              "n": 16,
+              "mean": 1.25,
+              "median": 0.5,
+              "p90": 4.0,
+              "max": 5
+            },
+            "ecosystem_presence_rate": {
+              "Other Third-Party Script Domains": {
+                "count": 4,
+                "denominator": 16,
+                "pct": 25.0,
+                "ci95_low_pct": 10.18,
+                "ci95_high_pct": 49.5
+              },
+              "Public JS CDNs (cdnjs/jsdelivr/unpkg/jQuery)": {
+                "count": 3,
+                "denominator": 16,
+                "pct": 18.75,
+                "ci95_low_pct": 6.59,
+                "ci95_high_pct": 43.01
+              },
+              "Session Replay / Analytics / Marketing": {
+                "count": 2,
+                "denominator": 16,
+                "pct": 12.5,
+                "ci95_low_pct": 3.5,
+                "ci95_high_pct": 36.02
+              },
+              "Chat / Support / CRM Widgets": {
+                "count": 2,
+                "denominator": 16,
+                "pct": 12.5,
+                "ci95_low_pct": 3.5,
+                "ci95_high_pct": 36.02
+              },
+              "Cloudflare Insights / Security Scripts": {
+                "count": 1,
+                "denominator": 16,
+                "pct": 6.25,
+                "ci95_low_pct": 1.11,
+                "ci95_high_pct": 28.33
+              }
+            }
+          },
+          "security_headers_missing": {
+            "missing_hsts": {
+              "count": 3,
+              "denominator": 16,
+              "pct": 18.75,
+              "ci95_low_pct": 6.59,
+              "ci95_high_pct": 43.01
+            },
+            "missing_x_frame_options": {
+              "count": 8,
+              "denominator": 16,
+              "pct": 50.0,
+              "ci95_low_pct": 28.0,
+              "ci95_high_pct": 72.0
+            },
+            "missing_clickjacking_protection": {
+              "count": 7,
+              "denominator": 16,
+              "pct": 43.75,
+              "ci95_low_pct": 23.1,
+              "ci95_high_pct": 66.82
+            },
+            "missing_x_content_type_options": {
+              "count": 7,
+              "denominator": 16,
+              "pct": 43.75,
+              "ci95_low_pct": 23.1,
+              "ci95_high_pct": 66.82
+            },
+            "missing_referrer_policy": {
+              "count": 9,
+              "denominator": 16,
+              "pct": 56.25,
+              "ci95_low_pct": 33.18,
+              "ci95_high_pct": 76.9
+            },
+            "missing_permissions_policy": {
+              "count": 13,
+              "denominator": 16,
+              "pct": 81.25,
+              "ci95_low_pct": 56.99,
+              "ci95_high_pct": 93.41
+            }
+          },
+          "pci_dss_composite_exposure": {
+            "no_csp_and_zero_sri_among_all": {
+              "count": 3,
+              "denominator": 16,
+              "pct": 18.75,
+              "ci95_low_pct": 6.59,
+              "ci95_high_pct": 43.01
+            },
+            "no_csp_and_zero_sri_among_ext_sites": {
+              "count": 3,
+              "denominator": 8,
+              "pct": 37.5,
+              "ci95_low_pct": 13.68,
+              "ci95_high_pct": 69.43
+            },
+            "missing_hsts_or_xfo": {
+              "count": 9,
+              "denominator": 16,
+              "pct": 56.25,
+              "ci95_low_pct": 33.18,
+              "ci95_high_pct": 76.9
+            },
+            "missing_both_hsts_and_clickjacking": {
+              "count": 1,
+              "denominator": 16,
+              "pct": 6.25,
+              "ci95_low_pct": 1.11,
+              "ci95_high_pct": 28.33
+            }
+          },
+          "truncated_over_256kb": {
+            "count": 11,
+            "denominator": 16,
+            "pct": 68.75,
+            "ci95_low_pct": 44.4,
+            "ci95_high_pct": 85.84
+          },
+          "latency_ms": {
+            "n": 16,
+            "mean": 1373.75,
+            "median": 1268.5,
+            "p90": 1869.0,
+            "max": 2105
+          }
+        },
+        "homepage_baseline": {
+          "pages_audited": 83,
+          "csp_security": {
+            "missing_csp_header": {
+              "count": 56,
+              "denominator": 83,
+              "pct": 67.47,
+              "ci95_low_pct": 56.81,
+              "ci95_high_pct": 76.58
+            },
+            "missing_csp_effective": {
+              "count": 55,
+              "denominator": 83,
+              "pct": 66.27,
+              "ci95_low_pct": 55.58,
+              "ci95_high_pct": 75.52
+            },
+            "csp_report_only_only": {
+              "count": 3,
+              "denominator": 83,
+              "pct": 3.61,
+              "ci95_low_pct": 1.24,
+              "ci95_high_pct": 10.1
+            },
+            "csp_present_but_weak_unsafe": {
+              "count": 27,
+              "denominator": 83,
+              "pct": 32.53,
+              "ci95_low_pct": 23.42,
+              "ci95_high_pct": 43.19
+            },
+            "missing_or_weak_csp": {
+              "count": 82,
+              "denominator": 83,
+              "pct": 98.8,
+              "ci95_low_pct": 93.49,
+              "ci95_high_pct": 99.79
+            }
+          },
+          "third_party_scripts_and_sri": {
+            "sites_loading_external_scripts": {
+              "count": 49,
+              "denominator": 83,
+              "pct": 59.04,
+              "ci95_low_pct": 48.29,
+              "ci95_high_pct": 68.99
+            },
+            "zero_sri_among_external_script_sites": {
+              "count": 35,
+              "denominator": 49,
+              "pct": 71.43,
+              "ci95_low_pct": 57.59,
+              "ci95_high_pct": 82.15
+            },
+            "partial_sri_among_external_script_sites": {
+              "count": 12,
+              "denominator": 49,
+              "pct": 24.49,
+              "ci95_low_pct": 14.6,
+              "ci95_high_pct": 38.09
+            },
+            "full_sri_among_external_script_sites": {
+              "count": 2,
+              "denominator": 49,
+              "pct": 4.08,
+              "ci95_low_pct": 1.13,
+              "ci95_high_pct": 13.71
+            },
+            "script_level_sri_coverage": {
+              "count": 42,
+              "denominator": 210,
+              "pct": 20.0,
+              "ci95_low_pct": 15.15,
+              "ci95_high_pct": 25.93
+            },
+            "total_external_scripts_observed": 210,
+            "total_first_party_scripts_observed": 816,
+            "external_scripts_per_site": {
+              "n": 83,
+              "mean": 2.53,
+              "median": 1.0,
+              "p90": 8.0,
+              "max": 24
+            },
+            "external_scripts_per_site_with_ext": {
+              "n": 49,
+              "mean": 4.29,
+              "median": 3.0,
+              "p90": 10.0,
+              "max": 24
+            },
+            "external_domains_per_site": {
+              "n": 83,
+              "mean": 1.57,
+              "median": 1.0,
+              "p90": 4.0,
+              "max": 8
+            },
+            "ecosystem_presence_rate": {
+              "Other Third-Party Script Domains": {
+                "count": 36,
+                "denominator": 83,
+                "pct": 43.37,
+                "ci95_low_pct": 33.24,
+                "ci95_high_pct": 54.09
+              },
+              "Public JS CDNs (cdnjs/jsdelivr/unpkg/jQuery)": {
+                "count": 19,
+                "denominator": 83,
+                "pct": 22.89,
+                "ci95_low_pct": 15.17,
+                "ci95_high_pct": 33.01
+              },
+              "Google Tags / Analytics / Ads": {
+                "count": 12,
+                "denominator": 83,
+                "pct": 14.46,
+                "ci95_low_pct": 8.47,
+                "ci95_high_pct": 23.59
+              },
+              "Session Replay / Analytics / Marketing": {
+                "count": 6,
+                "denominator": 83,
+                "pct": 7.23,
+                "ci95_low_pct": 3.36,
+                "ci95_high_pct": 14.89
+              },
+              "Chat / Support / CRM Widgets": {
+                "count": 3,
+                "denominator": 83,
+                "pct": 3.61,
+                "ci95_low_pct": 1.24,
+                "ci95_high_pct": 10.1
+              },
+              "Cloudflare Insights / Security Scripts": {
+                "count": 3,
+                "denominator": 83,
+                "pct": 3.61,
+                "ci95_low_pct": 1.24,
+                "ci95_high_pct": 10.1
+              }
+            }
+          },
+          "security_headers_missing": {
+            "missing_hsts": {
+              "count": 28,
+              "denominator": 83,
+              "pct": 33.73,
+              "ci95_low_pct": 24.48,
+              "ci95_high_pct": 44.42
+            },
+            "missing_x_frame_options": {
+              "count": 50,
+              "denominator": 83,
+              "pct": 60.24,
+              "ci95_low_pct": 49.48,
+              "ci95_high_pct": 70.09
+            },
+            "missing_clickjacking_protection": {
+              "count": 45,
+              "denominator": 83,
+              "pct": 54.22,
+              "ci95_low_pct": 43.55,
+              "ci95_high_pct": 64.51
+            },
+            "missing_x_content_type_options": {
+              "count": 40,
+              "denominator": 83,
+              "pct": 48.19,
+              "ci95_low_pct": 37.76,
+              "ci95_high_pct": 58.78
+            },
+            "missing_referrer_policy": {
+              "count": 62,
+              "denominator": 83,
+              "pct": 74.7,
+              "ci95_low_pct": 64.4,
+              "ci95_high_pct": 82.81
+            },
+            "missing_permissions_policy": {
+              "count": 71,
+              "denominator": 83,
+              "pct": 85.54,
+              "ci95_low_pct": 76.41,
+              "ci95_high_pct": 91.53
+            }
+          },
+          "pci_dss_composite_exposure": {
+            "no_csp_and_zero_sri_among_all": {
+              "count": 23,
+              "denominator": 83,
+              "pct": 27.71,
+              "ci95_low_pct": 19.23,
+              "ci95_high_pct": 38.16
+            },
+            "no_csp_and_zero_sri_among_ext_sites": {
+              "count": 23,
+              "denominator": 49,
+              "pct": 46.94,
+              "ci95_low_pct": 33.7,
+              "ci95_high_pct": 60.62
+            },
+            "missing_hsts_or_xfo": {
+              "count": 56,
+              "denominator": 83,
+              "pct": 67.47,
+              "ci95_low_pct": 56.81,
+              "ci95_high_pct": 76.58
+            },
+            "missing_both_hsts_and_clickjacking": {
+              "count": 20,
+              "denominator": 83,
+              "pct": 24.1,
+              "ci95_low_pct": 16.17,
+              "ci95_high_pct": 34.31
+            }
+          },
+          "truncated_over_256kb": {
+            "count": 31,
+            "denominator": 83,
+            "pct": 37.35,
+            "ci95_low_pct": 27.72,
+            "ci95_high_pct": 48.1
+          },
+          "latency_ms": {
+            "n": 83,
+            "mean": 2334.31,
+            "median": 2464.0,
+            "p90": 3427.0,
+            "max": 4630
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,453 @@
+{
+  "generated_at_utc": "2027-01-01T06:21:10Z",
+  "site": {
+    "name": "Noctua Open Data & Agentic Ecosystem Index",
+    "short_name": "Noctua Data Index",
+    "edition": "2026–2027",
+    "base_url": "https://kkhomej33-netizen.github.io/noctua-open-index",
+    "publisher": "NOCTUA (Independent AI-Assisted Data Project)",
+    "github_repo": "https://github.com/kkhomej33-netizen/noctua-b2b-mcp",
+    "apify_profile": "https://apify.com/kkhome",
+    "glama_mcp": "https://glama.ai/mcp/servers/kkhomej33-netizen/noctua-b2b-mcp",
+    "devto_profile": "https://dev.to/noctuadata",
+    "devto_series": "https://dev.to/noctuadata/series/46850",
+    "awesome_mcp_pr": "https://github.com/punkpeye/awesome-mcp-servers/pull/19753",
+    "license": "CC BY 4.0 (Data Insights & Aggregated Tables)"
+  },
+  "cognizant_ecosystem": {
+    "name": "NOCTUA OpenGTM Mesh (Open Agentic Web MVP Profile 0.3)",
+    "live_url": "https://kkhomej33-netizen.github.io/noctua-agentic-mesh/",
+    "repo_url": "https://github.com/kkhomej33-netizen/noctua-agentic-mesh",
+    "devpost_url": "https://devpost.com/software/noctua-opengtm-mesh",
+    "youtube_demo_url": "https://youtu.be/46vS2elMbBU",
+    "directory_pr_url": "https://github.com/cognizant-ai-labs/agentic-web/pull/503",
+    "summary": "4-node federated Open Agentic Web workbench (100% static client-side, BYOK LLM, zero PII) merged into cognizant-ai-labs/agentic-web official directory (PR #503)."
+  },
+  "public_actors_count": 9,
+  "actors": [
+    {
+      "slug": "kkhome/store-tech-leads",
+      "actor_id": "XRkQ0wn1S4Dnw6SLJ",
+      "name": "Store Tech & Leads Finder",
+      "group": "core_flagship",
+      "badge": "Core Commerce · v2.0",
+      "icon": "",
+      "memory_mb": 256,
+      "standby_mcp": false,
+      "mcp_tool": "discover_ecommerce_store_leads",
+      "pricing_label": "$2.00 / 1K verified stores (Pay-Per-Event)",
+      "store_url": "https://apify.com/kkhome/store-tech-leads",
+      "task_url": "https://apify.com/kkhome/store-tech-leads/examples/us-shopify-woocommerce-klaviyo-emails",
+      "task_label": "Run US Shopify/Woo + Klaviyo Email Template",
+      "cta_headline": "Export the full live 68,113+ e-commerce store directory with verified emails",
+      "cta_body": "Filter by platform (Shopify / WooCommerce), required or missing SaaS apps, Shopify Plus signals, estimated monthly tech spend, country, and catalog median price — billed strictly per delivered store on Apify.",
+      "public_tasks_count": 10,
+      "public_tasks": [
+        {
+          "id": "yxkgu8aDOlY6gXaKd",
+          "slug": "us-shopify-woocommerce-klaviyo-emails",
+          "title": "US Shopify & WooCommerce Stores Using Klaviyo (Verified Emails)",
+          "url": "https://apify.com/kkhome/store-tech-leads/examples/us-shopify-woocommerce-klaviyo-emails"
+        },
+        {
+          "id": "wJvPMNDc8Ncijaaea",
+          "slug": "woocommerce-store-leads-verified-emails",
+          "title": "WooCommerce Store Leads With Verified Emails & Tech Stack",
+          "url": "https://apify.com/kkhome/store-tech-leads/examples/woocommerce-store-leads-verified-emails"
+        },
+        {
+          "id": "CpUByk7LXEMkkZKy6",
+          "slug": "shopify-plus-missing-tiktok-pixel-leads",
+          "title": "US Shopify Plus Stores Missing TikTok Pixel (Ad Agency Leads)",
+          "url": "https://apify.com/kkhome/store-tech-leads/examples/shopify-plus-missing-tiktok-pixel-leads"
+        },
+        {
+          "id": "WgYmzShX64H9SRVUw",
+          "slug": "shopify-high-spend-gorgias-recharge-leads",
+          "title": "High-Spend Shopify Stores Using Gorgias ($150+/mo SaaS Tier)",
+          "url": "https://apify.com/kkhome/store-tech-leads/examples/shopify-high-spend-gorgias-recharge-leads"
+        }
+      ]
+    },
+    {
+      "slug": "kkhome/unified-ats-jobs",
+      "actor_id": "7wRdfdC3bO1TaAiW7",
+      "name": "Unified Multi-ATS Jobs & Tech Signals",
+      "group": "core_flagship",
+      "badge": "Core Hiring · 7 ATS",
+      "icon": "",
+      "memory_mb": 256,
+      "standby_mcp": false,
+      "mcp_tool": "search_ats_jobs",
+      "pricing_label": "$1.50 / 1K live jobs (Pay-Per-Event)",
+      "store_url": "https://apify.com/kkhome/unified-ats-jobs",
+      "task_url": "https://apify.com/kkhome/unified-ats-jobs/examples/ai-engineering-hiring-signals-multi-ats",
+      "task_label": "Run AI Engineering Multi-ATS Template",
+      "cta_headline": "Query 780,757+ live roles across 4,064 verified employers & 7 ATS platforms",
+      "cta_body": "Pull fresh jobs from Greenhouse, Ashby, Lever, Workday, SmartRecruiters, Workable, and Recruitee with incremental postedWithinDays deduplication, company domains, salary ranges, and 90+ B2B/AI tech signals.",
+      "public_tasks_count": 4,
+      "public_tasks": [
+        {
+          "id": "sSygyUqBdXLqwc9sr",
+          "slug": "ai-engineering-hiring-signals-multi-ats",
+          "title": "AI & Engineering Hiring Signals: Workday, Ashby & Greenhouse",
+          "url": "https://apify.com/kkhome/unified-ats-jobs/examples/ai-engineering-hiring-signals-multi-ats"
+        },
+        {
+          "id": "kDsUzut8zpTpCwg8E",
+          "slug": "greenhouse-jobs-batch-api-tech-signals",
+          "title": "Greenhouse Jobs Batch API: Live Roles, Salaries & Tech",
+          "url": "https://apify.com/kkhome/unified-ats-jobs/examples/greenhouse-jobs-batch-api-tech-signals"
+        }
+      ]
+    },
+    {
+      "slug": "kkhome/workday-jobs-scraper",
+      "actor_id": "wku5ZGqBJ8WY7MAva",
+      "name": "Workday Jobs Scraper (Enterprise Edition)",
+      "group": "core_flagship",
+      "badge": "Enterprise CXS JSON",
+      "icon": "",
+      "memory_mb": 256,
+      "standby_mcp": false,
+      "mcp_tool": "search_workday_jobs",
+      "pricing_label": "$1.00 / 1K Workday jobs (Pay-Per-Event)",
+      "store_url": "https://apify.com/kkhome/workday-jobs-scraper",
+      "task_url": "https://apify.com/kkhome/workday-jobs-scraper/examples/fortune-500-workday-ai-engineering-jobs",
+      "task_label": "Run Fortune 500 Workday AI Roles Template",
+      "cta_headline": "Stream live enterprise requisitions from 1,514 verified Workday portals",
+      "cta_body": "Resolve company names, bare domains, or myworkdayjobs.com portals automatically with zero headless browser bloat, cross-run deduplication, normalized salaries, and 60+ tech stack signals.",
+      "public_tasks_count": 4,
+      "public_tasks": [
+        {
+          "id": "250LYC2dPGH4HBhzM",
+          "slug": "fortune-500-workday-ai-engineering-jobs",
+          "title": "Workday AI & Engineering Jobs: NVIDIA, Salesforce, Adobe",
+          "url": "https://apify.com/kkhome/workday-jobs-scraper/examples/fortune-500-workday-ai-engineering-jobs"
+        },
+        {
+          "id": "oHeedyzHB5gmFWMhK",
+          "slug": "us-workday-jobs-150k-salary-filter",
+          "title": "US Workday Jobs Paying $150K+ With Full JDs & Tech Signals",
+          "url": "https://apify.com/kkhome/workday-jobs-scraper/examples/us-workday-jobs-150k-salary-filter"
+        }
+      ]
+    },
+    {
+      "slug": "kkhome/shopify-chrome-app-reviews",
+      "actor_id": "rVeVcis26f9w4RdRs",
+      "name": "Shopify, Chrome & WordPress App Reviews + Merchant Domains",
+      "group": "core_flagship",
+      "badge": "3-in-1 SaaS Reviews",
+      "icon": "",
+      "memory_mb": 256,
+      "standby_mcp": false,
+      "mcp_tool": "extract_app_reviews_and_churn_leads",
+      "pricing_label": "$1.00 / 1K reviews (Pay-Per-Event)",
+      "store_url": "https://apify.com/kkhome/shopify-chrome-app-reviews",
+      "task_url": "https://apify.com/kkhome/shopify-chrome-app-reviews/examples/shopify-app-churn-leads-with-emails",
+      "task_label": "Run Shopify App Churn Leads Template",
+      "cta_headline": "Turn competitor 1-to-3 star Shopify app reviews into verified merchant domains & emails",
+      "cta_body": "Extract reviews across Shopify App Store, Chrome Web Store, and WordPress.org Plugins, classify 8 churn/pain categories, and resolve unhappy Shopify reviewers to live store domains and public contact emails.",
+      "public_tasks_count": 4,
+      "public_tasks": [
+        {
+          "id": "lcfsQTh9dUzu2XxcJ",
+          "slug": "shopify-app-churn-leads-with-emails",
+          "title": "Klaviyo & Gorgias 1-3 Star Churn Leads & Shopify Store Emails",
+          "url": "https://apify.com/kkhome/shopify-chrome-app-reviews/examples/shopify-app-churn-leads-with-emails"
+        },
+        {
+          "id": "fhCl4KzD8v3z8lKDb",
+          "slug": "shopify-app-store-category-benchmark",
+          "title": "Shopify App Store Category Benchmark & Built for Shopify Audit",
+          "url": "https://apify.com/kkhome/shopify-chrome-app-reviews/examples/shopify-app-store-category-benchmark"
+        }
+      ]
+    },
+    {
+      "slug": "kkhome/google-ads-transparency-scraper",
+      "actor_id": "xXOoudODDNVOBIpWW",
+      "name": "Google Ads Transparency Scraper & Monitor",
+      "group": "new_2027_flagship",
+      "badge": "2027 Flagship · Standby MCP",
+      "icon": "assets/icons/google-ads-transparency.jpg",
+      "memory_mb": 256,
+      "standby_mcp": true,
+      "standby_url": "https://kkhome--google-ads-transparency-scraper.apify.actor",
+      "mcp_tool": "monitor_google_ads_transparency",
+      "pricing_label": "$0.95 → $0.65 / 1K ads (+$0.002 start)",
+      "store_url": "https://apify.com/kkhome/google-ads-transparency-scraper",
+      "task_url": "https://apify.com/kkhome/google-ads-transparency-scraper/examples/google-ads-transparency-by-domain",
+      "task_label": "Run Google Ads by Domain Template",
+      "cta_headline": "Monitor competitor Search, Display & YouTube ads in real time at $0.65–$0.95 / 1K",
+      "cta_body": "256 MB pure-HTTP Google Ads Transparency Center engine with EU DSA impression ranges, cross-run onlyNewAds KVS deduplication, native Standby /mcp + OpenAPI 3.0.0 API, and optional 64 KB direct landing-page UTM & pixel enrichment.",
+      "public_tasks_count": 4,
+      "public_tasks": [
+        {
+          "id": "LJrK34ihSRP4vanee",
+          "slug": "google-ads-transparency-by-domain",
+          "title": "Google Ads Transparency Creatives by Domain (Search, Display & Video)",
+          "url": "https://apify.com/kkhome/google-ads-transparency-scraper/examples/google-ads-transparency-by-domain"
+        },
+        {
+          "id": "M5W1Yqc1eBkfUCd0E",
+          "slug": "google-ads-competitor-video-ads",
+          "title": "Google & YouTube Competitor Video Ads Tracker",
+          "url": "https://apify.com/kkhome/google-ads-transparency-scraper/examples/google-ads-competitor-video-ads"
+        },
+        {
+          "id": "03KG4lhBHjAr6US9l",
+          "slug": "google-ads-eu-dsa-monitor",
+          "title": "EU DSA Google Ads Impression Ranges & Compliance Monitor",
+          "url": "https://apify.com/kkhome/google-ads-transparency-scraper/examples/google-ads-eu-dsa-monitor"
+        },
+        {
+          "id": "fPE2gZDREhTiUbjEw",
+          "slug": "google-ads-landing-page-utm-audit",
+          "title": "Google Ads Landing-Page UTM & Ad Pixel Audit (Direct 64KB)",
+          "url": "https://apify.com/kkhome/google-ads-transparency-scraper/examples/google-ads-landing-page-utm-audit"
+        }
+      ]
+    },
+    {
+      "slug": "kkhome/google-play-reviews-scraper",
+      "actor_id": "WMmQz1FnJfqcuGGpt",
+      "name": "Google Play & Apple App Store Reviews Scraper & Monitor",
+      "group": "new_2027_flagship",
+      "badge": "2027 Flagship · Standby MCP",
+      "icon": "assets/icons/google-play-reviews.jpg",
+      "memory_mb": 256,
+      "standby_mcp": true,
+      "standby_url": "https://kkhome--google-play-reviews-scraper.apify.actor",
+      "mcp_tool": "monitor_app_store_reviews",
+      "pricing_label": "$0.30 / 1K reviews (+$0.003 start)",
+      "store_url": "https://apify.com/kkhome/google-play-reviews-scraper",
+      "task_url": "https://apify.com/kkhome/google-play-reviews-scraper/examples/google-play-1-to-3-star-churn-monitor",
+      "task_label": "Run 1–3 Star Churn Radar Template",
+      "cta_headline": "Track Android & iOS 1–3 star churn spikes and crash regressions at $0.30 / 1K",
+      "cta_body": "Unified 256 MB pure-HTTP dual-store engine auto-detecting Google Play package IDs and Apple App Store numeric IDs, with 7 zero-LLM multilingual pain tags, version crash regression detection, onlyNewReviews deduplication, and Standby /mcp + OpenAPI 3.0.0.",
+      "public_tasks_count": 4,
+      "public_tasks": [
+        {
+          "id": "GsoQuPyvJzrVSVoDl",
+          "slug": "google-play-1-to-3-star-churn-monitor",
+          "title": "Google Play 1-3 Star Churn & Complaint Monitor",
+          "url": "https://apify.com/kkhome/google-play-reviews-scraper/examples/google-play-1-to-3-star-churn-monitor"
+        },
+        {
+          "id": "JG6D9qG0VCrRzFr8k",
+          "slug": "apple-app-store-competitor-reviews",
+          "title": "Apple App Store Competitor Negative Reviews Extractor",
+          "url": "https://apify.com/kkhome/google-play-reviews-scraper/examples/apple-app-store-competitor-reviews"
+        },
+        {
+          "id": "mTlVacnNV8Uep6T9T",
+          "slug": "ios-android-dual-store-pain-tracker",
+          "title": "iOS & Android Dual-Store Unified Pain-Tag Tracker",
+          "url": "https://apify.com/kkhome/google-play-reviews-scraper/examples/ios-android-dual-store-pain-tracker"
+        },
+        {
+          "id": "Gb95CWE9iOrreyQwn",
+          "slug": "app-version-crash-regression-monitor",
+          "title": "Mobile App Version Crash Regression Monitor (1-2 Star)",
+          "url": "https://apify.com/kkhome/google-play-reviews-scraper/examples/app-version-crash-regression-monitor"
+        }
+      ]
+    },
+    {
+      "slug": "kkhome/youtube-channel-comments-monitor",
+      "actor_id": "jzPmzzea8LSCZgymA",
+      "name": "YouTube Channel & Comments Monitor + Buyer Intent",
+      "group": "new_2027_flagship",
+      "badge": "2027 Flagship · Standby MCP",
+      "icon": "assets/icons/youtube-channel-comments-monitor.jpg",
+      "memory_mb": 256,
+      "standby_mcp": true,
+      "standby_url": "https://kkhome--youtube-channel-comments-monitor.apify.actor",
+      "mcp_tool": "monitor_youtube_channels_comments",
+      "pricing_label": "$0.80 → $0.45 / 1K items (+$0.002 start)",
+      "store_url": "https://apify.com/kkhome/youtube-channel-comments-monitor",
+      "task_url": "https://apify.com/kkhome/youtube-channel-comments-monitor/examples/youtube-buyer-intent-lead-radar",
+      "task_label": "Run YouTube Buyer-Intent Radar Template",
+      "cta_headline": "Surface YouTube buyer-intent leads & competitor complaints via pure-HTTP Innertube",
+      "cta_body": "256 MB pure-HTTP YouTube monitor that switches comments to Newest-first automatically, scores 0–100 buyer_intent and pain_point urgency with zero LLM cost, deduplicates across runs via Named KVS, and ships native Standby /mcp + OpenAPI 3.0.0.",
+      "public_tasks_count": 4,
+      "public_tasks": [
+        {
+          "id": "W9xxF2J1ayrCVdPX2",
+          "slug": "youtube-channel-videos-monitor",
+          "title": "YouTube Channel New Videos Monitor (Incremental onlyNewVideos)",
+          "url": "https://apify.com/kkhome/youtube-channel-comments-monitor/examples/youtube-channel-videos-monitor"
+        },
+        {
+          "id": "v3ZA54eDdb7UfzigW",
+          "slug": "youtube-comments-newest-scraper",
+          "title": "YouTube Comments Scraper — Newest First (256MB, from $0.45/1K)",
+          "url": "https://apify.com/kkhome/youtube-channel-comments-monitor/examples/youtube-comments-newest-scraper"
+        },
+        {
+          "id": "RZbK8avvX4ZflSmh4",
+          "slug": "youtube-buyer-intent-lead-radar",
+          "title": "YouTube Buyer-Intent Comment Lead Radar (Zero-LLM Scoring)",
+          "url": "https://apify.com/kkhome/youtube-channel-comments-monitor/examples/youtube-buyer-intent-lead-radar"
+        },
+        {
+          "id": "oU4oy8baCYaGz1zML",
+          "slug": "youtube-competitor-pain-monitor",
+          "title": "YouTube Competitor Channel & Pain-Point Alert Monitor",
+          "url": "https://apify.com/kkhome/youtube-channel-comments-monitor/examples/youtube-competitor-pain-monitor"
+        }
+      ]
+    },
+    {
+      "slug": "kkhome/sec-edgar-funding-leads",
+      "actor_id": "lKrphJ16wvhlRTBLt",
+      "name": "SEC EDGAR Form D Funding Leads & Company Filings",
+      "group": "cognizant_pinned",
+      "badge": "Cognizant Pinned · SEC XML",
+      "icon": "assets/icons/sec-edgar.jpg",
+      "memory_mb": 256,
+      "standby_mcp": false,
+      "mcp_tool": "search_sec_edgar_funding",
+      "pricing_label": "$1.50 / 1K filings (Pay-Per-Event)",
+      "store_url": "https://apify.com/kkhome/sec-edgar-funding-leads",
+      "task_url": "https://apify.com/kkhome/sec-edgar-funding-leads/examples/newly-funded-us-startups-form-d-1m-50m",
+      "task_label": "Run SEC Form D Funded Startups Template",
+      "cta_headline": "Extract newly funded US startups from live SEC Form D XML & XBRL 10-K/10-Q filings",
+      "cta_body": "Dual-mode official SEC EDGAR engine covering live Form D offerings ($1M–$50M+), operating-startup filters, executive rosters, website/email enrichment, plus 10-K/10-Q/8-K/S-1 XBRL revenue and cash metrics with zero API keys.",
+      "public_tasks_count": 4,
+      "public_tasks": [
+        {
+          "id": "8kvfgzYhll3hq45fk",
+          "slug": "newly-funded-us-startups-form-d-1m-50m",
+          "title": "Newly Funded US Startups ($1M-$50M SEC Form D + Emails)",
+          "url": "https://apify.com/kkhome/sec-edgar-funding-leads/examples/newly-funded-us-startups-form-d-1m-50m"
+        },
+        {
+          "id": "wA35NC9DNszANfB0R",
+          "slug": "sp500-sec-10k-10q-xbrl-financials",
+          "title": "NVIDIA, Apple & Microsoft 10-K/10-Q Filings & XBRL Metrics",
+          "url": "https://apify.com/kkhome/sec-edgar-funding-leads/examples/sp500-sec-10k-10q-xbrl-financials"
+        }
+      ]
+    },
+    {
+      "slug": "kkhome/yc-startup-founder-leads",
+      "actor_id": "SytYUeJXJwC7fSUgv",
+      "name": "Y Combinator Startup Leads, Emails & ATS Signals",
+      "group": "cognizant_pinned",
+      "badge": "Cognizant Pinned · 6,400+ YC",
+      "icon": "assets/icons/yc-leads.jpg",
+      "memory_mb": 256,
+      "standby_mcp": false,
+      "mcp_tool": "search_yc_startups",
+      "pricing_label": "$2.00 / 1K companies (Pay-Per-Event)",
+      "store_url": "https://apify.com/kkhome/yc-startup-founder-leads",
+      "task_url": "https://apify.com/kkhome/yc-startup-founder-leads/examples/yc-latest-batches-hiring-startups-emails",
+      "task_label": "Run Latest YC Hiring Startups Template",
+      "cta_headline": "Query 6,400+ daily-updated YC startups with emails, ATS links & tech signals",
+      "cta_body": "Filter by YC batch (W27–S05), industry, tags, hiring status, team size, and region with built-in polite HTTP website enrichment for public business emails, LinkedIn/GitHub profiles, and Ashby/Greenhouse/Workday ATS boards.",
+      "public_tasks_count": 4,
+      "public_tasks": [
+        {
+          "id": "CMIO9N4LDO5y97JWn",
+          "slug": "yc-latest-batches-hiring-startups-emails",
+          "title": "Latest YC Batch Startups Actively Hiring (Emails & ATS)",
+          "url": "https://apify.com/kkhome/yc-startup-founder-leads/examples/yc-latest-batches-hiring-startups-emails"
+        },
+        {
+          "id": "qsdg44hytsyiAQbHu",
+          "slug": "us-yc-ai-startups-verified-emails-tech",
+          "title": "US Y Combinator AI Startups With Verified Emails & Tech",
+          "url": "https://apify.com/kkhome/yc-startup-founder-leads/examples/us-yc-ai-startups-verified-emails-tech"
+        }
+      ]
+    }
+  ],
+  "open_source_repos": [
+    {
+      "slug": "noctua-b2b-mcp",
+      "name": "noctua-b2b-mcp (v2.3.0)",
+      "category": "MCP Server",
+      "badge": "v2.3.0 · 9 Tools · 26 Tasks",
+      "license": "MIT · Zero Dependencies",
+      "url": "https://github.com/kkhomej33-netizen/noctua-b2b-mcp",
+      "extra_url": "https://glama.ai/mcp/servers/kkhomej33-netizen/noctua-b2b-mcp",
+      "extra_label": "Glama MCP Listing",
+      "linked_actor": "All 9 Live Apify Flagships",
+      "summary": "Official zero-dependency Python Model Context Protocol (MCP) server exposing 9 browserless B2B intelligence & competitive monitoring tools, 9 GTM workflow prompts, and 26 Public Task presets for Claude, Cursor, Antigravity, Glama, Clay, and n8n."
+    },
+    {
+      "slug": "shopify-ad-leak-watchdog",
+      "name": "shopify-ad-leak-watchdog",
+      "category": "Google Ads GAQL",
+      "badge": "2027 GAQL · Free MIT",
+      "license": "MIT · Pure Google Ads Script",
+      "url": "https://github.com/kkhomej33-netizen/shopify-ad-leak-watchdog",
+      "extra_url": "studies/ad-spend-leakage-3000-stores.html",
+      "extra_label": "3,000-Store Study",
+      "linked_actor": "Google Ads / Shopify PPC",
+      "summary": "Modern 2027 GAQL Google Ads Script replacing broken AWQL checkers. Audits active ad final URLs hourly for HTTP 404/5xx, soft-404 redirects, and live Shopify /products/<handle>.js all-variants-OOS with WAF-safe skipping and optional auto-pause."
+    },
+    {
+      "slug": "google-ads-competitor-slack-alerts",
+      "name": "google-ads-competitor-slack-alerts",
+      "category": "GitHub Action",
+      "badge": "Zero-Server Action · MIT",
+      "license": "MIT · Python Stdlib Only",
+      "url": "https://github.com/kkhomej33-netizen/google-ads-competitor-slack-alerts",
+      "extra_url": "https://apify.com/kkhome/google-ads-transparency-scraper",
+      "extra_label": "Powered by Apify Actor",
+      "linked_actor": "kkhome/google-ads-transparency-scraper",
+      "summary": "Fork-and-run daily GitHub Action that monitors competitor Google Search, Display, and YouTube ads via onlyNewAds KVS deduplication and delivers noise-free alerts to Slack, Discord, Feishu (Lark), or DingTalk."
+    },
+    {
+      "slug": "app-store-churn-radar",
+      "name": "app-store-churn-radar",
+      "category": "GitHub Action",
+      "badge": "Android + iOS · MIT",
+      "license": "MIT · Python Stdlib Only",
+      "url": "https://github.com/kkhomej33-netizen/app-store-churn-radar",
+      "extra_url": "https://apify.com/kkhome/google-play-reviews-scraper",
+      "extra_label": "Powered by Apify Actor",
+      "linked_actor": "kkhome/google-play-reviews-scraper",
+      "summary": "Zero-server GitHub Action catching 1–3 star reviews, 7 multilingual pain-tag spikes, and post-release version crash regressions across both Google Play and Apple App Store into Slack, Discord, Feishu, or DingTalk."
+    },
+    {
+      "slug": "youtube-buyer-intent-alerts",
+      "name": "youtube-buyer-intent-alerts",
+      "category": "GitHub Action",
+      "badge": "Zero-LLM Scoring · MIT",
+      "license": "MIT · Python Stdlib Only",
+      "url": "https://github.com/kkhomej33-netizen/youtube-buyer-intent-alerts",
+      "extra_url": "https://apify.com/kkhome/youtube-channel-comments-monitor",
+      "extra_label": "Powered by Apify Actor",
+      "linked_actor": "kkhome/youtube-channel-comments-monitor",
+      "summary": "Zero-server GitHub Action turning public YouTube Newest comment sections into daily high-urgency buyer_intent and competitor pain_point lead alerts for Slack, Discord, Feishu, and DingTalk with zero LLM spend."
+    }
+  ],
+  "additional_public_repos": [
+    {
+      "slug": "noctua-agentic-mesh",
+      "name": "noctua-agentic-mesh (Cognizant Open Agentic Web)",
+      "url": "https://github.com/kkhomej33-netizen/noctua-agentic-mesh",
+      "live_url": "https://kkhomej33-netizen.github.io/noctua-agentic-mesh/",
+      "summary": "4-node Open Agentic Web MVP Profile 0.3 federated GTM workbench merged into cognizant-ai-labs/agentic-web."
+    },
+    {
+      "slug": "noctua-ecom-cli",
+      "name": "noctua-ecom-cli",
+      "url": "https://github.com/kkhomej33-netizen/noctua-ecom-cli",
+      "live_url": "",
+      "summary": "Open-source CLI & AI agent skill for querying e-commerce store technographics and stack gaps."
+    },
+    {
+      "slug": "noctua-automation-blueprints",
+      "name": "noctua-automation-blueprints",
+      "url": "https://github.com/kkhomej33-netizen/noctua-automation-blueprints",
+      "live_url": "",
+      "summary": "Ready-to-import n8n, Make, and webhook workflow blueprints powered by NOCTUA Apify Actors."
+    }
+  ]
+}

@@ -1,7 +1,18 @@
 {
-  "generated_at_utc": "2026-12-29T18:12:53Z",
+  "generated_at_utc": "2027-01-01T06:21:10Z",
   "snapshot_latest_date": "2026-11-16",
+  "empirical_latest_date": "2027-01-01",
   "license": "CC BY 4.0 (Data Insights & Aggregated Tables)",
+  "empirical_studies_highlights": {
+    "total_studies": 4,
+    "total_sites_audited": 3750,
+    "zero_third_party_domains_published": true,
+    "adleakguard_woo_tier1_pct": 20.81,
+    "adleakguard_woo_tier2_pct": 36.18,
+    "gmc_high_risk_pct": 93.66,
+    "mailshield_lookalike_mx_pct": 49.59,
+    "paypage_checkout_no_effective_csp_pct": 100.0
+  },
   "commerce": {
     "total_stores": 68113,
     "shopify_stores": 53259,

@@ -1,4 +1,4 @@
-# Noctua Open Commerce & Hiring Data Index — AI & Search Engine Friendly
+# Noctua Open Data & Agentic Ecosystem Index — AI & Search Engine Friendly
 User-agent: *
 Allow: /
 
