@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Fortune 500 Workday Jobs MCP Server (workday-jobs-mcp) — Hosted Streamable HTTP MCP Docs | Noctua</title>
+  <meta name="description" content="Hosted Streamable HTTP MCP server io.github.kkhomej33-netizen/workday-jobs-mcp at https://kkhome--workday-jobs-scraper.apify.actor/mcp. Tools: search_workday_jobs, lookup_workday_portals. Auth: Bearer APIFY_TOKEN, Claude Code &amp; Cursor setup, PPE pricing, Glama &amp; Official MCP Registry." />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
+  <link rel="canonical" href="https://kkhomej33-netizen.github.io/noctua-open-index/mcp/workday-jobs.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Noctua Open Data &amp; Agentic Ecosystem Index" />
+  <meta property="og:title" content="Fortune 500 Workday Jobs MCP Server (workday-jobs-mcp) — Hosted Streamable HTTP MCP Docs | Noctua" />
+  <meta property="og:description" content="Hosted Streamable HTTP MCP server io.github.kkhomej33-netizen/workday-jobs-mcp at https://kkhome--workday-jobs-scraper.apify.actor/mcp. Tools: search_workday_jobs, lookup_workday_portals. Auth: Bearer APIFY_TOKEN, Claude Code &amp; Cursor setup, PPE pricing, Glama &amp; Official MCP Registry." />
+  <meta property="og:url" content="https://kkhomej33-netizen.github.io/noctua-open-index/mcp/workday-jobs.html" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Fortune 500 Workday Jobs MCP Server (workday-jobs-mcp) — Hosted Streamable HTTP MCP Docs | Noctua" />
+  <meta name="twitter:description" content="Hosted Streamable HTTP MCP server io.github.kkhomej33-netizen/workday-jobs-mcp at https://kkhome--workday-jobs-scraper.apify.actor/mcp. Tools: search_workday_jobs, lookup_workday_portals. Auth: Bearer APIFY_TOKEN, Claude Code &amp; Cursor setup, PPE pricing, Glama &amp; Official MCP Registry." />
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg" />
+  <link rel="stylesheet" href="../assets/style.css" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Overview",
+      "item": "https://kkhomej33-netizen.github.io/noctua-open-index/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Ecosystem & MCP",
+      "item": "https://kkhomej33-netizen.github.io/noctua-open-index/ecosystem.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Workday Jobs MCP",
+      "item": "https://kkhomej33-netizen.github.io/noctua-open-index/mcp/workday-jobs.html"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "Fortune 500 Workday Jobs MCP Server — Streamable HTTP Endpoint, Auth, Tools & PPE Docs",
+  "description": "Hosted 256 MB pure-HTTP Workday CXS JSON MCP server spanning 1,514 pre-verified Fortune 500 & enterprise myworkdayjobs.com career portals (554,734+ live requisitions). Resolves company names/aliases or bare domains automatically with normalized Pay Transparency salaries, cross-run dedup, and 95+ B2B tech signals.",
+  "url": "https://kkhomej33-netizen.github.io/noctua-open-index/mcp/workday-jobs.html",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://kkhomej33-netizen.github.io/noctua-open-index/mcp/workday-jobs.html"
+  },
+  "datePublished": "2027-01-01",
+  "dateModified": "2027-01-01",
+  "inLanguage": "en",
+  "isAccessibleForFree": true,
+  "proficiencyLevel": "Expert",
+  "author": {
+    "@type": "Organization",
+    "name": "NOCTUA (Independent AI-Assisted Data Project)",
+    "url": "https://github.com/kkhomej33-netizen/noctua-b2b-mcp"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Noctua Open Data & Agentic Ecosystem Index",
+    "url": "https://kkhomej33-netizen.github.io/noctua-open-index/"
+  },
+  "keywords": [
+    "io.github.kkhomej33-netizen/workday-jobs-mcp",
+    "Fortune 500 Workday Jobs MCP Server",
+    "Model Context Protocol",
+    "Streamable HTTP MCP",
+    "Apify Standby MCP",
+    "search_workday_jobs",
+    "lookup_workday_portals"
+  ],
+  "about": [
+    {
+      "@type": "Thing",
+      "name": "Model Context Protocol"
+    },
+    {
+      "@type": "Thing",
+      "name": "Streamable HTTP"
+    },
+    {
+      "@type": "Thing",
+      "name": "Apify Standby"
+    },
+    {
+      "@type": "Thing",
+      "name": "Workday Jobs MCP"
+    }
+  ],
+  "license": "https://creativecommons.org/licenses/by/4.0/"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Fortune 500 Workday Jobs MCP Server",
+  "alternateName": "io.github.kkhomej33-netizen/workday-jobs-mcp",
+  "applicationCategory": "DeveloperApplication",
+  "applicationSubCategory": "Model Context Protocol (MCP) Remote Server",
+  "operatingSystem": "Cloud (Streamable HTTP / JSON-RPC 2.0)",
+  "softwareVersion": "1.2.1",
+  "description": "Hosted 256 MB pure-HTTP Workday CXS JSON MCP server spanning 1,514 pre-verified Fortune 500 & enterprise myworkdayjobs.com career portals (554,734+ live requisitions). Resolves company names/aliases or bare domains automatically with normalized Pay Transparency salaries, cross-run dedup, and 95+ B2B tech signals.",
+  "url": "https://kkhomej33-netizen.github.io/noctua-open-index/mcp/workday-jobs.html",
+  "installUrl": "https://kkhome--workday-jobs-scraper.apify.actor/mcp",
+  "softwareHelp": "https://kkhomej33-netizen.github.io/noctua-open-index/mcp/workday-jobs.html",
+  "codeRepository": "https://github.com/kkhomej33-netizen/noctua-b2b-mcp",
+  "isAccessibleForFree": true,
+  "featureList": [
+    "MCP Tool: search_workday_jobs",
+    "MCP Tool: lookup_workday_portals",
+    "Transport: Streamable HTTP (POST /mcp JSON-RPC 2.0)",
+    "Auth: Authorization: Bearer <APIFY_TOKEN>",
+    "Health probe: GET /health",
+    "Runtime: 256 MB Pure-HTTP Apify Standby",
+    "Official MCP Registry: io.github.kkhomej33-netizen/workday-jobs-mcp"
+  ],
+  "offers": {
+    "@type": "Offer",
+    "price": "0.001",
+    "priceCurrency": "USD",
+    "description": "$1.00 → $0.75 / 1K jobs (+$0.00005 startup · Free preview 15 full jobs/run)",
+    "url": "https://apify.com/kkhome/workday-jobs-scraper"
+  },
+  "provider": {
+    "@type": "Organization",
+    "name": "NOCTUA (Independent AI-Assisted Data Project)",
+    "url": "https://apify.com/kkhome"
+  },
+  "sameAs": [
+    "https://apify.com/kkhome/workday-jobs-scraper",
+    "https://glama.ai/mcp/connectors/io.github.kkhomej33-netizen/workday-jobs-mcp",
+    "https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.kkhomej33-netizen",
+    "https://github.com/kkhomej33-netizen/noctua-b2b-mcp"
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Why use Workday CXS JSON Standby MCP instead of headless-browser Workday scrapers?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Workday portals render heavy SPAs in browsers that burn 2–4 GB RAM and fail on timeouts. Direct async Workday CXS JSON runs in 256 MB RAM at $1.00/1K ($0.75/1K Gold+) with >90% compute savings and native MCP tool calling."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I need to know a company's exact myworkdayjobs.com tenant URL?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Pass ordinary company names, Fortune 500 aliases, or bare domains to search_workday_jobs — or pre-resolve portal URLs for free with lookup_workday_portals over 1,514 verified portals."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How does incremental deduplication work across daily MCP runs?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Pass skipPreviousJobs=true with a consistent dedupListName bucket; Workday requisition UIDs already delivered are persisted and skipped automatically."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-mark">N</span>
+        <span>Noctua Data Index</span>
+        <span class="brand-edition">2026–2027</span>
+      </a>
+      <button type="button" class="mobile-menu-btn" data-mobile-menu aria-expanded="false" aria-controls="main-nav">Menu</button>
+      <nav id="main-nav" class="main-nav" data-main-nav aria-label="Primary navigation">
+        <a href="../index.html">Overview</a>
+        <a href="../studies.html">2027 Studies</a>
+        <a href="../ecosystem.html" class="active">Ecosystem &amp; MCP</a>
+        <a href="../commerce.html">Commerce</a>
+        <a href="../hiring.html">ATS &amp; Workday</a>
+        <a href="../llms.txt">llms.txt</a>
+        <a class="nav-pill-cta" href="https://apify.com/kkhome" target="_blank" rel="noopener noreferrer">Apify Actors ↗</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+  <div class="breadcrumb">
+    <a href="../index.html">Overview</a>
+    <span>/</span>
+    <a href="../ecosystem.html">Ecosystem &amp; MCP</a>
+    <span>/</span>
+    <span>Workday Jobs MCP</span>
+  </div>
+  <div class="eyebrow-row">
+    <span class="badge badge-emerald">Official MCP Registry · Active (8/8)</span>
+    <span class="badge badge-cyan">Streamable HTTP · v1.2.1</span>
+    <span class="badge badge-indigo">256 MB Pure HTTP · GET /openapi.json + Apify OpenAPI 3.0.0</span>
+  </div>
+  <h1>Fortune 500 Workday Jobs MCP Server</h1>
+  <p class="hero-lead">Hosted 256 MB pure-HTTP Workday CXS JSON MCP server spanning 1,514 pre-verified Fortune 500 &amp; enterprise myworkdayjobs.com career portals (554,734+ live requisitions). Resolves company names/aliases or bare domains automatically with normalized Pay Transparency salaries, cross-run dedup, and 95+ B2B tech signals.</p>
+  <div class="hero-actions">
+    <a class="btn btn-primary" href="https://apify.com/kkhome/workday-jobs-scraper" target="_blank" rel="noopener noreferrer">Open on Apify Store ↗</a>
+    <a class="btn btn-secondary" href="https://glama.ai/mcp/connectors/io.github.kkhomej33-netizen/workday-jobs-mcp" target="_blank" rel="noopener noreferrer">Glama Connector ↗</a>
+    <a class="btn btn-ghost" href="https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.kkhomej33-netizen" target="_blank" rel="noopener noreferrer">Official MCP Registry API ↗</a>
+    <a class="btn btn-ghost" href="https://github.com/kkhomej33-netizen/noctua-b2b-mcp" target="_blank" rel="noopener noreferrer">GitHub (noctua-b2b-mcp) ↗</a>
+    <a class="btn btn-ghost" href="../ecosystem.html#official-mcp-registry">All 8 MCP Servers</a>
+  </div>
+</section>
+
+<section class="kpi-grid" aria-label="Remote MCP server specifications">
+  <div class="kpi-card">
+    <div class="kpi-label">Registry Identifier</div>
+    <div class="kpi-value mono" style="font-size:15px;line-height:1.35;color:var(--accent-cyan);word-break:break-word;">io.github.kkhomej33-netizen/workday-jobs-mcp</div>
+    <div class="kpi-sub">Status: active · Version v1.2.1</div>
+  </div>
+  <div class="kpi-card">
+    <div class="kpi-label">Exposed MCP Tools</div>
+    <div class="kpi-value num" style="color:var(--accent-emerald);">2 Tools</div>
+    <div class="kpi-sub mono" style="font-size:11.5px;word-break:break-word;">search_workday_jobs, lookup_workday_portals</div>
+  </div>
+  <div class="kpi-card">
+    <div class="kpi-label">Pay-Per-Event Pricing</div>
+    <div class="kpi-value num" style="font-size:22px;color:var(--accent-amber);">$1.00 → $0.75 / 1K jobs</div>
+    <div class="kpi-sub">+$0.00005 startup · Free preview 15 full jobs/run</div>
+  </div>
+  <div class="kpi-card">
+    <div class="kpi-label">Authentication</div>
+    <div class="kpi-value mono" style="font-size:16px;color:var(--accent-indigo);">Bearer Token</div>
+    <div class="kpi-sub">Authorization: Bearer &lt;APIFY_TOKEN&gt; (caller-billed)</div>
+  </div>
+</section>
+
+<section class="section" id="endpoint-and-protocol">
+  <div class="section-header">
+    <div>
+      <h2 class="section-title">1. Hosted Streamable HTTP Endpoint, Health Probe &amp; OpenAPI</h2>
+      <p class="section-desc">
+        Direct serverless Apify Standby endpoint with millisecond readiness probes, zero cold browser overhead, and standard JSON-RPC 2.0 MCP transport (2024-11-05, 2025-03-26 &amp; 2025-06-18 (Streamable HTTP JSON-RPC 2.0)).
+      </p>
+    </div>
+  </div>
+
+  <div class="card" style="margin-bottom:18px;">
+    <div class="code-header">
+      <span class="mono" style="font-size:12px;color:var(--accent-cyan);text-transform:uppercase;letter-spacing:0.06em;">Streamable HTTP MCP Endpoint URL</span>
+      <button type="button" class="btn btn-ghost" data-copy-target="mcp-endpoint-url">Copy Endpoint URL</button>
+    </div>
+    <pre id="mcp-endpoint-url" class="cite-box" style="margin:0;">https://kkhome--workday-jobs-scraper.apify.actor/mcp</pre>
+    <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:12px;font-size:12.5px;color:var(--text-secondary);">
+      <span><strong>Health Probe:</strong> <code>GET https://kkhome--workday-jobs-scraper.apify.actor/health</code></span>
+      <span><strong>OpenAPI Spec:</strong> <code>GET https://kkhome--workday-jobs-scraper.apify.actor/openapi.json</code></span>
+    </div>
+  </div>
+
+  <div class="card" style="margin-bottom:18px;">
+    <h3>HTTP Routes &amp; Discovery Matrix</h3>
+    <p class="card-meta">All routes run inside the same 256 MB pure-HTTP Apify Standby container</p>
+    <div class="table-scroll">
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>Route</th>
+            <th>Contract</th>
+            <th>Operational Behavior</th>
+          </tr>
+        </thead>
+        <tbody><tr><td><code>POST /mcp</code></td><td><span class='tag tag-cyan'>Streamable HTTP JSON-RPC 2.0</span></td><td>Primary MCP endpoint supporting initialize, notifications/initialized, ping, tools/list, and tools/call.</td></tr><tr><td><code>GET /mcp</code></td><td><span class='tag tag-cyan'>MCP Discovery JSON</span></td><td>Returns protocol versions, server metadata, and full JSON Schemas for search_workday_jobs &amp; lookup_workday_portals.</td></tr><tr><td><code>GET /health</code></td><td><span class='tag tag-cyan'>Readiness &amp; Health Probe</span></td><td>Returns HTTP 200 JSON ({status: &#x27;ok&#x27;, service: &#x27;workday-jobs-scraper&#x27;, version: &#x27;1.2.0&#x27;, standby: true}) also on GET /.</td></tr><tr><td><code>GET /openapi.json</code></td><td><span class='tag tag-cyan'>OpenAPI 3.0.0 Contract</span></td><td>Serves the exact .actor/openapi.json OpenAPI 3.0.0 specification published on Apify Store.</td></tr><tr><td><code>GET /search &amp; GET /portals</code></td><td><span class='tag tag-cyan'>Direct Standby REST API</span></td><td>Search live Workday requisitions (GET /search?searchQuery=Machine%20Learning&amp;minSalary=150000&amp;maxResults=20) or resolve portals (GET /portals?query=enterprise&amp;limit=20).</td></tr></tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="grid-2">
+    <div class="card">
+      <div class="code-header">
+        <h3 style="margin:0;">Verify Standby Health (GET /health)</h3>
+        <button type="button" class="btn btn-ghost" data-copy-target="curl-health-cmd">Copy curl</button>
+      </div>
+      <p class="card-meta">Confirms HTTP 200 readiness probe before connecting an AI client</p>
+      <pre id="curl-health-cmd" class="cite-box" style="margin:0;">curl -s https://kkhome--workday-jobs-scraper.apify.actor/health \
+  -H &quot;Authorization: Bearer $APIFY_TOKEN&quot;</pre>
+    </div>
+    <div class="card">
+      <div class="code-header">
+        <h3 style="margin:0;">Inspect Live MCP Tools (POST /mcp)</h3>
+        <button type="button" class="btn btn-ghost" data-copy-target="curl-mcp-list">Copy curl</button>
+      </div>
+      <p class="card-meta">Standard JSON-RPC 2.0 tools/list handshake over Streamable HTTP</p>
+      <pre id="curl-mcp-list" class="cite-box" style="margin:0;">curl -s -X POST https://kkhome--workday-jobs-scraper.apify.actor/mcp \
+  -H &quot;Authorization: Bearer $APIFY_TOKEN&quot; \
+  -H &quot;Content-Type: application/json&quot; \
+  -d &#x27;{&quot;jsonrpc&quot;:&quot;2.0&quot;,&quot;id&quot;:1,&quot;method&quot;:&quot;tools/list&quot;,&quot;params&quot;:{}}&#x27;</pre>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="client-setup">
+  <div class="section-header">
+    <div>
+      <h2 class="section-title">2. Quick-Connect Setup: Claude Code, Cursor &amp; VS Code</h2>
+      <p class="section-desc">
+        Copy-paste configurations using your personal Apify API token. Zero local Python/Node installation required.
+      </p>
+    </div>
+  </div>
+
+  <div class="callout-box callout-emerald">
+    <strong>Authentication &amp; Caller-Paid Metering:</strong> Send <code>Authorization: Bearer &lt;APIFY_TOKEN&gt;</code> on every request.
+    Create or copy your token in <a href="https://console.apify.com/settings/integrations" target="_blank" rel="noopener noreferrer">Apify Console &rarr; Settings &rarr; API &amp; Integrations ↗</a>.
+    All tool invocations are billed directly to the caller's own Apify account strictly per delivered result (Pay-Per-Event) — zero middleman keys or recurring vendor subscriptions.
+  </div>
+
+  <div class="grid-2">
+    <div class="card">
+      <div class="code-header">
+        <h3 style="margin:0;">Claude Code CLI</h3>
+        <button type="button" class="btn btn-ghost" data-copy-target="claude-code-cmd">Copy Command</button>
+      </div>
+      <p class="card-meta">Registers the hosted Streamable HTTP server natively via <code>claude mcp add --transport http</code></p>
+      <pre id="claude-code-cmd" class="cite-box" style="margin:0;">claude mcp add --transport http workday-jobs \
+  https://kkhome--workday-jobs-scraper.apify.actor/mcp \
+  --header &quot;Authorization: Bearer &lt;APIFY_TOKEN&gt;&quot;</pre>
+    </div>
+    <div class="card">
+      <div class="code-header">
+        <h3 style="margin:0;">Cursor / VS Code (<code>mcp.json</code>)</h3>
+        <button type="button" class="btn btn-ghost" data-copy-target="cursor-vscode-json">Copy mcp.json</button>
+      </div>
+      <p class="card-meta">Paste into <code>.cursor/mcp.json</code> or <code>.vscode/mcp.json</code> with <code>APIFY_TOKEN</code> in your environment</p>
+      <pre id="cursor-vscode-json" class="cite-box" style="margin:0;">{
+  &quot;mcpServers&quot;: {
+    &quot;workday-jobs&quot;: {
+      &quot;type&quot;: &quot;http&quot;,
+      &quot;url&quot;: &quot;https://kkhome--workday-jobs-scraper.apify.actor/mcp&quot;,
+      &quot;headers&quot;: {
+        &quot;Authorization&quot;: &quot;Bearer ${env:APIFY_TOKEN}&quot;
+      }
+    }
+  }
+}</pre>
+    </div>
+  </div>
+
+  <div class="card" style="margin-top:18px;">
+    <h3>Official Registry &amp; Directory Verification Links</h3>
+    <p class="card-meta">Machine-verifiable listings across Official Model Context Protocol Registry, Glama, Apify Store, and GitHub</p>
+    <div style="display:flex;flex-wrap:wrap;gap:10px;">
+      <a class="btn btn-secondary" style="padding:8px 13px;font-size:12.5px;" href="https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.kkhomej33-netizen" target="_blank" rel="noopener noreferrer">Official MCP Registry API (v0.1) ↗</a>
+      <a class="btn btn-secondary" style="padding:8px 13px;font-size:12.5px;" href="https://glama.ai/mcp/connectors/io.github.kkhomej33-netizen/workday-jobs-mcp" target="_blank" rel="noopener noreferrer">Glama Remote Connector ↗</a>
+      <a class="btn btn-secondary" style="padding:8px 13px;font-size:12.5px;" href="https://apify.com/kkhome/workday-jobs-scraper" target="_blank" rel="noopener noreferrer">Apify Store Page (kkhome/workday-jobs-scraper) ↗</a>
+      <a class="btn btn-ghost" href="https://apify.com/kkhome/workday-jobs-scraper/examples/fortune-500-workday-ai-engineering-jobs" target="_blank" rel="noopener noreferrer">Run Fortune 500 Workday AI Roles Template ↗</a>
+      <a class="btn btn-ghost" href="https://github.com/kkhomej33-netizen/noctua-b2b-mcp" target="_blank" rel="noopener noreferrer">GitHub Repository ↗</a>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="tools-and-schema">
+  <div class="section-header">
+    <div>
+      <h2 class="section-title">3. Exposed MCP Tools, Parameters &amp; Return Fields</h2>
+      <p class="section-desc">
+        Exact tool names, JSON Schema inputs, defaults, and structured return fields exposed by <code>io.github.kkhomej33-netizen/workday-jobs-mcp</code>.
+      </p>
+    </div>
+  </div>
+  <article class="card tool-card" id="tool-search_workday_jobs" style="margin-bottom:18px;">
+  <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px;">
+    <div style="display:flex;flex-wrap:wrap;align-items:center;gap:8px;">
+      <span class="badge badge-cyan">Tool 1 / 2</span>
+      <h3 style="margin:0;font-family:var(--font-mono);font-size:17px;">search_workday_jobs</h3>
+    </div>
+    <span class="tag tag-emerald">PPE: job-extracted</span>
+  </div>
+  <p style="margin:0;font-size:13.5px;color:var(--text-secondary);">Search live Workday career portals (myworkdayjobs.com) via official public Workday CXS JSON APIs. Accepts company names, Fortune 500 aliases, bare domains, or Workday URLs — or omit companies to search across all 1,514 pre-verified enterprise Workday portals.</p>
+  
+            <div class="table-scroll" style="margin-top:14px;">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Parameter</th>
+                    <th>Type</th>
+                    <th>Default</th>
+                    <th>Description</th>
+                  </tr>
+                </thead>
+                <tbody><tr><td><code>companies</code></td><td><span class='mono' style='font-size:12px;color:var(--accent-indigo);'>string[]</span></td><td><code>[]</code></td><td>Company names/aliases, bare domains, or myworkdayjobs.com URLs; omit to search across 1,514+ portals.</td></tr><tr><td><code>searchQuery</code></td><td><span class='mono' style='font-size:12px;color:var(--accent-indigo);'>string</span></td><td><code>—</code></td><td>Server-side Workday CXS searchText keyword (e.g. &#x27;AI Engineer&#x27;, &#x27;Supply Chain&#x27;).</td></tr><tr><td><code>locationQuery</code></td><td><span class='mono' style='font-size:12px;color:var(--accent-indigo);'>string</span></td><td><code>—</code></td><td>Location substring filter (e.g. &#x27;United States&#x27;, &#x27;California&#x27;, &#x27;London&#x27;).</td></tr><tr><td><code>remoteOnly</code></td><td><span class='mono' style='font-size:12px;color:var(--accent-indigo);'>boolean</span></td><td><code>false</code></td><td>Keep only roles labeled Remote, Work From Home, or Distributed.</td></tr><tr><td><code>postedWithinDays</code></td><td><span class='mono' style='font-size:12px;color:var(--accent-indigo);'>integer</span></td><td><code>0</code></td><td>Return only requisitions posted within the last N days (0 = all active).</td></tr><tr><td><code>minSalary</code></td><td><span class='mono' style='font-size:12px;color:var(--accent-indigo);'>integer</span></td><td><code>0</code></td><td>Minimum annualized salary threshold in USD equivalent (0–2,000,000).</td></tr><tr><td><code>includeFullDescription</code></td><td><span class='mono' style='font-size:12px;color:var(--accent-indigo);'>boolean</span></td><td><code>true</code></td><td>Fetch detail endpoint per job for untruncated Pay Transparency salaries and 95+ B2B tech signals.</td></tr><tr><td><code>skipPreviousJobs / dedupListName</code></td><td><span class='mono' style='font-size:12px;color:var(--accent-indigo);'>bool / str</span></td><td><code>false / &#x27;default&#x27;</code></td><td>Skip Workday job UIDs already delivered under this campaign bucket.</td></tr><tr><td><code>maxResultsPerCompany / maxResults</code></td><td><span class='mono' style='font-size:12px;color:var(--accent-indigo);'>integer</span></td><td><code>10 / 20</code></td><td>Per-portal and total delivery limits (Standby MCP default: 20).</td></tr></tbody>
+              </table>
+            </div>
+            
+  <div style="margin-top:14px;">
+    <div style="font-size:11.5px;font-family:var(--font-mono);color:var(--text-muted);text-transform:uppercase;letter-spacing:0.06em;margin-bottom:6px;">
+      Structured JSON Return Fields
+    </div>
+    <div style="display:flex;flex-wrap:wrap;gap:4px;"><span class="tag tag-cyan">count</span><span class="tag tag-cyan">summary</span><span class="tag tag-cyan">items[].company</span><span class="tag tag-cyan">items[].companyDomain</span><span class="tag tag-cyan">items[].title</span><span class="tag tag-cyan">items[].seniority</span><span class="tag tag-cyan">items[].location</span><span class="tag tag-cyan">items[].workplaceType</span><span class="tag tag-cyan">items[].publishedAt</span><span class="tag tag-cyan">items[].salaryMin</span><span class="tag tag-cyan">items[].salaryMax</span><span class="tag tag-cyan">items[].salaryCurrency</span><span class="tag tag-cyan">items[].detectedTools</span><span class="tag tag-cyan">items[].jobUrl</span></div>
+  </div>
+</article>
+<article class="card tool-card" id="tool-lookup_workday_portals" style="margin-bottom:18px;">
+  <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px;">
+    <div style="display:flex;flex-wrap:wrap;align-items:center;gap:8px;">
+      <span class="badge badge-cyan">Tool 2 / 2</span>
+      <h3 style="margin:0;font-family:var(--font-mono);font-size:17px;">lookup_workday_portals</h3>
+    </div>
+    <span class="tag tag-emerald">In-memory index lookup · Zero job-extracted charges</span>
+  </div>
+  <p style="margin:0;font-size:13.5px;color:var(--text-secondary);">Resolve company names, corporate aliases, bare domains, or hiring keywords into verified public myworkdayjobs.com portal URLs from the built-in 1,514-portal directory with zero external HTTP latency.</p>
+  
+            <div class="table-scroll" style="margin-top:14px;">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Parameter</th>
+                    <th>Type</th>
+                    <th>Default</th>
+                    <th>Description</th>
+                  </tr>
+                </thead>
+                <tbody><tr><td><code>query</code></td><td><span class='mono' style='font-size:12px;color:var(--accent-indigo);'>string</span></td><td><code>&#x27;&#x27;</code></td><td>Company name, corporate alias, domain, title keyword, or tech tool.</td></tr><tr><td><code>locationQuery</code></td><td><span class='mono' style='font-size:12px;color:var(--accent-indigo);'>string</span></td><td><code>&#x27;&#x27;</code></td><td>Optional substring filter against indexed portal locations.</td></tr><tr><td><code>remoteOnly</code></td><td><span class='mono' style='font-size:12px;color:var(--accent-indigo);'>boolean</span></td><td><code>false</code></td><td>Keep only Workday portals with indexed remote openings.</td></tr><tr><td><code>minSalary</code></td><td><span class='mono' style='font-size:12px;color:var(--accent-indigo);'>integer</span></td><td><code>0</code></td><td>Keep only Workday portals with indexed disclosed salary &gt;= USD threshold.</td></tr><tr><td><code>limit</code></td><td><span class='mono' style='font-size:12px;color:var(--accent-indigo);'>integer</span></td><td><code>20</code></td><td>Maximum portal records returned (1–100).</td></tr></tbody>
+              </table>
+            </div>
+            
+  <div style="margin-top:14px;">
+    <div style="font-size:11.5px;font-family:var(--font-mono);color:var(--text-muted);text-transform:uppercase;letter-spacing:0.06em;margin-bottom:6px;">
+      Structured JSON Return Fields
+    </div>
+    <div style="display:flex;flex-wrap:wrap;gap:4px;"><span class="tag tag-cyan">count</span><span class="tag tag-cyan">totalIndexedPortals</span><span class="tag tag-cyan">portals[].employer</span><span class="tag tag-cyan">portals[].companyDomain</span><span class="tag tag-cyan">portals[].portalUrl</span><span class="tag tag-cyan">portals[].cluster</span><span class="tag tag-cyan">portals[].activeJobsCount</span><span class="tag tag-cyan">portals[].remoteJobsCount</span><span class="tag tag-cyan">portals[].maxDisclosedSalaryUsd</span></div>
+  </div>
+</article>
+</section>
+
+<section class="section" id="pricing-and-compliance">
+  <div class="section-header">
+    <div>
+      <h2 class="section-title">4. Transparent Pay-Per-Event (PPE) Pricing &amp; Compliance Boundary</h2>
+      <p class="section-desc">Billed strictly per delivered output record on Apify with zero headless browser CU bloat.</p>
+    </div>
+  </div>
+
+  <div class="card" style="margin-bottom:18px;">
+    <h3>Apify Pay-Per-Event Rate Card</h3>
+    <p class="card-meta">Free Apify accounts receive up to 15 full-quality enterprise Workday jobs per run (unmasked salaries, full descriptions, and detected tech stack signals). Paid Apify tiers unlock up to 10,000 jobs/run and cross-run dedup.</p>
+    <div class="table-scroll">
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>PPE Event / Tool</th>
+            <th class="cell-num">Free Tier</th>
+            <th class="cell-num">Gold+ Tier</th>
+            <th>Trigger Condition</th>
+          </tr>
+        </thead>
+        <tbody><tr><td><code>apify-actor-start</code></td><td class='cell-num'><strong>$0.00005 / start</strong></td><td class='cell-num' style='color:var(--accent-emerald);'><strong>$0.00005 / start</strong></td><td>Minimal container startup event.</td></tr><tr><td><code>job-extracted</code></td><td class='cell-num'><strong>$0.0010 / job ($1.00/1K)</strong></td><td class='cell-num' style='color:var(--accent-emerald);'><strong>$0.00075 / job ($0.75/1K)</strong></td><td>Charged per delivered Workday job (Bronze $0.90/1K, Silver $0.80/1K, Gold+ $0.75/1K) — 90%+ compute savings vs browser scrapers.</td></tr><tr><td><code>lookup_workday_portals</code></td><td class='cell-num'><strong>$0.00 (index lookup)</strong></td><td class='cell-num' style='color:var(--accent-emerald);'><strong>$0.00 (index lookup)</strong></td><td>Instant lookup over 1,514 verified myworkdayjobs.com career portals with zero external HTTP calls or item charges.</td></tr></tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="callout-box callout-amber">
+    <strong>Compliance &amp; Scope Disclosure:</strong> Communicates strictly with public, unauthenticated Workday CXS JSON career portal endpoints in 256 MB pure HTTP with per-portal timeout isolation and zero browser automation or login scraping.
+  </div>
+</section>
+
+<section class="section" id="public-tasks">
+  <div class="section-header">
+    <div>
+      <h2 class="section-title">5. One-Click Apify Public Tasks (<code>/examples/</code>) &amp; Sibling MCP Servers</h2>
+      <p class="section-desc">Run pre-configured batch templates directly in Apify Console or jump to NOCTUA's other 6 hosted Standby MCP servers.</p>
+    </div>
+  </div>
+
+  <div class="card" style="margin-bottom:18px;">
+    <h3>Pre-Configured Public Tasks (2 Featured · 4 Live on Apify)</h3>
+    <p class="card-meta">Share the exact same normalized JSON output schema as the Standby <code>/mcp</code> endpoint</p>
+    <div class="task-list" style="border-top:none;padding-top:0;">
+      <a class="task-link" href="https://apify.com/kkhome/workday-jobs-scraper/examples/fortune-500-workday-ai-engineering-jobs" target="_blank" rel="noopener noreferrer">
+  <div>
+    <div style="color:var(--text-primary);font-weight:600;">Workday AI &amp; Engineering Jobs: NVIDIA, Salesforce, Adobe</div>
+    <div class="mono" style="font-size:11.5px;color:var(--text-muted);">/examples/fortune-500-workday-ai-engineering-jobs</div>
+  </div>
+  <span class="mono" style="color:var(--accent-cyan);flex-shrink:0;">Run Template ↗</span>
+</a><a class="task-link" href="https://apify.com/kkhome/workday-jobs-scraper/examples/us-workday-jobs-150k-salary-filter" target="_blank" rel="noopener noreferrer">
+  <div>
+    <div style="color:var(--text-primary);font-weight:600;">US Workday Jobs Paying $150K+ With Full JDs &amp; Tech Signals</div>
+    <div class="mono" style="font-size:11.5px;color:var(--text-muted);">/examples/us-workday-jobs-150k-salary-filter</div>
+  </div>
+  <span class="mono" style="color:var(--accent-cyan);flex-shrink:0;">Run Template ↗</span>
+</a>
+    </div>
+  </div>
+
+  <aside class="cta-band" aria-label="Export live data on Apify">
+  <div class="cta-copy">
+    <div class="cta-kicker">Hosted Standby MCP · io.github.kkhomej33-netizen/workday-jobs-mcp · $1.00 → $0.75 / 1K jobs (Pay-Per-Event)</div>
+    <h3>Stream live enterprise requisitions from 1,514 verified Workday portals</h3>
+    <p>Resolve company names, bare domains, or myworkdayjobs.com portals automatically with zero headless browser bloat, cross-run deduplication, normalized salaries, and 60+ tech stack signals.</p>
+  </div>
+  <div class="cta-actions">
+    <a class="btn btn-primary" href="https://apify.com/kkhome/workday-jobs-scraper/examples/fortune-500-workday-ai-engineering-jobs" target="_blank" rel="noopener noreferrer">Run Fortune 500 Workday AI Roles Template →</a>
+    <a class="btn btn-secondary" href="https://apify.com/kkhome/workday-jobs-scraper" target="_blank" rel="noopener noreferrer">Open Actor &amp; API</a>
+  </div>
+</aside>
+
+  <div class="card" style="margin-top:20px;">
+    <h3>Explore All 7 Dedicated NOCTUA Remote Standby MCP Servers</h3>
+    <p class="card-meta">Every flagship ships native Streamable HTTP <code>/mcp</code>, OpenAPI 3.0.0, Official MCP Registry registration, and Glama connector links</p>
+    <div style="display:flex;flex-wrap:wrap;gap:8px;">
+      <a class="btn btn-ghost" href="./google-ads-transparency.html">Google Ads Transparency MCP</a><a class="btn btn-ghost" href="./app-store-reviews.html">App Store Reviews MCP</a><a class="btn btn-ghost" href="./youtube-channel-comments.html">YouTube Channel &amp; Comments MCP</a><a class="btn btn-ghost" href="./store-tech-leads.html">Store Tech Leads MCP</a><a class="btn btn-ghost" href="./marketplace-app-reviews.html">Marketplace App Reviews MCP</a><a class="btn btn-ghost" href="./unified-ats-jobs.html">Unified ATS Jobs MCP</a>
+      <a class="btn btn-secondary" style="padding:7px 12px;font-size:12.5px;" href="../ecosystem.html#official-mcp-registry">Full 8/8 MCP Registry Matrix →</a>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="section-header">
+    <div>
+      <h2 class="section-title">Operational FAQ &amp; Troubleshooting</h2>
+      <p class="section-desc">Direct empirical answers backed by raw snapshot aggregations — structured for researchers, analysts, and AI search engines.</p>
+    </div>
+  </div>
+  <div class="faq-list"><article class="faq-item"><h4>Why use Workday CXS JSON Standby MCP instead of headless-browser Workday scrapers?</h4><p>Workday portals render heavy SPAs in browsers that burn 2–4 GB RAM and fail on timeouts. Direct async Workday CXS JSON runs in 256 MB RAM at $1.00/1K ($0.75/1K Gold+) with &gt;90% compute savings and native MCP tool calling.</p></article><article class="faq-item"><h4>Do I need to know a company&#x27;s exact myworkdayjobs.com tenant URL?</h4><p>No. Pass ordinary company names, Fortune 500 aliases, or bare domains to search_workday_jobs — or pre-resolve portal URLs for free with lookup_workday_portals over 1,514 verified portals.</p></article><article class="faq-item"><h4>How does incremental deduplication work across daily MCP runs?</h4><p>Pass skipPreviousJobs=true with a consistent dedupListName bucket; Workday requisition UIDs already delivered are persisted and skipped automatically.</p></article></div>
+</section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h4>Open Data &amp; Ecosystem Index Maintained Independently</h4>
+          <p style="margin:0 0 10px;">Published by NOCTUA, an independent AI-assisted B2B data engineering project. All benchmarks and empirical studies are computed directly from raw verified snapshots with zero sponsored ranking placements and zero third-party merchant domain leakage in empirical risk audits.</p>
+          <p style="margin:0;font-size:12px;color:var(--text-muted);">Transparency notice: Links to Apify run NOCTUA&#x27;s own Pay-Per-Event Actors. When optional affiliate links are enabled in affiliates.json, qualifying sign-ups may earn a referral commission at zero extra cost to readers.</p>
+        </div>
+        <div class="footer-col">
+          <h4>2027 Empirical Studies</h4>
+          <ul>
+            <li><a href="../studies.html">All 7 Studies (4,050 + Census)</a></li>
+            <li><a href="../studies/ad-spend-leakage-3000-stores.html">3,000-Store Ad Leakage</a></li>
+            <li><a href="../studies/gmc-misrepresentation-audit.html">GMC 93.66% Risk Audit</a></li>
+            <li><a href="../studies/bec-lookalike-mx-dmarc-audit.html">BEC 49.59% Lookalike MX</a></li>
+            <li><a href="../studies/pci-dss-checkout-csp-sri-audit.html">PCI 100% Checkout CSP</a></li>
+            <li><a href="../studies/dach-abmahnung-compliance-audit.html">DACH 96.21% &sect; 356a BGB</a></li>
+            <li><a href="../studies/youtube-sponsor-link-rot-audit.html">YouTube 37.10% Link Rot</a></li>
+            <li><a href="../studies/fda-dwpe-tariff-2027-census.html">2027 FDA &amp; Tariff Census</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Market Indexes</h4>
+          <ul>
+            <li><a href="../index.html">Executive Overview</a></li>
+            <li><a href="../commerce.html">E-Commerce Stack (68,113)</a></li>
+            <li><a href="../hiring.html">7-ATS &amp; Workday (4,064)</a></li>
+            <li><a href="../data/summary.json">Summary JSON</a></li>
+            <li><a href="../data/empirical-studies.json">Studies JSON</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Head-to-Head</h4>
+          <ul>
+            <li><a href="../compare/klaviyo-vs-omnisend.html">Klaviyo vs Omnisend</a></li>
+            <li><a href="../compare/workday-vs-ashby.html">Workday vs Ashby</a></li>
+            <li><a href="../compare/shopify-vs-woocommerce.html">Shopify vs WooCommerce</a></li>
+            <li><a href="../compare/klaviyo-vs-mailchimp.html">Klaviyo vs Mailchimp</a></li>
+            <li><a href="../compare/judgeme-vs-yotpo.html">Judge.me vs Yotpo</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Ecosystem &amp; Agents</h4>
+          <ul>
+            <li><a href="../ecosystem.html">9 Apify Actors &amp; 11 MIT Repos</a></li>
+            <li><a href="../ecosystem.html#official-mcp-registry">8/8 Official MCP Registry &amp; 7 Docs</a></li>
+            <li><a href="../llms.txt">llms.txt (Agent Index)</a></li>
+            <li><a href="../llms-full.txt">llms-full.txt (Full Markdown)</a></li>
+            <li><a href="https://github.com/kkhomej33-netizen/noctua-b2b-mcp" target="_blank" rel="noopener noreferrer">noctua-b2b-mcp v2.3 ↗</a></li>
+            <li><a href="https://kkhomej33-netizen.github.io/noctua-agentic-mesh/" target="_blank" rel="noopener noreferrer">Cognizant OpenGTM Mesh ↗</a></li>
+            <li><a href="https://apify.com/kkhome" target="_blank" rel="noopener noreferrer">Apify Store Profile ↗</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>Studies verified 2027-01-01 · Market snapshot 2026-11-16 · License: CC BY 4.0 (Data Insights &amp; Aggregated Tables)</span>
+        <span>Publisher: NOCTUA (Independent AI-Assisted Data Project)</span>
+      </div>
+    </div>
+  </footer>
+  <script src="../assets/app.js" defer></script>
+</body>
+</html>

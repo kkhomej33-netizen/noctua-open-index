@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2027-01-01T08:29:34Z",
+  "generated_at_utc": "2027-01-01T08:54:12Z",
   "site": {
     "name": "Noctua Open Data & Agentic Ecosystem Index",
     "short_name": "Noctua Data Index",
@@ -23,6 +23,164 @@
     "directory_pr_url": "https://github.com/cognizant-ai-labs/agentic-web/pull/503",
     "summary": "4-node federated Open Agentic Web workbench (100% static client-side, BYOK LLM, zero PII) merged into cognizant-ai-labs/agentic-web official directory (PR #503)."
   },
+  "official_mcp_registry": {
+    "search_url": "https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.kkhomej33-netizen",
+    "status": "8/8 active",
+    "servers": [
+      {
+        "registry_name": "io.github.kkhomej33-netizen/google-ads-transparency-mcp",
+        "registry_slug": "google-ads-transparency-mcp",
+        "title": "Google Ads Transparency MCP",
+        "version": "1.0.2",
+        "transport": "streamable-http",
+        "endpoint_url": "https://kkhome--google-ads-transparency-scraper.apify.actor/mcp",
+        "glama_connector_url": "https://glama.ai/mcp/connectors/io.github.kkhomej33-netizen/google-ads-transparency-mcp",
+        "mcp_docs_path": "mcp/google-ads-transparency.html",
+        "store_url": "https://apify.com/kkhome/google-ads-transparency-scraper",
+        "repo_url": "https://github.com/kkhomej33-netizen/google-ads-competitor-slack-alerts",
+        "tools": [
+          "search_google_ads",
+          "lookup_advertisers"
+        ],
+        "summary": "Search Google Ads Transparency creatives, EU DSA impressions, and 64 KB landing-page UTM/pixels via 256 MB Apify Standby."
+      },
+      {
+        "registry_name": "io.github.kkhomej33-netizen/app-store-reviews-mcp",
+        "registry_slug": "app-store-reviews-mcp",
+        "title": "Google Play & App Store Reviews MCP",
+        "version": "1.0.2",
+        "transport": "streamable-http",
+        "endpoint_url": "https://kkhome--google-play-reviews-scraper.apify.actor/mcp",
+        "glama_connector_url": "https://glama.ai/mcp/connectors/io.github.kkhomej33-netizen/app-store-reviews-mcp",
+        "mcp_docs_path": "mcp/app-store-reviews.html",
+        "store_url": "https://apify.com/kkhome/google-play-reviews-scraper",
+        "repo_url": "https://github.com/kkhomej33-netizen/app-store-churn-radar",
+        "tools": [
+          "fetch_app_reviews",
+          "analyze_app_version_pain"
+        ],
+        "summary": "Fetch Google Play & Apple App Store reviews with 7 zero-LLM multilingual pain tags and version crash regression breakdown."
+      },
+      {
+        "registry_name": "io.github.kkhomej33-netizen/youtube-channel-comments-mcp",
+        "registry_slug": "youtube-channel-comments-mcp",
+        "title": "YouTube Channel & Comments MCP",
+        "version": "1.0.2",
+        "transport": "streamable-http",
+        "endpoint_url": "https://kkhome--youtube-channel-comments-monitor.apify.actor/mcp",
+        "glama_connector_url": "https://glama.ai/mcp/connectors/io.github.kkhomej33-netizen/youtube-channel-comments-mcp",
+        "mcp_docs_path": "mcp/youtube-channel-comments.html",
+        "store_url": "https://apify.com/kkhome/youtube-channel-comments-monitor",
+        "repo_url": "https://github.com/kkhomej33-netizen/youtube-buyer-intent-alerts",
+        "tools": [
+          "monitor_youtube_channels",
+          "get_youtube_video_comments"
+        ],
+        "summary": "Monitor public YouTube channel uploads and Newest-first comments with deterministic 0–100 buyer_intent & pain_point scoring."
+      },
+      {
+        "registry_name": "io.github.kkhomej33-netizen/ecommerce-store-leads-mcp",
+        "registry_slug": "ecommerce-store-leads-mcp",
+        "title": "Shopify & WooCommerce Store Leads MCP",
+        "version": "2.1.1",
+        "transport": "streamable-http",
+        "endpoint_url": "https://kkhome--store-tech-leads.apify.actor/mcp",
+        "glama_connector_url": "https://glama.ai/mcp/connectors/io.github.kkhomej33-netizen/ecommerce-store-leads-mcp",
+        "mcp_docs_path": "mcp/store-tech-leads.html",
+        "store_url": "https://apify.com/kkhome/store-tech-leads",
+        "repo_url": "https://github.com/kkhomej33-netizen/noctua-b2b-mcp",
+        "tools": [
+          "discover_ecommerce_stores",
+          "enrich_store_tech_stack",
+          "get_store_index_stats"
+        ],
+        "summary": "Discover 68,113+ Shopify & WooCommerce stores with verified public emails, 85+ apps, ad pixels, and monthly SaaS tech spend."
+      },
+      {
+        "registry_name": "io.github.kkhomej33-netizen/marketplace-app-reviews-mcp",
+        "registry_slug": "marketplace-app-reviews-mcp",
+        "title": "Shopify, Chrome & WordPress App Reviews MCP",
+        "version": "1.3.1",
+        "transport": "streamable-http",
+        "endpoint_url": "https://kkhome--shopify-chrome-app-reviews.apify.actor/mcp",
+        "glama_connector_url": "https://glama.ai/mcp/connectors/io.github.kkhomej33-netizen/marketplace-app-reviews-mcp",
+        "mcp_docs_path": "mcp/marketplace-app-reviews.html",
+        "store_url": "https://apify.com/kkhome/shopify-chrome-app-reviews",
+        "repo_url": "https://github.com/kkhomej33-netizen/noctua-b2b-mcp",
+        "tools": [
+          "fetch_marketplace_app_reviews",
+          "analyze_app_churn_leads",
+          "classify_review_pain_signals"
+        ],
+        "summary": "Extract Shopify App Store, Chrome Web Store & WordPress.org reviews with 8 churn/pain categories and Shopify merchant emails."
+      },
+      {
+        "registry_name": "io.github.kkhomej33-netizen/unified-ats-jobs-mcp",
+        "registry_slug": "unified-ats-jobs-mcp",
+        "title": "Multi-ATS Jobs Scraper MCP (7 Boards)",
+        "version": "0.5.1",
+        "transport": "streamable-http",
+        "endpoint_url": "https://kkhome--unified-ats-jobs.apify.actor/mcp",
+        "glama_connector_url": "https://glama.ai/mcp/connectors/io.github.kkhomej33-netizen/unified-ats-jobs-mcp",
+        "mcp_docs_path": "mcp/unified-ats-jobs.html",
+        "store_url": "https://apify.com/kkhome/unified-ats-jobs",
+        "repo_url": "https://github.com/kkhomej33-netizen/noctua-b2b-mcp",
+        "tools": [
+          "search_unified_ats_jobs",
+          "list_ats_employers"
+        ],
+        "summary": "Search 780,757+ live roles across 4,064 verified employers on Workday, Greenhouse, Ashby, Lever, Workable, SmartRecruiters & Recruitee."
+      },
+      {
+        "registry_name": "io.github.kkhomej33-netizen/workday-jobs-mcp",
+        "registry_slug": "workday-jobs-mcp",
+        "title": "Fortune 500 Workday Jobs MCP",
+        "version": "1.2.1",
+        "transport": "streamable-http",
+        "endpoint_url": "https://kkhome--workday-jobs-scraper.apify.actor/mcp",
+        "glama_connector_url": "https://glama.ai/mcp/connectors/io.github.kkhomej33-netizen/workday-jobs-mcp",
+        "mcp_docs_path": "mcp/workday-jobs.html",
+        "store_url": "https://apify.com/kkhome/workday-jobs-scraper",
+        "repo_url": "https://github.com/kkhomej33-netizen/noctua-b2b-mcp",
+        "tools": [
+          "search_workday_jobs",
+          "lookup_workday_portals"
+        ],
+        "summary": "Query 554,734+ enterprise roles across 1,514 Fortune 500 Workday CXS portals with Pay Transparency salaries & 95+ tech signals."
+      },
+      {
+        "registry_name": "io.github.kkhomej33-netizen/noctua-b2b-intelligence-mcp",
+        "registry_slug": "noctua-b2b-intelligence-mcp",
+        "title": "Noctua B2B Data & GTM MCP (Unified Suite)",
+        "version": "2.3.0",
+        "transport": "streamable-http",
+        "endpoint_url": "https://mcp.apify.com/?tools=kkhome/store-tech-leads,kkhome/shopify-chrome-app-reviews,kkhome/unified-ats-jobs,kkhome/workday-jobs-scraper,kkhome/sec-edgar-funding-leads,kkhome/yc-startup-founder-leads",
+        "glama_connector_url": "https://glama.ai/mcp/connectors/io.github.kkhomej33-netizen/noctua-b2b-intelligence-mcp",
+        "mcp_docs_path": "",
+        "store_url": "https://apify.com/kkhome",
+        "repo_url": "https://github.com/kkhomej33-netizen/noctua-b2b-mcp",
+        "tools": [
+          "store-tech-leads",
+          "shopify-chrome-app-reviews",
+          "unified-ats-jobs",
+          "workday-jobs-scraper",
+          "sec-edgar-funding-leads",
+          "yc-startup-founder-leads"
+        ],
+        "summary": "Aggregated Apify MCP gateway bundling 6 commerce, ATS, Workday, SEC Form D & YC startup Actors in one Streamable HTTP connection."
+      }
+    ]
+  },
+  "official_mcp_registry_count": 8,
+  "mcp_docs_pages": [
+    "mcp/google-ads-transparency.html",
+    "mcp/app-store-reviews.html",
+    "mcp/youtube-channel-comments.html",
+    "mcp/store-tech-leads.html",
+    "mcp/marketplace-app-reviews.html",
+    "mcp/unified-ats-jobs.html",
+    "mcp/workday-jobs.html"
+  ],
   "public_actors_count": 9,
   "open_source_repos_count": 11,
   "actors": [
@@ -31,12 +189,22 @@
       "actor_id": "XRkQ0wn1S4Dnw6SLJ",
       "name": "Store Tech & Leads Finder",
       "group": "core_flagship",
-      "badge": "Core Commerce · v2.0",
+      "badge": "Core Commerce · v2.1 · Standby MCP",
+      "version": "2.1.1",
       "icon": "",
       "memory_mb": 256,
-      "standby_mcp": false,
-      "mcp_tool": "discover_ecommerce_store_leads",
-      "pricing_label": "$2.00 / 1K verified stores (Pay-Per-Event)",
+      "standby_mcp": true,
+      "standby_url": "https://kkhome--store-tech-leads.apify.actor",
+      "mcp_docs_path": "mcp/store-tech-leads.html",
+      "registry_name": "io.github.kkhomej33-netizen/ecommerce-store-leads-mcp",
+      "glama_connector_url": "https://glama.ai/mcp/connectors/io.github.kkhomej33-netizen/ecommerce-store-leads-mcp",
+      "mcp_tool": "discover_ecommerce_stores",
+      "mcp_tools": [
+        "discover_ecommerce_stores",
+        "enrich_store_tech_stack",
+        "get_store_index_stats"
+      ],
+      "pricing_label": "$2.00 → $1.50 / 1K stores (Pay-Per-Event)",
       "store_url": "https://apify.com/kkhome/store-tech-leads",
       "task_url": "https://apify.com/kkhome/store-tech-leads/examples/us-shopify-woocommerce-klaviyo-emails",
       "task_label": "Run US Shopify/Woo + Klaviyo Email Template",
@@ -75,12 +243,21 @@
       "actor_id": "7wRdfdC3bO1TaAiW7",
       "name": "Unified Multi-ATS Jobs & Tech Signals",
       "group": "core_flagship",
-      "badge": "Core Hiring · 7 ATS",
+      "badge": "Core Hiring · 7 ATS · Standby MCP",
+      "version": "0.5.1",
       "icon": "",
       "memory_mb": 256,
-      "standby_mcp": false,
-      "mcp_tool": "search_ats_jobs",
-      "pricing_label": "$1.50 / 1K live jobs (Pay-Per-Event)",
+      "standby_mcp": true,
+      "standby_url": "https://kkhome--unified-ats-jobs.apify.actor",
+      "mcp_docs_path": "mcp/unified-ats-jobs.html",
+      "registry_name": "io.github.kkhomej33-netizen/unified-ats-jobs-mcp",
+      "glama_connector_url": "https://glama.ai/mcp/connectors/io.github.kkhomej33-netizen/unified-ats-jobs-mcp",
+      "mcp_tool": "search_unified_ats_jobs",
+      "mcp_tools": [
+        "search_unified_ats_jobs",
+        "list_ats_employers"
+      ],
+      "pricing_label": "$1.50 → $1.20 / 1K jobs (Pay-Per-Event)",
       "store_url": "https://apify.com/kkhome/unified-ats-jobs",
       "task_url": "https://apify.com/kkhome/unified-ats-jobs/examples/ai-engineering-hiring-signals-multi-ats",
       "task_label": "Run AI Engineering Multi-ATS Template",
@@ -107,12 +284,21 @@
       "actor_id": "wku5ZGqBJ8WY7MAva",
       "name": "Workday Jobs Scraper (Enterprise Edition)",
       "group": "core_flagship",
-      "badge": "Enterprise CXS JSON",
+      "badge": "Enterprise CXS JSON · v1.2 · Standby MCP",
+      "version": "1.2.1",
       "icon": "",
       "memory_mb": 256,
-      "standby_mcp": false,
+      "standby_mcp": true,
+      "standby_url": "https://kkhome--workday-jobs-scraper.apify.actor",
+      "mcp_docs_path": "mcp/workday-jobs.html",
+      "registry_name": "io.github.kkhomej33-netizen/workday-jobs-mcp",
+      "glama_connector_url": "https://glama.ai/mcp/connectors/io.github.kkhomej33-netizen/workday-jobs-mcp",
       "mcp_tool": "search_workday_jobs",
-      "pricing_label": "$1.00 / 1K Workday jobs (Pay-Per-Event)",
+      "mcp_tools": [
+        "search_workday_jobs",
+        "lookup_workday_portals"
+      ],
+      "pricing_label": "$1.00 → $0.75 / 1K jobs (Pay-Per-Event)",
       "store_url": "https://apify.com/kkhome/workday-jobs-scraper",
       "task_url": "https://apify.com/kkhome/workday-jobs-scraper/examples/fortune-500-workday-ai-engineering-jobs",
       "task_label": "Run Fortune 500 Workday AI Roles Template",
@@ -139,12 +325,22 @@
       "actor_id": "rVeVcis26f9w4RdRs",
       "name": "Shopify, Chrome & WordPress App Reviews + Merchant Domains",
       "group": "core_flagship",
-      "badge": "3-in-1 SaaS Reviews",
+      "badge": "3-in-1 SaaS Reviews · v1.3 · Standby MCP",
+      "version": "1.3.1",
       "icon": "",
       "memory_mb": 256,
-      "standby_mcp": false,
-      "mcp_tool": "extract_app_reviews_and_churn_leads",
-      "pricing_label": "$1.00 / 1K reviews (Pay-Per-Event)",
+      "standby_mcp": true,
+      "standby_url": "https://kkhome--shopify-chrome-app-reviews.apify.actor",
+      "mcp_docs_path": "mcp/marketplace-app-reviews.html",
+      "registry_name": "io.github.kkhomej33-netizen/marketplace-app-reviews-mcp",
+      "glama_connector_url": "https://glama.ai/mcp/connectors/io.github.kkhomej33-netizen/marketplace-app-reviews-mcp",
+      "mcp_tool": "fetch_marketplace_app_reviews",
+      "mcp_tools": [
+        "fetch_marketplace_app_reviews",
+        "analyze_app_churn_leads",
+        "classify_review_pain_signals"
+      ],
+      "pricing_label": "$1.00 → $0.75 / 1K reviews (Pay-Per-Event)",
       "store_url": "https://apify.com/kkhome/shopify-chrome-app-reviews",
       "task_url": "https://apify.com/kkhome/shopify-chrome-app-reviews/examples/shopify-app-churn-leads-with-emails",
       "task_label": "Run Shopify App Churn Leads Template",
@@ -176,7 +372,15 @@
       "memory_mb": 256,
       "standby_mcp": true,
       "standby_url": "https://kkhome--google-ads-transparency-scraper.apify.actor",
-      "mcp_tool": "monitor_google_ads_transparency",
+      "version": "1.0.2",
+      "mcp_docs_path": "mcp/google-ads-transparency.html",
+      "registry_name": "io.github.kkhomej33-netizen/google-ads-transparency-mcp",
+      "glama_connector_url": "https://glama.ai/mcp/connectors/io.github.kkhomej33-netizen/google-ads-transparency-mcp",
+      "mcp_tool": "search_google_ads",
+      "mcp_tools": [
+        "search_google_ads",
+        "lookup_advertisers"
+      ],
       "pricing_label": "$0.95 → $0.65 / 1K ads (+$0.002 start)",
       "store_url": "https://apify.com/kkhome/google-ads-transparency-scraper",
       "task_url": "https://apify.com/kkhome/google-ads-transparency-scraper/examples/google-ads-transparency-by-domain",
@@ -221,7 +425,15 @@
       "memory_mb": 256,
       "standby_mcp": true,
       "standby_url": "https://kkhome--google-play-reviews-scraper.apify.actor",
-      "mcp_tool": "monitor_app_store_reviews",
+      "version": "1.0.2",
+      "mcp_docs_path": "mcp/app-store-reviews.html",
+      "registry_name": "io.github.kkhomej33-netizen/app-store-reviews-mcp",
+      "glama_connector_url": "https://glama.ai/mcp/connectors/io.github.kkhomej33-netizen/app-store-reviews-mcp",
+      "mcp_tool": "fetch_app_reviews",
+      "mcp_tools": [
+        "fetch_app_reviews",
+        "analyze_app_version_pain"
+      ],
       "pricing_label": "$0.30 / 1K reviews (+$0.003 start)",
       "store_url": "https://apify.com/kkhome/google-play-reviews-scraper",
       "task_url": "https://apify.com/kkhome/google-play-reviews-scraper/examples/google-play-1-to-3-star-churn-monitor",
@@ -266,7 +478,15 @@
       "memory_mb": 256,
       "standby_mcp": true,
       "standby_url": "https://kkhome--youtube-channel-comments-monitor.apify.actor",
-      "mcp_tool": "monitor_youtube_channels_comments",
+      "version": "1.0.2",
+      "mcp_docs_path": "mcp/youtube-channel-comments.html",
+      "registry_name": "io.github.kkhomej33-netizen/youtube-channel-comments-mcp",
+      "glama_connector_url": "https://glama.ai/mcp/connectors/io.github.kkhomej33-netizen/youtube-channel-comments-mcp",
+      "mcp_tool": "monitor_youtube_channels",
+      "mcp_tools": [
+        "monitor_youtube_channels",
+        "get_youtube_video_comments"
+      ],
       "pricing_label": "$0.80 → $0.45 / 1K items (+$0.002 start)",
       "store_url": "https://apify.com/kkhome/youtube-channel-comments-monitor",
       "task_url": "https://apify.com/kkhome/youtube-channel-comments-monitor/examples/youtube-buyer-intent-lead-radar",

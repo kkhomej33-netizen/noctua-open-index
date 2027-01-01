@@ -1193,6 +1193,49 @@ table.data-table tbody tr:last-child td {
   font-size: 13px;
 }
 
+/* 远程 MCP 文档页代码块与端点展示组件 */
+.code-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.mcp-endpoint-inline {
+  background: #050811;
+  border: 1px solid var(--border-subtle);
+  border-radius: 8px;
+  padding: 7px 10px;
+  font-size: 11.5px;
+  color: var(--accent-cyan);
+  overflow-x: auto;
+  max-width: 100%;
+}
+
+.mcp-endpoint-inline code {
+  white-space: nowrap;
+}
+
+.mcp-registry-card {
+  border-color: rgba(34, 211, 238, 0.24);
+  min-width: 0;
+}
+
+.tool-card {
+  min-width: 0;
+}
+
+.card, .repo-card, .actor-card, .kpi-card {
+  min-width: 0;
+}
+
+.cite-box {
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+
 /* 响应式断点 */
 @media (max-width: 1024px) {
   .mobile-menu-btn {
