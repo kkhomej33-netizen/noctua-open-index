@@ -1,8 +1,15 @@
 {
   "latest_study_date": "2027-01-01",
-  "total_studies": 4,
-  "total_sites_audited": 3750,
-  "wilson_ci_verified_metrics": 549,
+  "total_studies": 7,
+  "total_sites_audited": 4050,
+  "official_census_scope": {
+    "fda_dwpe_alerts_total": 153,
+    "openfda_2026_recalls_total": 5086,
+    "usitc_hts_releases_total": 188,
+    "federal_register_2026_notices_total": 1562,
+    "uk_eu_hs6_basket_size": 15
+  },
+  "wilson_ci_verified_metrics": 918,
   "zero_third_party_domains_published": true,
   "zero_pii_collected": true,
   "zero_waf_bypass": true,
@@ -22,6 +29,29 @@
     "zero_pii_stored": true,
     "zero_waf_bypass": true,
     "spamhaus_queried": false
+  },
+  "wave3_runtime_guardrails": {
+    "python_stdlib_only": true,
+    "hard_max_concurrency": 12,
+    "request_timeout_sec": 8.0,
+    "max_response_bytes": 262144,
+    "max_redirects": 5,
+    "ssrf_validated_every_hop": true,
+    "waf_bypass_attempted": false,
+    "peak_rss_mb": 78.23,
+    "peak_rss_limit_mb": 100.0,
+    "per_study_peak_rss_mb": {
+      "fda_tariff_census": 44.23,
+      "abmahnguard": 78.23,
+      "sponsorguard": 47.52
+    },
+    "per_study_elapsed_sec": {
+      "fda_tariff_census": 51.45,
+      "abmahnguard": 122.26,
+      "sponsorguard": 254.01
+    },
+    "total_elapsed_sec": 427.72,
+    "wall_clock_run_sec": 51.52
   },
   "adleakguard": {
     "id": "ad-spend-leakage-3000-stores",
@@ -6184,6 +6214,4082 @@
           }
         }
       }
+    }
+  },
+  "abmahnguard": {
+    "id": "dach-abmahnung-compliance-audit",
+    "title": "DACH Ecommerce Abmahnung Compliance Audit Across 150 Live Storefronts (§ 356a BGB, EU ODR, § 5 DDG vs § 5 TMG & Google Fonts)",
+    "short_title": "150-Store DACH Abmahnung Compliance Audit",
+    "date": "2027-01-01",
+    "methodology": {
+      "sample_source": "stores_index.jsonl.gz (custom-domain .de/.at/.ch DACH storefronts, zero .myshopify.com)",
+      "sampling_meta": {
+        "seed": 20270311,
+        "target_tlds": [
+          "de",
+          "at",
+          "ch"
+        ],
+        "eligible_pool_total": 2179,
+        "eligible_pool_by_platform": {
+          "shopify": 1720,
+          "woocommerce": 459
+        },
+        "eligible_pool_by_tld": {
+          "de": 1852,
+          "at": 115,
+          "ch": 212
+        },
+        "sampled_total": 150,
+        "sampled_by_platform": {
+          "shopify": 90,
+          "woocommerce": 60
+        },
+        "sampled_by_tld": {
+          "de": 120,
+          "at": 8,
+          "ch": 22
+        }
+      },
+      "concurrency": 10,
+      "timeout_sec": 8.0,
+      "max_response_bytes": 262144,
+      "waf_bypass_attempted": false,
+      "csr_caveat_zh": "本实测采用纯静态 HTTP GET（流式截断 <= 256 KB，不运行无头浏览器），无法执行客户端 JavaScript / Shadow DOM / Cookie 同意弹窗后动态注入的页脚组件。因此 § 356a BGB 电子撤回按钮比例严格定义为“静态 HTML 源码未检出占比”，并同步报告完整未截断首页对照组（<= 256 KB）以排除截断偏倚；实际法律合规评估需由商家或德语执业律师在浏览器交互态复核。",
+      "csr_caveat_en": "This audit uses polite static HTTP GET (stream-capped at <= 256 KB, zero headless browser) and does not execute client-side JS, Shadow DOM, or post-consent dynamically injected widgets. Accordingly, the § 356a BGB withdrawal button figure strictly measures static HTML non-detection (paired with an untruncated <= 256 KB homepage control) and requires interactive browser verification before any legal conclusion.",
+      "legal_disclaimer": "Technical empirical study only; not German legal advice (keine Rechtsberatung / RDG). Zero merchant domains or PII are stored or disclosed.",
+      "elapsed_sec": 122.26,
+      "peak_rss_mb": 78.23
+    },
+    "overall": {
+      "counts": {
+        "total_sampled": 150,
+        "waf_blocked": 3,
+        "evaluable_non_waf": 147,
+        "hard_unreachable": 15,
+        "non_live_storefront": 0,
+        "live_storefront": 132,
+        "untruncated_live_homepage": 40,
+        "policy_audited_stores": 124,
+        "impressum_readable": 119,
+        "impressum_non_waf_probed": 132,
+        "agb_readable": 86,
+        "widerruf_page_readable": 76
+      },
+      "reachability": {
+        "waf_blocked_rate": {
+          "count": 3,
+          "denominator": 150,
+          "pct": 2.0,
+          "ci95_low_pct": 0.68,
+          "ci95_high_pct": 5.71
+        },
+        "live_storefront_of_evaluable": {
+          "count": 132,
+          "denominator": 147,
+          "pct": 89.8,
+          "ci95_low_pct": 83.85,
+          "ci95_high_pct": 93.72
+        },
+        "hard_unreachable_of_evaluable": {
+          "count": 15,
+          "denominator": 147,
+          "pct": 10.2,
+          "ci95_low_pct": 6.28,
+          "ci95_high_pct": 16.15
+        },
+        "non_live_of_evaluable": {
+          "count": 0,
+          "denominator": 147,
+          "pct": 0.0,
+          "ci95_low_pct": 0.0,
+          "ci95_high_pct": 2.55
+        },
+        "home_truncated_at_256kb_of_live": {
+          "count": 92,
+          "denominator": 132,
+          "pct": 69.7,
+          "ci95_low_pct": 61.39,
+          "ci95_high_pct": 76.89
+        },
+        "hard_unreachable_breakdown": {
+          "tls_error": 10,
+          "http_402": 2,
+          "http_404": 2,
+          "http_423": 1
+        }
+      },
+      "widerrufsbutton_356a_bgb": {
+        "static_html_not_detected_of_live": {
+          "count": 127,
+          "denominator": 132,
+          "pct": 96.21,
+          "ci95_low_pct": 91.44,
+          "ci95_high_pct": 98.37
+        },
+        "static_html_detected_of_live": {
+          "count": 5,
+          "denominator": 132,
+          "pct": 3.79,
+          "ci95_low_pct": 1.63,
+          "ci95_high_pct": 8.56
+        },
+        "static_html_not_detected_untruncated_control": {
+          "count": 38,
+          "denominator": 40,
+          "pct": 95.0,
+          "ci95_low_pct": 83.5,
+          "ci95_high_pct": 98.62
+        },
+        "traditional_widerruf_link_only_no_button": {
+          "count": 10,
+          "denominator": 132,
+          "pct": 7.58,
+          "ci95_low_pct": 4.17,
+          "ci95_high_pct": 13.38
+        },
+        "spa_or_csr_framework_hint_of_live": {
+          "count": 0,
+          "denominator": 132,
+          "pct": 0.0,
+          "ci95_low_pct": 0.0,
+          "ci95_high_pct": 2.83
+        }
+      },
+      "odr_dead_link_uwg": {
+        "any_public_page_odr_residual_of_live": {
+          "count": 28,
+          "denominator": 132,
+          "pct": 21.21,
+          "ci95_low_pct": 15.1,
+          "ci95_high_pct": 28.95
+        },
+        "any_public_page_odr_residual_of_policy_audited": {
+          "count": 28,
+          "denominator": 124,
+          "pct": 22.58,
+          "ci95_low_pct": 16.11,
+          "ci95_high_pct": 30.7
+        },
+        "page_hit_counts": {
+          "homepage": 0,
+          "impressum": 22,
+          "agb": 16,
+          "widerruf": 0
+        }
+      },
+      "impressum_5_ddg_vs_tmg": {
+        "impressum_unreachable_of_non_waf_live": {
+          "count": 13,
+          "denominator": 132,
+          "pct": 9.85,
+          "ci95_low_pct": 5.85,
+          "ci95_high_pct": 16.12
+        },
+        "impressum_readable_of_live": {
+          "count": 119,
+          "denominator": 132,
+          "pct": 90.15,
+          "ci95_low_pct": 83.88,
+          "ci95_high_pct": 94.15
+        },
+        "outdated_5_tmg_of_readable_impressum": {
+          "count": 12,
+          "denominator": 119,
+          "pct": 10.08,
+          "ci95_low_pct": 5.86,
+          "ci95_high_pct": 16.8
+        },
+        "current_5_ddg_of_readable_impressum": {
+          "count": 7,
+          "denominator": 119,
+          "pct": 5.88,
+          "ci95_low_pct": 2.88,
+          "ci95_high_pct": 11.65
+        },
+        "only_outdated_tmg_of_readable_impressum": {
+          "count": 12,
+          "denominator": 119,
+          "pct": 10.08,
+          "ci95_low_pct": 5.86,
+          "ci95_high_pct": 16.8
+        },
+        "only_current_ddg_of_readable_impressum": {
+          "count": 7,
+          "denominator": 119,
+          "pct": 5.88,
+          "ci95_low_pct": 2.88,
+          "ci95_high_pct": 11.65
+        },
+        "mixed_both_tmg_and_ddg_of_readable_impressum": {
+          "count": 0,
+          "denominator": 119,
+          "pct": 0.0,
+          "ci95_low_pct": 0.0,
+          "ci95_high_pct": 3.13
+        },
+        "neither_tmg_nor_ddg_of_readable_impressum": {
+          "count": 100,
+          "denominator": 119,
+          "pct": 84.03,
+          "ci95_low_pct": 76.41,
+          "ci95_high_pct": 89.53
+        },
+        "missing_any_core_statutory_field_of_readable": {
+          "count": 65,
+          "denominator": 119,
+          "pct": 54.62,
+          "ci95_low_pct": 45.67,
+          "ci95_high_pct": 63.28
+        }
+      },
+      "google_fonts_gdpr": {
+        "bare_fonts_googleapis_any_page_of_live": {
+          "count": 26,
+          "denominator": 132,
+          "pct": 19.7,
+          "ci95_low_pct": 13.81,
+          "ci95_high_pct": 27.3
+        },
+        "bare_fonts_googleapis_css_stylesheet_of_live": {
+          "count": 23,
+          "denominator": 132,
+          "pct": 17.42,
+          "ci95_low_pct": 11.9,
+          "ci95_high_pct": 24.79
+        },
+        "bare_fonts_googleapis_homepage_of_live": {
+          "count": 25,
+          "denominator": 132,
+          "pct": 18.94,
+          "ci95_low_pct": 13.17,
+          "ci95_high_pct": 26.47
+        },
+        "bare_any_google_fonts_host_of_live": {
+          "count": 30,
+          "denominator": 132,
+          "pct": 22.73,
+          "ci95_low_pct": 16.41,
+          "ci95_high_pct": 30.59
+        },
+        "bare_fonts_googleapis_untruncated_home_control": {
+          "count": 10,
+          "denominator": 40,
+          "pct": 25.0,
+          "ci95_low_pct": 14.19,
+          "ci95_high_pct": 40.19
+        }
+      },
+      "composite_abmahnung_risk": {
+        "at_least_1_major_trap_of_live": {
+          "count": 128,
+          "denominator": 132,
+          "pct": 96.97,
+          "ci95_low_pct": 92.47,
+          "ci95_high_pct": 98.82
+        },
+        "at_least_2_major_traps_of_live": {
+          "count": 53,
+          "denominator": 132,
+          "pct": 40.15,
+          "ci95_low_pct": 32.18,
+          "ci95_high_pct": 48.68
+        },
+        "at_least_3_major_traps_of_live": {
+          "count": 12,
+          "denominator": 132,
+          "pct": 9.09,
+          "ci95_low_pct": 5.28,
+          "ci95_high_pct": 15.22
+        }
+      },
+      "telemetry": {
+        "total_http_requests": 474,
+        "homepage_latency_ms": {
+          "n": 132,
+          "mean": 3489.56,
+          "median": 3031.9,
+          "p90": 5785.5,
+          "max": 9327.6
+        }
+      }
+    },
+    "by_platform": {
+      "shopify": {
+        "counts": {
+          "total_sampled": 90,
+          "waf_blocked": 1,
+          "evaluable_non_waf": 89,
+          "hard_unreachable": 13,
+          "non_live_storefront": 0,
+          "live_storefront": 76,
+          "untruncated_live_homepage": 7,
+          "policy_audited_stores": 73,
+          "impressum_readable": 69,
+          "impressum_non_waf_probed": 76,
+          "agb_readable": 71,
+          "widerruf_page_readable": 70
+        },
+        "reachability": {
+          "waf_blocked_rate": {
+            "count": 1,
+            "denominator": 90,
+            "pct": 1.11,
+            "ci95_low_pct": 0.2,
+            "ci95_high_pct": 6.03
+          },
+          "live_storefront_of_evaluable": {
+            "count": 76,
+            "denominator": 89,
+            "pct": 85.39,
+            "ci95_low_pct": 76.6,
+            "ci95_high_pct": 91.26
+          },
+          "hard_unreachable_of_evaluable": {
+            "count": 13,
+            "denominator": 89,
+            "pct": 14.61,
+            "ci95_low_pct": 8.74,
+            "ci95_high_pct": 23.4
+          },
+          "non_live_of_evaluable": {
+            "count": 0,
+            "denominator": 89,
+            "pct": 0.0,
+            "ci95_low_pct": 0.0,
+            "ci95_high_pct": 4.14
+          },
+          "home_truncated_at_256kb_of_live": {
+            "count": 69,
+            "denominator": 76,
+            "pct": 90.79,
+            "ci95_low_pct": 82.19,
+            "ci95_high_pct": 95.47
+          },
+          "hard_unreachable_breakdown": {
+            "tls_error": 8,
+            "http_402": 2,
+            "http_404": 2,
+            "http_423": 1
+          }
+        },
+        "widerrufsbutton_356a_bgb": {
+          "static_html_not_detected_of_live": {
+            "count": 74,
+            "denominator": 76,
+            "pct": 97.37,
+            "ci95_low_pct": 90.9,
+            "ci95_high_pct": 99.28
+          },
+          "static_html_detected_of_live": {
+            "count": 2,
+            "denominator": 76,
+            "pct": 2.63,
+            "ci95_low_pct": 0.72,
+            "ci95_high_pct": 9.1
+          },
+          "static_html_not_detected_untruncated_control": {
+            "count": 7,
+            "denominator": 7,
+            "pct": 100.0,
+            "ci95_low_pct": 64.57,
+            "ci95_high_pct": 100.0
+          },
+          "traditional_widerruf_link_only_no_button": {
+            "count": 7,
+            "denominator": 76,
+            "pct": 9.21,
+            "ci95_low_pct": 4.53,
+            "ci95_high_pct": 17.81
+          },
+          "spa_or_csr_framework_hint_of_live": {
+            "count": 0,
+            "denominator": 76,
+            "pct": 0.0,
+            "ci95_low_pct": 0.0,
+            "ci95_high_pct": 4.81
+          }
+        },
+        "odr_dead_link_uwg": {
+          "any_public_page_odr_residual_of_live": {
+            "count": 15,
+            "denominator": 76,
+            "pct": 19.74,
+            "ci95_low_pct": 12.34,
+            "ci95_high_pct": 30.04
+          },
+          "any_public_page_odr_residual_of_policy_audited": {
+            "count": 15,
+            "denominator": 73,
+            "pct": 20.55,
+            "ci95_low_pct": 12.87,
+            "ci95_high_pct": 31.17
+          },
+          "page_hit_counts": {
+            "homepage": 0,
+            "impressum": 11,
+            "agb": 14,
+            "widerruf": 0
+          }
+        },
+        "impressum_5_ddg_vs_tmg": {
+          "impressum_unreachable_of_non_waf_live": {
+            "count": 7,
+            "denominator": 76,
+            "pct": 9.21,
+            "ci95_low_pct": 4.53,
+            "ci95_high_pct": 17.81
+          },
+          "impressum_readable_of_live": {
+            "count": 69,
+            "denominator": 76,
+            "pct": 90.79,
+            "ci95_low_pct": 82.19,
+            "ci95_high_pct": 95.47
+          },
+          "outdated_5_tmg_of_readable_impressum": {
+            "count": 4,
+            "denominator": 69,
+            "pct": 5.8,
+            "ci95_low_pct": 2.28,
+            "ci95_high_pct": 13.98
+          },
+          "current_5_ddg_of_readable_impressum": {
+            "count": 5,
+            "denominator": 69,
+            "pct": 7.25,
+            "ci95_low_pct": 3.13,
+            "ci95_high_pct": 15.87
+          },
+          "only_outdated_tmg_of_readable_impressum": {
+            "count": 4,
+            "denominator": 69,
+            "pct": 5.8,
+            "ci95_low_pct": 2.28,
+            "ci95_high_pct": 13.98
+          },
+          "only_current_ddg_of_readable_impressum": {
+            "count": 5,
+            "denominator": 69,
+            "pct": 7.25,
+            "ci95_low_pct": 3.13,
+            "ci95_high_pct": 15.87
+          },
+          "mixed_both_tmg_and_ddg_of_readable_impressum": {
+            "count": 0,
+            "denominator": 69,
+            "pct": 0.0,
+            "ci95_low_pct": 0.0,
+            "ci95_high_pct": 5.27
+          },
+          "neither_tmg_nor_ddg_of_readable_impressum": {
+            "count": 60,
+            "denominator": 69,
+            "pct": 86.96,
+            "ci95_low_pct": 77.03,
+            "ci95_high_pct": 92.98
+          },
+          "missing_any_core_statutory_field_of_readable": {
+            "count": 42,
+            "denominator": 69,
+            "pct": 60.87,
+            "ci95_low_pct": 49.07,
+            "ci95_high_pct": 71.52
+          }
+        },
+        "google_fonts_gdpr": {
+          "bare_fonts_googleapis_any_page_of_live": {
+            "count": 10,
+            "denominator": 76,
+            "pct": 13.16,
+            "ci95_low_pct": 7.31,
+            "ci95_high_pct": 22.55
+          },
+          "bare_fonts_googleapis_css_stylesheet_of_live": {
+            "count": 8,
+            "denominator": 76,
+            "pct": 10.53,
+            "ci95_low_pct": 5.43,
+            "ci95_high_pct": 19.42
+          },
+          "bare_fonts_googleapis_homepage_of_live": {
+            "count": 9,
+            "denominator": 76,
+            "pct": 11.84,
+            "ci95_low_pct": 6.36,
+            "ci95_high_pct": 21.0
+          },
+          "bare_any_google_fonts_host_of_live": {
+            "count": 10,
+            "denominator": 76,
+            "pct": 13.16,
+            "ci95_low_pct": 7.31,
+            "ci95_high_pct": 22.55
+          },
+          "bare_fonts_googleapis_untruncated_home_control": {
+            "count": 0,
+            "denominator": 7,
+            "pct": 0.0,
+            "ci95_low_pct": 0.0,
+            "ci95_high_pct": 35.43
+          }
+        },
+        "composite_abmahnung_risk": {
+          "at_least_1_major_trap_of_live": {
+            "count": 75,
+            "denominator": 76,
+            "pct": 98.68,
+            "ci95_low_pct": 92.92,
+            "ci95_high_pct": 99.77
+          },
+          "at_least_2_major_traps_of_live": {
+            "count": 22,
+            "denominator": 76,
+            "pct": 28.95,
+            "ci95_low_pct": 19.96,
+            "ci95_high_pct": 39.96
+          },
+          "at_least_3_major_traps_of_live": {
+            "count": 6,
+            "denominator": 76,
+            "pct": 7.89,
+            "ci95_low_pct": 3.67,
+            "ci95_high_pct": 16.17
+          }
+        },
+        "telemetry": {
+          "total_http_requests": 334,
+          "homepage_latency_ms": {
+            "n": 76,
+            "mean": 2861.53,
+            "median": 2154.65,
+            "p90": 4366.7,
+            "max": 8456.4
+          }
+        }
+      },
+      "woocommerce": {
+        "counts": {
+          "total_sampled": 60,
+          "waf_blocked": 2,
+          "evaluable_non_waf": 58,
+          "hard_unreachable": 2,
+          "non_live_storefront": 0,
+          "live_storefront": 56,
+          "untruncated_live_homepage": 33,
+          "policy_audited_stores": 51,
+          "impressum_readable": 50,
+          "impressum_non_waf_probed": 56,
+          "agb_readable": 15,
+          "widerruf_page_readable": 6
+        },
+        "reachability": {
+          "waf_blocked_rate": {
+            "count": 2,
+            "denominator": 60,
+            "pct": 3.33,
+            "ci95_low_pct": 0.92,
+            "ci95_high_pct": 11.36
+          },
+          "live_storefront_of_evaluable": {
+            "count": 56,
+            "denominator": 58,
+            "pct": 96.55,
+            "ci95_low_pct": 88.27,
+            "ci95_high_pct": 99.05
+          },
+          "hard_unreachable_of_evaluable": {
+            "count": 2,
+            "denominator": 58,
+            "pct": 3.45,
+            "ci95_low_pct": 0.95,
+            "ci95_high_pct": 11.73
+          },
+          "non_live_of_evaluable": {
+            "count": 0,
+            "denominator": 58,
+            "pct": 0.0,
+            "ci95_low_pct": 0.0,
+            "ci95_high_pct": 6.21
+          },
+          "home_truncated_at_256kb_of_live": {
+            "count": 23,
+            "denominator": 56,
+            "pct": 41.07,
+            "ci95_low_pct": 29.17,
+            "ci95_high_pct": 54.12
+          },
+          "hard_unreachable_breakdown": {
+            "tls_error": 2
+          }
+        },
+        "widerrufsbutton_356a_bgb": {
+          "static_html_not_detected_of_live": {
+            "count": 53,
+            "denominator": 56,
+            "pct": 94.64,
+            "ci95_low_pct": 85.39,
+            "ci95_high_pct": 98.16
+          },
+          "static_html_detected_of_live": {
+            "count": 3,
+            "denominator": 56,
+            "pct": 5.36,
+            "ci95_low_pct": 1.84,
+            "ci95_high_pct": 14.61
+          },
+          "static_html_not_detected_untruncated_control": {
+            "count": 31,
+            "denominator": 33,
+            "pct": 93.94,
+            "ci95_low_pct": 80.39,
+            "ci95_high_pct": 98.32
+          },
+          "traditional_widerruf_link_only_no_button": {
+            "count": 3,
+            "denominator": 56,
+            "pct": 5.36,
+            "ci95_low_pct": 1.84,
+            "ci95_high_pct": 14.61
+          },
+          "spa_or_csr_framework_hint_of_live": {
+            "count": 0,
+            "denominator": 56,
+            "pct": 0.0,
+            "ci95_low_pct": 0.0,
+            "ci95_high_pct": 6.42
+          }
+        },
+        "odr_dead_link_uwg": {
+          "any_public_page_odr_residual_of_live": {
+            "count": 13,
+            "denominator": 56,
+            "pct": 23.21,
+            "ci95_low_pct": 14.1,
+            "ci95_high_pct": 35.77
+          },
+          "any_public_page_odr_residual_of_policy_audited": {
+            "count": 13,
+            "denominator": 51,
+            "pct": 25.49,
+            "ci95_low_pct": 15.55,
+            "ci95_high_pct": 38.87
+          },
+          "page_hit_counts": {
+            "homepage": 0,
+            "impressum": 11,
+            "agb": 2,
+            "widerruf": 0
+          }
+        },
+        "impressum_5_ddg_vs_tmg": {
+          "impressum_unreachable_of_non_waf_live": {
+            "count": 6,
+            "denominator": 56,
+            "pct": 10.71,
+            "ci95_low_pct": 5.0,
+            "ci95_high_pct": 21.47
+          },
+          "impressum_readable_of_live": {
+            "count": 50,
+            "denominator": 56,
+            "pct": 89.29,
+            "ci95_low_pct": 78.53,
+            "ci95_high_pct": 95.0
+          },
+          "outdated_5_tmg_of_readable_impressum": {
+            "count": 8,
+            "denominator": 50,
+            "pct": 16.0,
+            "ci95_low_pct": 8.34,
+            "ci95_high_pct": 28.51
+          },
+          "current_5_ddg_of_readable_impressum": {
+            "count": 2,
+            "denominator": 50,
+            "pct": 4.0,
+            "ci95_low_pct": 1.1,
+            "ci95_high_pct": 13.46
+          },
+          "only_outdated_tmg_of_readable_impressum": {
+            "count": 8,
+            "denominator": 50,
+            "pct": 16.0,
+            "ci95_low_pct": 8.34,
+            "ci95_high_pct": 28.51
+          },
+          "only_current_ddg_of_readable_impressum": {
+            "count": 2,
+            "denominator": 50,
+            "pct": 4.0,
+            "ci95_low_pct": 1.1,
+            "ci95_high_pct": 13.46
+          },
+          "mixed_both_tmg_and_ddg_of_readable_impressum": {
+            "count": 0,
+            "denominator": 50,
+            "pct": 0.0,
+            "ci95_low_pct": 0.0,
+            "ci95_high_pct": 7.13
+          },
+          "neither_tmg_nor_ddg_of_readable_impressum": {
+            "count": 40,
+            "denominator": 50,
+            "pct": 80.0,
+            "ci95_low_pct": 66.96,
+            "ci95_high_pct": 88.76
+          },
+          "missing_any_core_statutory_field_of_readable": {
+            "count": 23,
+            "denominator": 50,
+            "pct": 46.0,
+            "ci95_low_pct": 32.97,
+            "ci95_high_pct": 59.6
+          }
+        },
+        "google_fonts_gdpr": {
+          "bare_fonts_googleapis_any_page_of_live": {
+            "count": 16,
+            "denominator": 56,
+            "pct": 28.57,
+            "ci95_low_pct": 18.42,
+            "ci95_high_pct": 41.48
+          },
+          "bare_fonts_googleapis_css_stylesheet_of_live": {
+            "count": 15,
+            "denominator": 56,
+            "pct": 26.79,
+            "ci95_low_pct": 16.96,
+            "ci95_high_pct": 39.59
+          },
+          "bare_fonts_googleapis_homepage_of_live": {
+            "count": 16,
+            "denominator": 56,
+            "pct": 28.57,
+            "ci95_low_pct": 18.42,
+            "ci95_high_pct": 41.48
+          },
+          "bare_any_google_fonts_host_of_live": {
+            "count": 20,
+            "denominator": 56,
+            "pct": 35.71,
+            "ci95_low_pct": 24.46,
+            "ci95_high_pct": 48.81
+          },
+          "bare_fonts_googleapis_untruncated_home_control": {
+            "count": 10,
+            "denominator": 33,
+            "pct": 30.3,
+            "ci95_low_pct": 17.38,
+            "ci95_high_pct": 47.34
+          }
+        },
+        "composite_abmahnung_risk": {
+          "at_least_1_major_trap_of_live": {
+            "count": 53,
+            "denominator": 56,
+            "pct": 94.64,
+            "ci95_low_pct": 85.39,
+            "ci95_high_pct": 98.16
+          },
+          "at_least_2_major_traps_of_live": {
+            "count": 31,
+            "denominator": 56,
+            "pct": 55.36,
+            "ci95_low_pct": 42.41,
+            "ci95_high_pct": 67.61
+          },
+          "at_least_3_major_traps_of_live": {
+            "count": 6,
+            "denominator": 56,
+            "pct": 10.71,
+            "ci95_low_pct": 5.0,
+            "ci95_high_pct": 21.47
+          }
+        },
+        "telemetry": {
+          "total_http_requests": 140,
+          "homepage_latency_ms": {
+            "n": 56,
+            "mean": 4341.87,
+            "median": 4240.35,
+            "p90": 7704.7,
+            "max": 9327.6
+          }
+        }
+      }
+    },
+    "by_region": {
+      "de_germany": {
+        "counts": {
+          "total_sampled": 120,
+          "waf_blocked": 3,
+          "evaluable_non_waf": 117,
+          "hard_unreachable": 14,
+          "non_live_storefront": 0,
+          "live_storefront": 103,
+          "untruncated_live_homepage": 27,
+          "policy_audited_stores": 101,
+          "impressum_readable": 96,
+          "impressum_non_waf_probed": 103,
+          "agb_readable": 71,
+          "widerruf_page_readable": 65
+        },
+        "reachability": {
+          "waf_blocked_rate": {
+            "count": 3,
+            "denominator": 120,
+            "pct": 2.5,
+            "ci95_low_pct": 0.85,
+            "ci95_high_pct": 7.09
+          },
+          "live_storefront_of_evaluable": {
+            "count": 103,
+            "denominator": 117,
+            "pct": 88.03,
+            "ci95_low_pct": 80.91,
+            "ci95_high_pct": 92.74
+          },
+          "hard_unreachable_of_evaluable": {
+            "count": 14,
+            "denominator": 117,
+            "pct": 11.97,
+            "ci95_low_pct": 7.26,
+            "ci95_high_pct": 19.09
+          },
+          "non_live_of_evaluable": {
+            "count": 0,
+            "denominator": 117,
+            "pct": 0.0,
+            "ci95_low_pct": 0.0,
+            "ci95_high_pct": 3.18
+          },
+          "home_truncated_at_256kb_of_live": {
+            "count": 76,
+            "denominator": 103,
+            "pct": 73.79,
+            "ci95_low_pct": 64.55,
+            "ci95_high_pct": 81.31
+          },
+          "hard_unreachable_breakdown": {
+            "tls_error": 9,
+            "http_402": 2,
+            "http_404": 2,
+            "http_423": 1
+          }
+        },
+        "widerrufsbutton_356a_bgb": {
+          "static_html_not_detected_of_live": {
+            "count": 99,
+            "denominator": 103,
+            "pct": 96.12,
+            "ci95_low_pct": 90.44,
+            "ci95_high_pct": 98.48
+          },
+          "static_html_detected_of_live": {
+            "count": 4,
+            "denominator": 103,
+            "pct": 3.88,
+            "ci95_low_pct": 1.52,
+            "ci95_high_pct": 9.56
+          },
+          "static_html_not_detected_untruncated_control": {
+            "count": 26,
+            "denominator": 27,
+            "pct": 96.3,
+            "ci95_low_pct": 81.72,
+            "ci95_high_pct": 99.34
+          },
+          "traditional_widerruf_link_only_no_button": {
+            "count": 8,
+            "denominator": 103,
+            "pct": 7.77,
+            "ci95_low_pct": 3.99,
+            "ci95_high_pct": 14.58
+          },
+          "spa_or_csr_framework_hint_of_live": {
+            "count": 0,
+            "denominator": 103,
+            "pct": 0.0,
+            "ci95_low_pct": 0.0,
+            "ci95_high_pct": 3.6
+          }
+        },
+        "odr_dead_link_uwg": {
+          "any_public_page_odr_residual_of_live": {
+            "count": 27,
+            "denominator": 103,
+            "pct": 26.21,
+            "ci95_low_pct": 18.69,
+            "ci95_high_pct": 35.45
+          },
+          "any_public_page_odr_residual_of_policy_audited": {
+            "count": 27,
+            "denominator": 101,
+            "pct": 26.73,
+            "ci95_low_pct": 19.07,
+            "ci95_high_pct": 36.1
+          },
+          "page_hit_counts": {
+            "homepage": 0,
+            "impressum": 21,
+            "agb": 16,
+            "widerruf": 0
+          }
+        },
+        "impressum_5_ddg_vs_tmg": {
+          "impressum_unreachable_of_non_waf_live": {
+            "count": 7,
+            "denominator": 103,
+            "pct": 6.8,
+            "ci95_low_pct": 3.33,
+            "ci95_high_pct": 13.37
+          },
+          "impressum_readable_of_live": {
+            "count": 96,
+            "denominator": 103,
+            "pct": 93.2,
+            "ci95_low_pct": 86.63,
+            "ci95_high_pct": 96.67
+          },
+          "outdated_5_tmg_of_readable_impressum": {
+            "count": 12,
+            "denominator": 96,
+            "pct": 12.5,
+            "ci95_low_pct": 7.3,
+            "ci95_high_pct": 20.59
+          },
+          "current_5_ddg_of_readable_impressum": {
+            "count": 7,
+            "denominator": 96,
+            "pct": 7.29,
+            "ci95_low_pct": 3.58,
+            "ci95_high_pct": 14.29
+          },
+          "only_outdated_tmg_of_readable_impressum": {
+            "count": 12,
+            "denominator": 96,
+            "pct": 12.5,
+            "ci95_low_pct": 7.3,
+            "ci95_high_pct": 20.59
+          },
+          "only_current_ddg_of_readable_impressum": {
+            "count": 7,
+            "denominator": 96,
+            "pct": 7.29,
+            "ci95_low_pct": 3.58,
+            "ci95_high_pct": 14.29
+          },
+          "mixed_both_tmg_and_ddg_of_readable_impressum": {
+            "count": 0,
+            "denominator": 96,
+            "pct": 0.0,
+            "ci95_low_pct": 0.0,
+            "ci95_high_pct": 3.85
+          },
+          "neither_tmg_nor_ddg_of_readable_impressum": {
+            "count": 77,
+            "denominator": 96,
+            "pct": 80.21,
+            "ci95_low_pct": 71.14,
+            "ci95_high_pct": 86.95
+          },
+          "missing_any_core_statutory_field_of_readable": {
+            "count": 49,
+            "denominator": 96,
+            "pct": 51.04,
+            "ci95_low_pct": 41.2,
+            "ci95_high_pct": 60.81
+          }
+        },
+        "google_fonts_gdpr": {
+          "bare_fonts_googleapis_any_page_of_live": {
+            "count": 15,
+            "denominator": 103,
+            "pct": 14.56,
+            "ci95_low_pct": 9.03,
+            "ci95_high_pct": 22.65
+          },
+          "bare_fonts_googleapis_css_stylesheet_of_live": {
+            "count": 13,
+            "denominator": 103,
+            "pct": 12.62,
+            "ci95_low_pct": 7.53,
+            "ci95_high_pct": 20.4
+          },
+          "bare_fonts_googleapis_homepage_of_live": {
+            "count": 15,
+            "denominator": 103,
+            "pct": 14.56,
+            "ci95_low_pct": 9.03,
+            "ci95_high_pct": 22.65
+          },
+          "bare_any_google_fonts_host_of_live": {
+            "count": 19,
+            "denominator": 103,
+            "pct": 18.45,
+            "ci95_low_pct": 12.14,
+            "ci95_high_pct": 27.02
+          },
+          "bare_fonts_googleapis_untruncated_home_control": {
+            "count": 5,
+            "denominator": 27,
+            "pct": 18.52,
+            "ci95_low_pct": 8.18,
+            "ci95_high_pct": 36.7
+          }
+        },
+        "composite_abmahnung_risk": {
+          "at_least_1_major_trap_of_live": {
+            "count": 100,
+            "denominator": 103,
+            "pct": 97.09,
+            "ci95_low_pct": 91.78,
+            "ci95_high_pct": 99.0
+          },
+          "at_least_2_major_traps_of_live": {
+            "count": 41,
+            "denominator": 103,
+            "pct": 39.81,
+            "ci95_low_pct": 30.88,
+            "ci95_high_pct": 49.46
+          },
+          "at_least_3_major_traps_of_live": {
+            "count": 12,
+            "denominator": 103,
+            "pct": 11.65,
+            "ci95_low_pct": 6.79,
+            "ci95_high_pct": 19.27
+          }
+        },
+        "telemetry": {
+          "total_http_requests": 381,
+          "homepage_latency_ms": {
+            "n": 103,
+            "mean": 3276.3,
+            "median": 2861.5,
+            "p90": 5176.3,
+            "max": 8656.5
+          }
+        }
+      },
+      "at_ch_dach": {
+        "counts": {
+          "total_sampled": 30,
+          "waf_blocked": 0,
+          "evaluable_non_waf": 30,
+          "hard_unreachable": 1,
+          "non_live_storefront": 0,
+          "live_storefront": 29,
+          "untruncated_live_homepage": 13,
+          "policy_audited_stores": 23,
+          "impressum_readable": 23,
+          "impressum_non_waf_probed": 29,
+          "agb_readable": 15,
+          "widerruf_page_readable": 11
+        },
+        "reachability": {
+          "waf_blocked_rate": {
+            "count": 0,
+            "denominator": 30,
+            "pct": 0.0,
+            "ci95_low_pct": 0.0,
+            "ci95_high_pct": 11.35
+          },
+          "live_storefront_of_evaluable": {
+            "count": 29,
+            "denominator": 30,
+            "pct": 96.67,
+            "ci95_low_pct": 83.33,
+            "ci95_high_pct": 99.41
+          },
+          "hard_unreachable_of_evaluable": {
+            "count": 1,
+            "denominator": 30,
+            "pct": 3.33,
+            "ci95_low_pct": 0.59,
+            "ci95_high_pct": 16.67
+          },
+          "non_live_of_evaluable": {
+            "count": 0,
+            "denominator": 30,
+            "pct": 0.0,
+            "ci95_low_pct": 0.0,
+            "ci95_high_pct": 11.35
+          },
+          "home_truncated_at_256kb_of_live": {
+            "count": 16,
+            "denominator": 29,
+            "pct": 55.17,
+            "ci95_low_pct": 37.55,
+            "ci95_high_pct": 71.59
+          },
+          "hard_unreachable_breakdown": {
+            "tls_error": 1
+          }
+        },
+        "widerrufsbutton_356a_bgb": {
+          "static_html_not_detected_of_live": {
+            "count": 28,
+            "denominator": 29,
+            "pct": 96.55,
+            "ci95_low_pct": 82.82,
+            "ci95_high_pct": 99.39
+          },
+          "static_html_detected_of_live": {
+            "count": 1,
+            "denominator": 29,
+            "pct": 3.45,
+            "ci95_low_pct": 0.61,
+            "ci95_high_pct": 17.18
+          },
+          "static_html_not_detected_untruncated_control": {
+            "count": 12,
+            "denominator": 13,
+            "pct": 92.31,
+            "ci95_low_pct": 66.69,
+            "ci95_high_pct": 98.63
+          },
+          "traditional_widerruf_link_only_no_button": {
+            "count": 2,
+            "denominator": 29,
+            "pct": 6.9,
+            "ci95_low_pct": 1.91,
+            "ci95_high_pct": 21.96
+          },
+          "spa_or_csr_framework_hint_of_live": {
+            "count": 0,
+            "denominator": 29,
+            "pct": 0.0,
+            "ci95_low_pct": 0.0,
+            "ci95_high_pct": 11.7
+          }
+        },
+        "odr_dead_link_uwg": {
+          "any_public_page_odr_residual_of_live": {
+            "count": 1,
+            "denominator": 29,
+            "pct": 3.45,
+            "ci95_low_pct": 0.61,
+            "ci95_high_pct": 17.18
+          },
+          "any_public_page_odr_residual_of_policy_audited": {
+            "count": 1,
+            "denominator": 23,
+            "pct": 4.35,
+            "ci95_low_pct": 0.77,
+            "ci95_high_pct": 20.99
+          },
+          "page_hit_counts": {
+            "homepage": 0,
+            "impressum": 1,
+            "agb": 0,
+            "widerruf": 0
+          }
+        },
+        "impressum_5_ddg_vs_tmg": {
+          "impressum_unreachable_of_non_waf_live": {
+            "count": 6,
+            "denominator": 29,
+            "pct": 20.69,
+            "ci95_low_pct": 9.85,
+            "ci95_high_pct": 38.39
+          },
+          "impressum_readable_of_live": {
+            "count": 23,
+            "denominator": 29,
+            "pct": 79.31,
+            "ci95_low_pct": 61.61,
+            "ci95_high_pct": 90.15
+          },
+          "outdated_5_tmg_of_readable_impressum": {
+            "count": 0,
+            "denominator": 23,
+            "pct": 0.0,
+            "ci95_low_pct": 0.0,
+            "ci95_high_pct": 14.31
+          },
+          "current_5_ddg_of_readable_impressum": {
+            "count": 0,
+            "denominator": 23,
+            "pct": 0.0,
+            "ci95_low_pct": 0.0,
+            "ci95_high_pct": 14.31
+          },
+          "only_outdated_tmg_of_readable_impressum": {
+            "count": 0,
+            "denominator": 23,
+            "pct": 0.0,
+            "ci95_low_pct": 0.0,
+            "ci95_high_pct": 14.31
+          },
+          "only_current_ddg_of_readable_impressum": {
+            "count": 0,
+            "denominator": 23,
+            "pct": 0.0,
+            "ci95_low_pct": 0.0,
+            "ci95_high_pct": 14.31
+          },
+          "mixed_both_tmg_and_ddg_of_readable_impressum": {
+            "count": 0,
+            "denominator": 23,
+            "pct": 0.0,
+            "ci95_low_pct": 0.0,
+            "ci95_high_pct": 14.31
+          },
+          "neither_tmg_nor_ddg_of_readable_impressum": {
+            "count": 23,
+            "denominator": 23,
+            "pct": 100.0,
+            "ci95_low_pct": 85.69,
+            "ci95_high_pct": 100.0
+          },
+          "missing_any_core_statutory_field_of_readable": {
+            "count": 16,
+            "denominator": 23,
+            "pct": 69.57,
+            "ci95_low_pct": 49.13,
+            "ci95_high_pct": 84.4
+          }
+        },
+        "google_fonts_gdpr": {
+          "bare_fonts_googleapis_any_page_of_live": {
+            "count": 11,
+            "denominator": 29,
+            "pct": 37.93,
+            "ci95_low_pct": 22.69,
+            "ci95_high_pct": 56.0
+          },
+          "bare_fonts_googleapis_css_stylesheet_of_live": {
+            "count": 10,
+            "denominator": 29,
+            "pct": 34.48,
+            "ci95_low_pct": 19.94,
+            "ci95_high_pct": 52.65
+          },
+          "bare_fonts_googleapis_homepage_of_live": {
+            "count": 10,
+            "denominator": 29,
+            "pct": 34.48,
+            "ci95_low_pct": 19.94,
+            "ci95_high_pct": 52.65
+          },
+          "bare_any_google_fonts_host_of_live": {
+            "count": 11,
+            "denominator": 29,
+            "pct": 37.93,
+            "ci95_low_pct": 22.69,
+            "ci95_high_pct": 56.0
+          },
+          "bare_fonts_googleapis_untruncated_home_control": {
+            "count": 5,
+            "denominator": 13,
+            "pct": 38.46,
+            "ci95_low_pct": 17.71,
+            "ci95_high_pct": 64.48
+          }
+        },
+        "composite_abmahnung_risk": {
+          "at_least_1_major_trap_of_live": {
+            "count": 28,
+            "denominator": 29,
+            "pct": 96.55,
+            "ci95_low_pct": 82.82,
+            "ci95_high_pct": 99.39
+          },
+          "at_least_2_major_traps_of_live": {
+            "count": 12,
+            "denominator": 29,
+            "pct": 41.38,
+            "ci95_low_pct": 25.51,
+            "ci95_high_pct": 59.26
+          },
+          "at_least_3_major_traps_of_live": {
+            "count": 0,
+            "denominator": 29,
+            "pct": 0.0,
+            "ci95_low_pct": 0.0,
+            "ci95_high_pct": 11.7
+          }
+        },
+        "telemetry": {
+          "total_http_requests": 93,
+          "homepage_latency_ms": {
+            "n": 29,
+            "mean": 4246.98,
+            "median": 3602.1,
+            "p90": 8282.1,
+            "max": 9327.6
+          }
+        }
+      }
+    }
+  },
+  "sponsorguard": {
+    "id": "youtube-sponsor-link-rot-audit",
+    "title": "YouTube Product Review Silent Link Rot Audit Across 150 Public Videos & 111 Anonymous Channels (2023–2026)",
+    "short_title": "150-Video YouTube Sponsor Link Rot Audit",
+    "date": "2027-01-01",
+    "methodology": {
+      "discovery_method": "Public YouTube Innertube Search across 34 generic English consumer-tech review queries (zero brand/channel names)",
+      "video_verification": "oEmbed HTTP 200 + youtubei/v1/player hasVideoDetails=true + isUnlisted=false",
+      "target_years": [
+        "2023",
+        "2024",
+        "2025",
+        "2026"
+      ],
+      "max_videos_per_anonymous_channel": 3,
+      "unique_anonymous_channels_covered": 111,
+      "candidates_probed": 613,
+      "max_commercial_links_checked_per_video": 6,
+      "redirect_cap": 5,
+      "ssrf_validated_every_hop": true,
+      "concurrency": 10,
+      "timeout_sec": 8.0,
+      "max_response_bytes": 262144,
+      "waf_bypass_attempted": false,
+      "waf_excluded_from_dead_links": true,
+      "zero_identity_disclosure": "Zero video IDs, video titles, channel names, creator handles, or brand domains are stored or published.",
+      "elapsed_sec": 254.01,
+      "peak_rss_mb": 47.52
+    },
+    "overall": {
+      "video_counts": {
+        "total_videos": 150,
+        "videos_with_any_url": 91,
+        "videos_with_commercial_links": 90,
+        "videos_with_evaluable_commercial_links": 62,
+        "videos_with_at_least_1_dead_link": 23,
+        "videos_with_at_least_1_hard_dead_link": 23,
+        "videos_with_at_least_1_dead_shortlink": 13,
+        "videos_with_all_evaluable_links_dead": 7,
+        "videos_with_waf_blocked_link": 63
+      },
+      "video_rates": {
+        "has_commercial_links_of_all_videos": {
+          "count": 90,
+          "denominator": 150,
+          "pct": 60.0,
+          "ci95_low_pct": 52.0,
+          "ci95_high_pct": 67.5
+        },
+        "at_least_1_dead_link_of_all_videos": {
+          "count": 23,
+          "denominator": 150,
+          "pct": 15.33,
+          "ci95_low_pct": 10.44,
+          "ci95_high_pct": 21.96
+        },
+        "at_least_1_dead_link_of_commercial_videos": {
+          "count": 23,
+          "denominator": 90,
+          "pct": 25.56,
+          "ci95_low_pct": 17.67,
+          "ci95_high_pct": 35.44
+        },
+        "at_least_1_dead_link_of_evaluable_videos": {
+          "count": 23,
+          "denominator": 62,
+          "pct": 37.1,
+          "ci95_low_pct": 26.16,
+          "ci95_high_pct": 49.54
+        },
+        "at_least_1_hard_dead_link_of_evaluable_videos": {
+          "count": 23,
+          "denominator": 62,
+          "pct": 37.1,
+          "ci95_low_pct": 26.16,
+          "ci95_high_pct": 49.54
+        },
+        "at_least_1_dead_shortlink_of_commercial_videos": {
+          "count": 13,
+          "denominator": 90,
+          "pct": 14.44,
+          "ci95_low_pct": 8.64,
+          "ci95_high_pct": 23.16
+        },
+        "all_evaluable_links_dead_of_evaluable_videos": {
+          "count": 7,
+          "denominator": 62,
+          "pct": 11.29,
+          "ci95_low_pct": 5.58,
+          "ci95_high_pct": 21.52
+        }
+      },
+      "link_counts": {
+        "total_commercial_links_checked": 362,
+        "waf_blocked_links": 196,
+        "ssrf_blocked_links": 0,
+        "evaluable_links": 166,
+        "alive_2xx_links": 127,
+        "dead_links_total": 39,
+        "hard_dead_links_total": 39,
+        "shortlink_or_affiliate_checked": 191,
+        "shortlink_or_affiliate_evaluable": 37,
+        "shortlink_or_affiliate_dead": 19,
+        "direct_brand_or_product_checked": 171,
+        "direct_brand_or_product_evaluable": 129,
+        "direct_brand_or_product_dead": 20
+      },
+      "link_rates": {
+        "waf_blocked_rate_of_all_links": {
+          "count": 196,
+          "denominator": 362,
+          "pct": 54.14,
+          "ci95_low_pct": 48.99,
+          "ci95_high_pct": 59.21
+        },
+        "dead_rate_of_evaluable_links": {
+          "count": 39,
+          "denominator": 166,
+          "pct": 23.49,
+          "ci95_low_pct": 17.69,
+          "ci95_high_pct": 30.5
+        },
+        "hard_dead_rate_of_evaluable_links": {
+          "count": 39,
+          "denominator": 166,
+          "pct": 23.49,
+          "ci95_low_pct": 17.69,
+          "ci95_high_pct": 30.5
+        },
+        "dead_rate_of_all_checked_links": {
+          "count": 39,
+          "denominator": 362,
+          "pct": 10.77,
+          "ci95_low_pct": 7.98,
+          "ci95_high_pct": 14.39
+        },
+        "shortlink_share_of_all_links": {
+          "count": 191,
+          "denominator": 362,
+          "pct": 52.76,
+          "ci95_low_pct": 47.62,
+          "ci95_high_pct": 57.85
+        },
+        "shortlink_dead_rate_of_evaluable": {
+          "count": 19,
+          "denominator": 37,
+          "pct": 51.35,
+          "ci95_low_pct": 35.89,
+          "ci95_high_pct": 66.55
+        },
+        "direct_link_dead_rate_of_evaluable": {
+          "count": 20,
+          "denominator": 129,
+          "pct": 15.5,
+          "ci95_low_pct": 10.27,
+          "ci95_high_pct": 22.74
+        }
+      },
+      "redirect_depth": {
+        "distribution": {
+          "0_hops": 194,
+          "1_hops": 110,
+          "2_hops": 38,
+          "3_hops": 19,
+          "4_hops": 1
+        },
+        "hops_summary": {
+          "n": 362,
+          "mean": 0.68,
+          "median": 0.0,
+          "p90": 2.0,
+          "max": 4.0
+        }
+      },
+      "status_breakdown": {
+        "waf_blocked": 196,
+        "alive_2xx": 127,
+        "dead_dns_tls_network": 30,
+        "dead_404_410": 7,
+        "dead_timeout": 2
+      },
+      "dead_failure_types": {
+        "dead_dns_tls_network": 30,
+        "dead_404_410": 7,
+        "dead_timeout": 2
+      },
+      "telemetry": {
+        "commercial_links_per_video_with_links": {
+          "n": 90,
+          "mean": 8.09,
+          "median": 5.0,
+          "p90": 19.0,
+          "max": 72.0
+        },
+        "link_latency_ms": {
+          "n": 362,
+          "mean": 2251.55,
+          "median": 1992.15,
+          "p90": 4405.2,
+          "max": 10444.2
+        }
+      }
+    },
+    "by_year": {
+      "2023": {
+        "video_counts": {
+          "total_videos": 29,
+          "videos_with_any_url": 18,
+          "videos_with_commercial_links": 18,
+          "videos_with_evaluable_commercial_links": 11,
+          "videos_with_at_least_1_dead_link": 3,
+          "videos_with_at_least_1_hard_dead_link": 3,
+          "videos_with_at_least_1_dead_shortlink": 2,
+          "videos_with_all_evaluable_links_dead": 0,
+          "videos_with_waf_blocked_link": 11
+        },
+        "video_rates": {
+          "has_commercial_links_of_all_videos": {
+            "count": 18,
+            "denominator": 29,
+            "pct": 62.07,
+            "ci95_low_pct": 44.0,
+            "ci95_high_pct": 77.31
+          },
+          "at_least_1_dead_link_of_all_videos": {
+            "count": 3,
+            "denominator": 29,
+            "pct": 10.34,
+            "ci95_low_pct": 3.58,
+            "ci95_high_pct": 26.39
+          },
+          "at_least_1_dead_link_of_commercial_videos": {
+            "count": 3,
+            "denominator": 18,
+            "pct": 16.67,
+            "ci95_low_pct": 5.84,
+            "ci95_high_pct": 39.22
+          },
+          "at_least_1_dead_link_of_evaluable_videos": {
+            "count": 3,
+            "denominator": 11,
+            "pct": 27.27,
+            "ci95_low_pct": 9.75,
+            "ci95_high_pct": 56.56
+          },
+          "at_least_1_hard_dead_link_of_evaluable_videos": {
+            "count": 3,
+            "denominator": 11,
+            "pct": 27.27,
+            "ci95_low_pct": 9.75,
+            "ci95_high_pct": 56.56
+          },
+          "at_least_1_dead_shortlink_of_commercial_videos": {
+            "count": 2,
+            "denominator": 18,
+            "pct": 11.11,
+            "ci95_low_pct": 3.1,
+            "ci95_high_pct": 32.8
+          },
+          "all_evaluable_links_dead_of_evaluable_videos": {
+            "count": 0,
+            "denominator": 11,
+            "pct": 0.0,
+            "ci95_low_pct": 0.0,
+            "ci95_high_pct": 25.88
+          }
+        },
+        "link_counts": {
+          "total_commercial_links_checked": 61,
+          "waf_blocked_links": 33,
+          "ssrf_blocked_links": 0,
+          "evaluable_links": 28,
+          "alive_2xx_links": 21,
+          "dead_links_total": 7,
+          "hard_dead_links_total": 7,
+          "shortlink_or_affiliate_checked": 43,
+          "shortlink_or_affiliate_evaluable": 12,
+          "shortlink_or_affiliate_dead": 6,
+          "direct_brand_or_product_checked": 18,
+          "direct_brand_or_product_evaluable": 16,
+          "direct_brand_or_product_dead": 1
+        },
+        "link_rates": {
+          "waf_blocked_rate_of_all_links": {
+            "count": 33,
+            "denominator": 61,
+            "pct": 54.1,
+            "ci95_low_pct": 41.72,
+            "ci95_high_pct": 65.99
+          },
+          "dead_rate_of_evaluable_links": {
+            "count": 7,
+            "denominator": 28,
+            "pct": 25.0,
+            "ci95_low_pct": 12.68,
+            "ci95_high_pct": 43.36
+          },
+          "hard_dead_rate_of_evaluable_links": {
+            "count": 7,
+            "denominator": 28,
+            "pct": 25.0,
+            "ci95_low_pct": 12.68,
+            "ci95_high_pct": 43.36
+          },
+          "dead_rate_of_all_checked_links": {
+            "count": 7,
+            "denominator": 61,
+            "pct": 11.48,
+            "ci95_low_pct": 5.67,
+            "ci95_high_pct": 21.84
+          },
+          "shortlink_share_of_all_links": {
+            "count": 43,
+            "denominator": 61,
+            "pct": 70.49,
+            "ci95_low_pct": 58.11,
+            "ci95_high_pct": 80.44
+          },
+          "shortlink_dead_rate_of_evaluable": {
+            "count": 6,
+            "denominator": 12,
+            "pct": 50.0,
+            "ci95_low_pct": 25.38,
+            "ci95_high_pct": 74.62
+          },
+          "direct_link_dead_rate_of_evaluable": {
+            "count": 1,
+            "denominator": 16,
+            "pct": 6.25,
+            "ci95_low_pct": 1.11,
+            "ci95_high_pct": 28.33
+          }
+        },
+        "redirect_depth": {
+          "distribution": {
+            "0_hops": 23,
+            "1_hops": 23,
+            "2_hops": 11,
+            "3_hops": 3,
+            "4_hops": 1
+          },
+          "hops_summary": {
+            "n": 61,
+            "mean": 0.95,
+            "median": 1.0,
+            "p90": 2.0,
+            "max": 4.0
+          }
+        },
+        "status_breakdown": {
+          "waf_blocked": 33,
+          "alive_2xx": 21,
+          "dead_dns_tls_network": 6,
+          "dead_404_410": 1
+        },
+        "dead_failure_types": {
+          "dead_dns_tls_network": 6,
+          "dead_404_410": 1
+        },
+        "telemetry": {
+          "commercial_links_per_video_with_links": {
+            "n": 18,
+            "mean": 5.67,
+            "median": 3.0,
+            "p90": 19.0,
+            "max": 24.0
+          },
+          "link_latency_ms": {
+            "n": 61,
+            "mean": 2206.74,
+            "median": 2039.9,
+            "p90": 3865.4,
+            "max": 6482.5
+          }
+        }
+      },
+      "2024": {
+        "video_counts": {
+          "total_videos": 42,
+          "videos_with_any_url": 21,
+          "videos_with_commercial_links": 21,
+          "videos_with_evaluable_commercial_links": 15,
+          "videos_with_at_least_1_dead_link": 8,
+          "videos_with_at_least_1_hard_dead_link": 8,
+          "videos_with_at_least_1_dead_shortlink": 5,
+          "videos_with_all_evaluable_links_dead": 4,
+          "videos_with_waf_blocked_link": 12
+        },
+        "video_rates": {
+          "has_commercial_links_of_all_videos": {
+            "count": 21,
+            "denominator": 42,
+            "pct": 50.0,
+            "ci95_low_pct": 35.53,
+            "ci95_high_pct": 64.47
+          },
+          "at_least_1_dead_link_of_all_videos": {
+            "count": 8,
+            "denominator": 42,
+            "pct": 19.05,
+            "ci95_low_pct": 9.98,
+            "ci95_high_pct": 33.3
+          },
+          "at_least_1_dead_link_of_commercial_videos": {
+            "count": 8,
+            "denominator": 21,
+            "pct": 38.1,
+            "ci95_low_pct": 20.75,
+            "ci95_high_pct": 59.12
+          },
+          "at_least_1_dead_link_of_evaluable_videos": {
+            "count": 8,
+            "denominator": 15,
+            "pct": 53.33,
+            "ci95_low_pct": 30.12,
+            "ci95_high_pct": 75.19
+          },
+          "at_least_1_hard_dead_link_of_evaluable_videos": {
+            "count": 8,
+            "denominator": 15,
+            "pct": 53.33,
+            "ci95_low_pct": 30.12,
+            "ci95_high_pct": 75.19
+          },
+          "at_least_1_dead_shortlink_of_commercial_videos": {
+            "count": 5,
+            "denominator": 21,
+            "pct": 23.81,
+            "ci95_low_pct": 10.63,
+            "ci95_high_pct": 45.09
+          },
+          "all_evaluable_links_dead_of_evaluable_videos": {
+            "count": 4,
+            "denominator": 15,
+            "pct": 26.67,
+            "ci95_low_pct": 10.9,
+            "ci95_high_pct": 51.95
+          }
+        },
+        "link_counts": {
+          "total_commercial_links_checked": 77,
+          "waf_blocked_links": 29,
+          "ssrf_blocked_links": 0,
+          "evaluable_links": 48,
+          "alive_2xx_links": 32,
+          "dead_links_total": 16,
+          "hard_dead_links_total": 16,
+          "shortlink_or_affiliate_checked": 33,
+          "shortlink_or_affiliate_evaluable": 7,
+          "shortlink_or_affiliate_dead": 5,
+          "direct_brand_or_product_checked": 44,
+          "direct_brand_or_product_evaluable": 41,
+          "direct_brand_or_product_dead": 11
+        },
+        "link_rates": {
+          "waf_blocked_rate_of_all_links": {
+            "count": 29,
+            "denominator": 77,
+            "pct": 37.66,
+            "ci95_low_pct": 27.67,
+            "ci95_high_pct": 48.83
+          },
+          "dead_rate_of_evaluable_links": {
+            "count": 16,
+            "denominator": 48,
+            "pct": 33.33,
+            "ci95_low_pct": 21.68,
+            "ci95_high_pct": 47.46
+          },
+          "hard_dead_rate_of_evaluable_links": {
+            "count": 16,
+            "denominator": 48,
+            "pct": 33.33,
+            "ci95_low_pct": 21.68,
+            "ci95_high_pct": 47.46
+          },
+          "dead_rate_of_all_checked_links": {
+            "count": 16,
+            "denominator": 77,
+            "pct": 20.78,
+            "ci95_low_pct": 13.22,
+            "ci95_high_pct": 31.12
+          },
+          "shortlink_share_of_all_links": {
+            "count": 33,
+            "denominator": 77,
+            "pct": 42.86,
+            "ci95_low_pct": 32.4,
+            "ci95_high_pct": 53.99
+          },
+          "shortlink_dead_rate_of_evaluable": {
+            "count": 5,
+            "denominator": 7,
+            "pct": 71.43,
+            "ci95_low_pct": 35.89,
+            "ci95_high_pct": 91.78
+          },
+          "direct_link_dead_rate_of_evaluable": {
+            "count": 11,
+            "denominator": 41,
+            "pct": 26.83,
+            "ci95_low_pct": 15.69,
+            "ci95_high_pct": 41.93
+          }
+        },
+        "redirect_depth": {
+          "distribution": {
+            "0_hops": 37,
+            "1_hops": 31,
+            "2_hops": 6,
+            "3_hops": 3
+          },
+          "hops_summary": {
+            "n": 77,
+            "mean": 0.68,
+            "median": 1.0,
+            "p90": 2.0,
+            "max": 3.0
+          }
+        },
+        "status_breakdown": {
+          "alive_2xx": 32,
+          "waf_blocked": 29,
+          "dead_dns_tls_network": 13,
+          "dead_404_410": 3
+        },
+        "dead_failure_types": {
+          "dead_dns_tls_network": 13,
+          "dead_404_410": 3
+        },
+        "telemetry": {
+          "commercial_links_per_video_with_links": {
+            "n": 21,
+            "mean": 6.76,
+            "median": 4.0,
+            "p90": 11.0,
+            "max": 32.0
+          },
+          "link_latency_ms": {
+            "n": 77,
+            "mean": 2643.91,
+            "median": 2095.3,
+            "p90": 4848.9,
+            "max": 8867.5
+          }
+        }
+      },
+      "2025": {
+        "video_counts": {
+          "total_videos": 38,
+          "videos_with_any_url": 24,
+          "videos_with_commercial_links": 23,
+          "videos_with_evaluable_commercial_links": 17,
+          "videos_with_at_least_1_dead_link": 5,
+          "videos_with_at_least_1_hard_dead_link": 5,
+          "videos_with_at_least_1_dead_shortlink": 5,
+          "videos_with_all_evaluable_links_dead": 1,
+          "videos_with_waf_blocked_link": 17
+        },
+        "video_rates": {
+          "has_commercial_links_of_all_videos": {
+            "count": 23,
+            "denominator": 38,
+            "pct": 60.53,
+            "ci95_low_pct": 44.72,
+            "ci95_high_pct": 74.4
+          },
+          "at_least_1_dead_link_of_all_videos": {
+            "count": 5,
+            "denominator": 38,
+            "pct": 13.16,
+            "ci95_low_pct": 5.75,
+            "ci95_high_pct": 27.33
+          },
+          "at_least_1_dead_link_of_commercial_videos": {
+            "count": 5,
+            "denominator": 23,
+            "pct": 21.74,
+            "ci95_low_pct": 9.66,
+            "ci95_high_pct": 41.9
+          },
+          "at_least_1_dead_link_of_evaluable_videos": {
+            "count": 5,
+            "denominator": 17,
+            "pct": 29.41,
+            "ci95_low_pct": 13.28,
+            "ci95_high_pct": 53.13
+          },
+          "at_least_1_hard_dead_link_of_evaluable_videos": {
+            "count": 5,
+            "denominator": 17,
+            "pct": 29.41,
+            "ci95_low_pct": 13.28,
+            "ci95_high_pct": 53.13
+          },
+          "at_least_1_dead_shortlink_of_commercial_videos": {
+            "count": 5,
+            "denominator": 23,
+            "pct": 21.74,
+            "ci95_low_pct": 9.66,
+            "ci95_high_pct": 41.9
+          },
+          "all_evaluable_links_dead_of_evaluable_videos": {
+            "count": 1,
+            "denominator": 17,
+            "pct": 5.88,
+            "ci95_low_pct": 1.05,
+            "ci95_high_pct": 26.98
+          }
+        },
+        "link_counts": {
+          "total_commercial_links_checked": 93,
+          "waf_blocked_links": 50,
+          "ssrf_blocked_links": 0,
+          "evaluable_links": 43,
+          "alive_2xx_links": 35,
+          "dead_links_total": 8,
+          "hard_dead_links_total": 8,
+          "shortlink_or_affiliate_checked": 53,
+          "shortlink_or_affiliate_evaluable": 13,
+          "shortlink_or_affiliate_dead": 7,
+          "direct_brand_or_product_checked": 40,
+          "direct_brand_or_product_evaluable": 30,
+          "direct_brand_or_product_dead": 1
+        },
+        "link_rates": {
+          "waf_blocked_rate_of_all_links": {
+            "count": 50,
+            "denominator": 93,
+            "pct": 53.76,
+            "ci95_low_pct": 43.68,
+            "ci95_high_pct": 63.55
+          },
+          "dead_rate_of_evaluable_links": {
+            "count": 8,
+            "denominator": 43,
+            "pct": 18.6,
+            "ci95_low_pct": 9.74,
+            "ci95_high_pct": 32.62
+          },
+          "hard_dead_rate_of_evaluable_links": {
+            "count": 8,
+            "denominator": 43,
+            "pct": 18.6,
+            "ci95_low_pct": 9.74,
+            "ci95_high_pct": 32.62
+          },
+          "dead_rate_of_all_checked_links": {
+            "count": 8,
+            "denominator": 93,
+            "pct": 8.6,
+            "ci95_low_pct": 4.42,
+            "ci95_high_pct": 16.07
+          },
+          "shortlink_share_of_all_links": {
+            "count": 53,
+            "denominator": 93,
+            "pct": 56.99,
+            "ci95_low_pct": 46.85,
+            "ci95_high_pct": 66.58
+          },
+          "shortlink_dead_rate_of_evaluable": {
+            "count": 7,
+            "denominator": 13,
+            "pct": 53.85,
+            "ci95_low_pct": 29.14,
+            "ci95_high_pct": 76.79
+          },
+          "direct_link_dead_rate_of_evaluable": {
+            "count": 1,
+            "denominator": 30,
+            "pct": 3.33,
+            "ci95_low_pct": 0.59,
+            "ci95_high_pct": 16.67
+          }
+        },
+        "redirect_depth": {
+          "distribution": {
+            "0_hops": 55,
+            "1_hops": 26,
+            "2_hops": 3,
+            "3_hops": 9
+          },
+          "hops_summary": {
+            "n": 93,
+            "mean": 0.63,
+            "median": 0.0,
+            "p90": 2.0,
+            "max": 3.0
+          }
+        },
+        "status_breakdown": {
+          "waf_blocked": 50,
+          "alive_2xx": 35,
+          "dead_dns_tls_network": 6,
+          "dead_404_410": 2
+        },
+        "dead_failure_types": {
+          "dead_dns_tls_network": 6,
+          "dead_404_410": 2
+        },
+        "telemetry": {
+          "commercial_links_per_video_with_links": {
+            "n": 23,
+            "mean": 7.04,
+            "median": 4.0,
+            "p90": 16.0,
+            "max": 34.0
+          },
+          "link_latency_ms": {
+            "n": 93,
+            "mean": 2290.11,
+            "median": 1885.8,
+            "p90": 5079.9,
+            "max": 6120.4
+          }
+        }
+      },
+      "2026": {
+        "video_counts": {
+          "total_videos": 41,
+          "videos_with_any_url": 28,
+          "videos_with_commercial_links": 28,
+          "videos_with_evaluable_commercial_links": 19,
+          "videos_with_at_least_1_dead_link": 7,
+          "videos_with_at_least_1_hard_dead_link": 7,
+          "videos_with_at_least_1_dead_shortlink": 1,
+          "videos_with_all_evaluable_links_dead": 2,
+          "videos_with_waf_blocked_link": 23
+        },
+        "video_rates": {
+          "has_commercial_links_of_all_videos": {
+            "count": 28,
+            "denominator": 41,
+            "pct": 68.29,
+            "ci95_low_pct": 53.02,
+            "ci95_high_pct": 80.44
+          },
+          "at_least_1_dead_link_of_all_videos": {
+            "count": 7,
+            "denominator": 41,
+            "pct": 17.07,
+            "ci95_low_pct": 8.53,
+            "ci95_high_pct": 31.26
+          },
+          "at_least_1_dead_link_of_commercial_videos": {
+            "count": 7,
+            "denominator": 28,
+            "pct": 25.0,
+            "ci95_low_pct": 12.68,
+            "ci95_high_pct": 43.36
+          },
+          "at_least_1_dead_link_of_evaluable_videos": {
+            "count": 7,
+            "denominator": 19,
+            "pct": 36.84,
+            "ci95_low_pct": 19.15,
+            "ci95_high_pct": 58.96
+          },
+          "at_least_1_hard_dead_link_of_evaluable_videos": {
+            "count": 7,
+            "denominator": 19,
+            "pct": 36.84,
+            "ci95_low_pct": 19.15,
+            "ci95_high_pct": 58.96
+          },
+          "at_least_1_dead_shortlink_of_commercial_videos": {
+            "count": 1,
+            "denominator": 28,
+            "pct": 3.57,
+            "ci95_low_pct": 0.63,
+            "ci95_high_pct": 17.71
+          },
+          "all_evaluable_links_dead_of_evaluable_videos": {
+            "count": 2,
+            "denominator": 19,
+            "pct": 10.53,
+            "ci95_low_pct": 2.94,
+            "ci95_high_pct": 31.39
+          }
+        },
+        "link_counts": {
+          "total_commercial_links_checked": 131,
+          "waf_blocked_links": 84,
+          "ssrf_blocked_links": 0,
+          "evaluable_links": 47,
+          "alive_2xx_links": 39,
+          "dead_links_total": 8,
+          "hard_dead_links_total": 8,
+          "shortlink_or_affiliate_checked": 62,
+          "shortlink_or_affiliate_evaluable": 5,
+          "shortlink_or_affiliate_dead": 1,
+          "direct_brand_or_product_checked": 69,
+          "direct_brand_or_product_evaluable": 42,
+          "direct_brand_or_product_dead": 7
+        },
+        "link_rates": {
+          "waf_blocked_rate_of_all_links": {
+            "count": 84,
+            "denominator": 131,
+            "pct": 64.12,
+            "ci95_low_pct": 55.61,
+            "ci95_high_pct": 71.83
+          },
+          "dead_rate_of_evaluable_links": {
+            "count": 8,
+            "denominator": 47,
+            "pct": 17.02,
+            "ci95_low_pct": 8.89,
+            "ci95_high_pct": 30.14
+          },
+          "hard_dead_rate_of_evaluable_links": {
+            "count": 8,
+            "denominator": 47,
+            "pct": 17.02,
+            "ci95_low_pct": 8.89,
+            "ci95_high_pct": 30.14
+          },
+          "dead_rate_of_all_checked_links": {
+            "count": 8,
+            "denominator": 131,
+            "pct": 6.11,
+            "ci95_low_pct": 3.13,
+            "ci95_high_pct": 11.59
+          },
+          "shortlink_share_of_all_links": {
+            "count": 62,
+            "denominator": 131,
+            "pct": 47.33,
+            "ci95_low_pct": 38.98,
+            "ci95_high_pct": 55.83
+          },
+          "shortlink_dead_rate_of_evaluable": {
+            "count": 1,
+            "denominator": 5,
+            "pct": 20.0,
+            "ci95_low_pct": 3.62,
+            "ci95_high_pct": 62.45
+          },
+          "direct_link_dead_rate_of_evaluable": {
+            "count": 7,
+            "denominator": 42,
+            "pct": 16.67,
+            "ci95_low_pct": 8.32,
+            "ci95_high_pct": 30.6
+          }
+        },
+        "redirect_depth": {
+          "distribution": {
+            "0_hops": 79,
+            "1_hops": 30,
+            "2_hops": 18,
+            "3_hops": 4
+          },
+          "hops_summary": {
+            "n": 131,
+            "mean": 0.6,
+            "median": 0.0,
+            "p90": 2.0,
+            "max": 3.0
+          }
+        },
+        "status_breakdown": {
+          "waf_blocked": 84,
+          "alive_2xx": 39,
+          "dead_dns_tls_network": 5,
+          "dead_timeout": 2,
+          "dead_404_410": 1
+        },
+        "dead_failure_types": {
+          "dead_dns_tls_network": 5,
+          "dead_timeout": 2,
+          "dead_404_410": 1
+        },
+        "telemetry": {
+          "commercial_links_per_video_with_links": {
+            "n": 28,
+            "mean": 11.5,
+            "median": 7.0,
+            "p90": 20.0,
+            "max": 72.0
+          },
+          "link_latency_ms": {
+            "n": 131,
+            "mean": 2014.41,
+            "median": 1338.1,
+            "p90": 3366.7,
+            "max": 10444.2
+          }
+        }
+      }
+    }
+  },
+  "fda_tariff_census": {
+    "id": "fda-dwpe-tariff-2027-census",
+    "title": "2027-01-01 Official Cross-Border Trade Census: 153 FDA DWPE Import Alerts, 5,086 openFDA Recalls, 188 USITC HTS Editions & UK/EU-XI Tariff Divergence",
+    "short_title": "2027 FDA DWPE & US/UK/EU Tariff Census",
+    "date": "2027-01-01",
+    "methodology": {
+      "data_licenses": [
+        "US Federal Government Public Domain / CC0 (FDA Import Alert, openFDA, USITC HTS, Federal Register)",
+        "UK Open Government Licence v3.0 (UK Trade Tariff API v2 & EU-XI TARIC mirror)"
+      ],
+      "ogl_attribution": "Contains public sector information licensed under the Open Government Licence v3.0 (UK Trade Tariff API / EU-XI TARIC mirror). For compliance monitoring and research only; not a binding customs declaration or legal duty ruling.",
+      "zero_company_disclosure": "Zero individual company, manufacturer, or facility names are retained or published.",
+      "concurrency": 8,
+      "timeout_sec": 8.0,
+      "max_response_bytes": 262144,
+      "elapsed_sec": 51.45,
+      "peak_rss_mb": 44.23
+    },
+    "fda_dwpe_catalog_153": {
+      "source_url": "https://www.accessdata.fda.gov/cms_ia/ialist.html",
+      "response_bytes": 13593,
+      "truncated_at_256kb": false,
+      "total_import_alerts": 153,
+      "alert_types": {
+        "DWPE": 149,
+        "DWPE with Surveillance": 4
+      },
+      "published_year_distribution": {
+        "2020": 3,
+        "2024": 10,
+        "2025": 21,
+        "2026": 119
+      },
+      "updated_in_2026": {
+        "count": 119,
+        "denominator": 153,
+        "pct": 77.78,
+        "ci95_low_pct": 70.56,
+        "ci95_high_pct": 83.64
+      },
+      "updated_in_2025_or_2026": {
+        "count": 140,
+        "denominator": 153,
+        "pct": 91.5,
+        "ci95_low_pct": 86.01,
+        "ci95_high_pct": 94.97
+      },
+      "by_industry_category": [
+        {
+          "category": "Food, Seafood, Produce & Additives (Ch. 01-52, 99)",
+          "count": 89,
+          "share": {
+            "count": 89,
+            "denominator": 153,
+            "pct": 58.17,
+            "ci95_low_pct": 50.25,
+            "ci95_high_pct": 65.69
+          }
+        },
+        {
+          "category": "Human & Veterinary Drugs / APIs (Ch. 55-68)",
+          "count": 21,
+          "share": {
+            "count": 21,
+            "denominator": 153,
+            "pct": 13.73,
+            "ci95_low_pct": 9.16,
+            "ci95_high_pct": 20.07
+          }
+        },
+        {
+          "category": "Medical Devices & Radiation Products (Ch. 72-95)",
+          "count": 21,
+          "share": {
+            "count": 21,
+            "denominator": 153,
+            "pct": 13.73,
+            "ci95_low_pct": 9.16,
+            "ci95_high_pct": 20.07
+          }
+        },
+        {
+          "category": "Dietary Supplements & Nutrition (Ch. 54)",
+          "count": 8,
+          "share": {
+            "count": 8,
+            "denominator": 153,
+            "pct": 5.23,
+            "ci95_low_pct": 2.67,
+            "ci95_high_pct": 9.98
+          }
+        },
+        {
+          "category": "Tobacco & E-Cigarettes (Ch. 98)",
+          "count": 8,
+          "share": {
+            "count": 8,
+            "denominator": 153,
+            "pct": 5.23,
+            "ci95_low_pct": 2.67,
+            "ci95_high_pct": 9.98
+          }
+        },
+        {
+          "category": "Cosmetics (Ch. 53)",
+          "count": 3,
+          "share": {
+            "count": 3,
+            "denominator": 153,
+            "pct": 1.96,
+            "ci95_low_pct": 0.67,
+            "ci95_high_pct": 5.61
+          }
+        },
+        {
+          "category": "Other / Cross-Industry",
+          "count": 3,
+          "share": {
+            "count": 3,
+            "denominator": 153,
+            "pct": 1.96,
+            "ci95_low_pct": 0.67,
+            "ci95_high_pct": 5.61
+          }
+        }
+      ]
+    },
+    "fda_high_freq_export_alerts_sample": {
+      "alerts_targeted": 12,
+      "alerts_fetched_ok": 12,
+      "alerts_complete_under_256kb": 3,
+      "alerts_truncated_at_256kb": 9,
+      "truncation_note": "为严守单响应体 <= 256 KB 内存护栏，超大单页 FDA 红名单仅解析前 256 KB 首段窗口（按国家字母顺序排列，故可能偏重字母靠前国家如 CHINA/BRAZIL/CANADA）；因此同步提供完整未截断红名单子集对比，并严禁将截断窗口内的国家占比外推为全页无偏估计。",
+      "total_parsed_entries_in_window": 1019,
+      "list_type_distribution": {
+        "RED": 1019
+      },
+      "red_list_share": {
+        "count": 1019,
+        "denominator": 1019,
+        "pct": 100.0,
+        "ci95_low_pct": 99.62,
+        "ci95_high_pct": 100.0
+      },
+      "fei_explicit_present_share": {
+        "count": 7,
+        "denominator": 1019,
+        "pct": 0.69,
+        "ci95_low_pct": 0.33,
+        "ci95_high_pct": 1.41
+      },
+      "published_2025_2026_share": {
+        "count": 89,
+        "denominator": 1019,
+        "pct": 8.73,
+        "ci95_low_pct": 7.15,
+        "ci95_high_pct": 10.63
+      },
+      "china_mainland_share_in_window": {
+        "count": 400,
+        "denominator": 1019,
+        "pct": 39.25,
+        "ci95_low_pct": 36.3,
+        "ci95_high_pct": 42.29
+      },
+      "greater_china_share_in_window": {
+        "count": 407,
+        "denominator": 1019,
+        "pct": 39.94,
+        "ci95_low_pct": 36.98,
+        "ci95_high_pct": 42.98
+      },
+      "top_10_countries_in_window": [
+        {
+          "country": "CHINA",
+          "count": 400,
+          "share": {
+            "count": 400,
+            "denominator": 1019,
+            "pct": 39.25,
+            "ci95_low_pct": 36.3,
+            "ci95_high_pct": 42.29
+          }
+        },
+        {
+          "country": "CANADA",
+          "count": 182,
+          "share": {
+            "count": 182,
+            "denominator": 1019,
+            "pct": 17.86,
+            "ci95_low_pct": 15.63,
+            "ci95_high_pct": 20.33
+          }
+        },
+        {
+          "country": "AUSTRALIA",
+          "count": 67,
+          "share": {
+            "count": 67,
+            "denominator": 1019,
+            "pct": 6.58,
+            "ci95_low_pct": 5.21,
+            "ci95_high_pct": 8.27
+          }
+        },
+        {
+          "country": "MEXICO",
+          "count": 48,
+          "share": {
+            "count": 48,
+            "denominator": 1019,
+            "pct": 4.71,
+            "ci95_low_pct": 3.57,
+            "ci95_high_pct": 6.19
+          }
+        },
+        {
+          "country": "BANGLADESH",
+          "count": 38,
+          "share": {
+            "count": 38,
+            "denominator": 1019,
+            "pct": 3.73,
+            "ci95_low_pct": 2.73,
+            "ci95_high_pct": 5.08
+          }
+        },
+        {
+          "country": "BRAZIL",
+          "count": 36,
+          "share": {
+            "count": 36,
+            "denominator": 1019,
+            "pct": 3.53,
+            "ci95_low_pct": 2.56,
+            "ci95_high_pct": 4.85
+          }
+        },
+        {
+          "country": "INDIA",
+          "count": 31,
+          "share": {
+            "count": 31,
+            "denominator": 1019,
+            "pct": 3.04,
+            "ci95_low_pct": 2.15,
+            "ci95_high_pct": 4.29
+          }
+        },
+        {
+          "country": "MALAYSIA",
+          "count": 23,
+          "share": {
+            "count": 23,
+            "denominator": 1019,
+            "pct": 2.26,
+            "ci95_low_pct": 1.51,
+            "ci95_high_pct": 3.36
+          }
+        },
+        {
+          "country": "BELGIUM",
+          "count": 19,
+          "share": {
+            "count": 19,
+            "denominator": 1019,
+            "pct": 1.86,
+            "ci95_low_pct": 1.2,
+            "ci95_high_pct": 2.89
+          }
+        },
+        {
+          "country": "ARGENTINA",
+          "count": 15,
+          "share": {
+            "count": 15,
+            "denominator": 1019,
+            "pct": 1.47,
+            "ci95_low_pct": 0.89,
+            "ci95_high_pct": 2.41
+          }
+        }
+      ],
+      "per_alert_anonymous_summary": [
+        {
+          "alert_number": "45-02",
+          "industry": "Food, Seafood, Produce & Additives (Ch. 01-52, 99)",
+          "bytes_read": 32768,
+          "truncated_at_256kb": true,
+          "parsed_entries": 92,
+          "china_entries": 0,
+          "fei_present_count": 3,
+          "published_2025_2026_count": 8
+        },
+        {
+          "alert_number": "53-06",
+          "industry": "Cosmetics (Ch. 53)",
+          "bytes_read": 32768,
+          "truncated_at_256kb": true,
+          "parsed_entries": 101,
+          "china_entries": 68,
+          "fei_present_count": 2,
+          "published_2025_2026_count": 15
+        },
+        {
+          "alert_number": "53-17",
+          "industry": "Cosmetics (Ch. 53)",
+          "bytes_read": 22659,
+          "truncated_at_256kb": false,
+          "parsed_entries": 92,
+          "china_entries": 28,
+          "fei_present_count": 0,
+          "published_2025_2026_count": 1
+        },
+        {
+          "alert_number": "54-16",
+          "industry": "Dietary Supplements & Nutrition (Ch. 54)",
+          "bytes_read": 28547,
+          "truncated_at_256kb": true,
+          "parsed_entries": 86,
+          "china_entries": 28,
+          "fei_present_count": 0,
+          "published_2025_2026_count": 10
+        },
+        {
+          "alert_number": "66-40",
+          "industry": "Human & Veterinary Drugs / APIs (Ch. 55-68)",
+          "bytes_read": 16384,
+          "truncated_at_256kb": true,
+          "parsed_entries": 62,
+          "china_entries": 16,
+          "fei_present_count": 0,
+          "published_2025_2026_count": 10
+        },
+        {
+          "alert_number": "66-41",
+          "industry": "Human & Veterinary Drugs / APIs (Ch. 55-68)",
+          "bytes_read": 32768,
+          "truncated_at_256kb": true,
+          "parsed_entries": 73,
+          "china_entries": 0,
+          "fei_present_count": 1,
+          "published_2025_2026_count": 7
+        },
+        {
+          "alert_number": "77-01",
+          "industry": "Medical Devices & Radiation Products (Ch. 72-95)",
+          "bytes_read": 10525,
+          "truncated_at_256kb": false,
+          "parsed_entries": 23,
+          "china_entries": 3,
+          "fei_present_count": 0,
+          "published_2025_2026_count": 0
+        },
+        {
+          "alert_number": "80-04",
+          "industry": "Medical Devices & Radiation Products (Ch. 72-95)",
+          "bytes_read": 32768,
+          "truncated_at_256kb": true,
+          "parsed_entries": 118,
+          "china_entries": 115,
+          "fei_present_count": 0,
+          "published_2025_2026_count": 2
+        },
+        {
+          "alert_number": "89-04",
+          "industry": "Medical Devices & Radiation Products (Ch. 72-95)",
+          "bytes_read": 32768,
+          "truncated_at_256kb": true,
+          "parsed_entries": 75,
+          "china_entries": 37,
+          "fei_present_count": 0,
+          "published_2025_2026_count": 2
+        },
+        {
+          "alert_number": "89-08",
+          "industry": "Medical Devices & Radiation Products (Ch. 72-95)",
+          "bytes_read": 32768,
+          "truncated_at_256kb": true,
+          "parsed_entries": 159,
+          "china_entries": 61,
+          "fei_present_count": 0,
+          "published_2025_2026_count": 5
+        },
+        {
+          "alert_number": "98-07",
+          "industry": "Tobacco & E-Cigarettes (Ch. 98)",
+          "bytes_read": 7810,
+          "truncated_at_256kb": false,
+          "parsed_entries": 0,
+          "china_entries": 0,
+          "fei_present_count": 0,
+          "published_2025_2026_count": 0
+        },
+        {
+          "alert_number": "99-42",
+          "industry": "Food, Seafood, Produce & Additives (Ch. 01-52, 99)",
+          "bytes_read": 32768,
+          "truncated_at_256kb": true,
+          "parsed_entries": 138,
+          "china_entries": 44,
+          "fei_present_count": 1,
+          "published_2025_2026_count": 29
+        }
+      ]
+    },
+    "openfda_2026_enforcement_census": {
+      "period": "2026-01-01 to 2026-12-31 (report_date)",
+      "total_enforcement_records": 5086,
+      "by_category_share": {
+        "food": {
+          "count": 1261,
+          "denominator": 5086,
+          "pct": 24.79,
+          "ci95_low_pct": 23.63,
+          "ci95_high_pct": 26.0
+        },
+        "drug": {
+          "count": 865,
+          "denominator": 5086,
+          "pct": 17.01,
+          "ci95_low_pct": 16.0,
+          "ci95_high_pct": 18.06
+        },
+        "device": {
+          "count": 2960,
+          "denominator": 5086,
+          "pct": 58.2,
+          "ci95_low_pct": 56.84,
+          "ci95_high_pct": 59.55
+        }
+      },
+      "class_i_critical_overall": {
+        "count": 855,
+        "denominator": 5086,
+        "pct": 16.81,
+        "ci95_low_pct": 15.81,
+        "ci95_high_pct": 17.86
+      },
+      "non_us_origin_overall": {
+        "count": 600,
+        "denominator": 5086,
+        "pct": 11.8,
+        "ci95_low_pct": 10.94,
+        "ci95_high_pct": 12.71
+      },
+      "china_origin_overall": {
+        "count": 60,
+        "denominator": 5086,
+        "pct": 1.18,
+        "ci95_low_pct": 0.92,
+        "ci95_high_pct": 1.52
+      },
+      "china_share_of_non_us_overall": {
+        "count": 60,
+        "denominator": 600,
+        "pct": 10.0,
+        "ci95_low_pct": 7.85,
+        "ci95_high_pct": 12.66
+      },
+      "classification_totals": {
+        "Class II": 3964,
+        "Class I": 855,
+        "Class III": 264,
+        "Not Yet Classified": 3
+      },
+      "status_totals": {
+        "Ongoing": 4352,
+        "Terminated": 658,
+        "Completed": 76
+      },
+      "top_10_countries_all": [
+        {
+          "country": "UNITED STATES",
+          "count": 4486,
+          "share": {
+            "count": 4486,
+            "denominator": 5086,
+            "pct": 88.2,
+            "ci95_low_pct": 87.29,
+            "ci95_high_pct": 89.06
+          }
+        },
+        {
+          "country": "NETHERLANDS",
+          "count": 93,
+          "share": {
+            "count": 93,
+            "denominator": 5086,
+            "pct": 1.83,
+            "ci95_low_pct": 1.5,
+            "ci95_high_pct": 2.23
+          }
+        },
+        {
+          "country": "INDIA",
+          "count": 67,
+          "share": {
+            "count": 67,
+            "denominator": 5086,
+            "pct": 1.32,
+            "ci95_low_pct": 1.04,
+            "ci95_high_pct": 1.67
+          }
+        },
+        {
+          "country": "IRELAND",
+          "count": 61,
+          "share": {
+            "count": 61,
+            "denominator": 5086,
+            "pct": 1.2,
+            "ci95_low_pct": 0.93,
+            "ci95_high_pct": 1.54
+          }
+        },
+        {
+          "country": "CHINA",
+          "count": 60,
+          "share": {
+            "count": 60,
+            "denominator": 5086,
+            "pct": 1.18,
+            "ci95_low_pct": 0.92,
+            "ci95_high_pct": 1.52
+          }
+        },
+        {
+          "country": "GERMANY",
+          "count": 52,
+          "share": {
+            "count": 52,
+            "denominator": 5086,
+            "pct": 1.02,
+            "ci95_low_pct": 0.78,
+            "ci95_high_pct": 1.34
+          }
+        },
+        {
+          "country": "SOUTH KOREA",
+          "count": 26,
+          "share": {
+            "count": 26,
+            "denominator": 5086,
+            "pct": 0.51,
+            "ci95_low_pct": 0.35,
+            "ci95_high_pct": 0.75
+          }
+        },
+        {
+          "country": "SWEDEN",
+          "count": 24,
+          "share": {
+            "count": 24,
+            "denominator": 5086,
+            "pct": 0.47,
+            "ci95_low_pct": 0.32,
+            "ci95_high_pct": 0.7
+          }
+        },
+        {
+          "country": "UNITED KINGDOM",
+          "count": 24,
+          "share": {
+            "count": 24,
+            "denominator": 5086,
+            "pct": 0.47,
+            "ci95_low_pct": 0.32,
+            "ci95_high_pct": 0.7
+          }
+        },
+        {
+          "country": "MEXICO",
+          "count": 23,
+          "share": {
+            "count": 23,
+            "denominator": 5086,
+            "pct": 0.45,
+            "ci95_low_pct": 0.3,
+            "ci95_high_pct": 0.68
+          }
+        }
+      ],
+      "top_10_non_us_countries": [
+        {
+          "country": "NETHERLANDS",
+          "count": 93,
+          "share_of_non_us": {
+            "count": 93,
+            "denominator": 600,
+            "pct": 15.5,
+            "ci95_low_pct": 12.82,
+            "ci95_high_pct": 18.61
+          }
+        },
+        {
+          "country": "INDIA",
+          "count": 67,
+          "share_of_non_us": {
+            "count": 67,
+            "denominator": 600,
+            "pct": 11.17,
+            "ci95_low_pct": 8.89,
+            "ci95_high_pct": 13.94
+          }
+        },
+        {
+          "country": "IRELAND",
+          "count": 61,
+          "share_of_non_us": {
+            "count": 61,
+            "denominator": 600,
+            "pct": 10.17,
+            "ci95_low_pct": 8.0,
+            "ci95_high_pct": 12.84
+          }
+        },
+        {
+          "country": "CHINA",
+          "count": 60,
+          "share_of_non_us": {
+            "count": 60,
+            "denominator": 600,
+            "pct": 10.0,
+            "ci95_low_pct": 7.85,
+            "ci95_high_pct": 12.66
+          }
+        },
+        {
+          "country": "GERMANY",
+          "count": 52,
+          "share_of_non_us": {
+            "count": 52,
+            "denominator": 600,
+            "pct": 8.67,
+            "ci95_low_pct": 6.67,
+            "ci95_high_pct": 11.19
+          }
+        },
+        {
+          "country": "SOUTH KOREA",
+          "count": 26,
+          "share_of_non_us": {
+            "count": 26,
+            "denominator": 600,
+            "pct": 4.33,
+            "ci95_low_pct": 2.97,
+            "ci95_high_pct": 6.27
+          }
+        },
+        {
+          "country": "SWEDEN",
+          "count": 24,
+          "share_of_non_us": {
+            "count": 24,
+            "denominator": 600,
+            "pct": 4.0,
+            "ci95_low_pct": 2.7,
+            "ci95_high_pct": 5.88
+          }
+        },
+        {
+          "country": "UNITED KINGDOM",
+          "count": 24,
+          "share_of_non_us": {
+            "count": 24,
+            "denominator": 600,
+            "pct": 4.0,
+            "ci95_low_pct": 2.7,
+            "ci95_high_pct": 5.88
+          }
+        },
+        {
+          "country": "MEXICO",
+          "count": 23,
+          "share_of_non_us": {
+            "count": 23,
+            "denominator": 600,
+            "pct": 3.83,
+            "ci95_low_pct": 2.57,
+            "ci95_high_pct": 5.69
+          }
+        },
+        {
+          "country": "SWITZERLAND",
+          "count": 21,
+          "share_of_non_us": {
+            "count": 21,
+            "denominator": 600,
+            "pct": 3.5,
+            "ci95_low_pct": 2.3,
+            "ci95_high_pct": 5.29
+          }
+        }
+      ],
+      "by_category": {
+        "food": {
+          "total_records": 1261,
+          "class_i_critical": {
+            "count": 458,
+            "denominator": 1261,
+            "pct": 36.32,
+            "ci95_low_pct": 33.71,
+            "ci95_high_pct": 39.01
+          },
+          "non_us_origin": {
+            "count": 48,
+            "denominator": 1261,
+            "pct": 3.81,
+            "ci95_low_pct": 2.88,
+            "ci95_high_pct": 5.01
+          },
+          "china_origin": {
+            "count": 8,
+            "denominator": 1261,
+            "pct": 0.63,
+            "ci95_low_pct": 0.32,
+            "ci95_high_pct": 1.25
+          },
+          "china_share_of_non_us": {
+            "count": 8,
+            "denominator": 48,
+            "pct": 16.67,
+            "ci95_low_pct": 8.7,
+            "ci95_high_pct": 29.58
+          },
+          "classification_counts": {
+            "Class II": 645,
+            "Class I": 458,
+            "Class III": 157,
+            "Not Yet Classified": 1
+          },
+          "status_counts": {
+            "Terminated": 655,
+            "Ongoing": 539,
+            "Completed": 67
+          },
+          "top_non_us_countries": [
+            {
+              "country": "MEXICO",
+              "count": 22,
+              "share_of_non_us": {
+                "count": 22,
+                "denominator": 48,
+                "pct": 45.83,
+                "ci95_low_pct": 32.58,
+                "ci95_high_pct": 59.71
+              }
+            },
+            {
+              "country": "CHINA",
+              "count": 8,
+              "share_of_non_us": {
+                "count": 8,
+                "denominator": 48,
+                "pct": 16.67,
+                "ci95_low_pct": 8.7,
+                "ci95_high_pct": 29.58
+              }
+            },
+            {
+              "country": "CHILE",
+              "count": 5,
+              "share_of_non_us": {
+                "count": 5,
+                "denominator": 48,
+                "pct": 10.42,
+                "ci95_low_pct": 4.53,
+                "ci95_high_pct": 22.17
+              }
+            },
+            {
+              "country": "CANADA",
+              "count": 4,
+              "share_of_non_us": {
+                "count": 4,
+                "denominator": 48,
+                "pct": 8.33,
+                "ci95_low_pct": 3.29,
+                "ci95_high_pct": 19.55
+              }
+            },
+            {
+              "country": "ITALY",
+              "count": 3,
+              "share_of_non_us": {
+                "count": 3,
+                "denominator": 48,
+                "pct": 6.25,
+                "ci95_low_pct": 2.15,
+                "ci95_high_pct": 16.84
+              }
+            },
+            {
+              "country": "SOUTH KOREA",
+              "count": 3,
+              "share_of_non_us": {
+                "count": 3,
+                "denominator": 48,
+                "pct": 6.25,
+                "ci95_low_pct": 2.15,
+                "ci95_high_pct": 16.84
+              }
+            },
+            {
+              "country": "DOMINICAN REPUBLIC (THE)",
+              "count": 1,
+              "share_of_non_us": {
+                "count": 1,
+                "denominator": 48,
+                "pct": 2.08,
+                "ci95_low_pct": 0.37,
+                "ci95_high_pct": 10.9
+              }
+            },
+            {
+              "country": "INDIA",
+              "count": 1,
+              "share_of_non_us": {
+                "count": 1,
+                "denominator": 48,
+                "pct": 2.08,
+                "ci95_low_pct": 0.37,
+                "ci95_high_pct": 10.9
+              }
+            }
+          ]
+        },
+        "drug": {
+          "total_records": 865,
+          "class_i_critical": {
+            "count": 51,
+            "denominator": 865,
+            "pct": 5.9,
+            "ci95_low_pct": 4.51,
+            "ci95_high_pct": 7.67
+          },
+          "non_us_origin": {
+            "count": 107,
+            "denominator": 865,
+            "pct": 12.37,
+            "ci95_low_pct": 10.34,
+            "ci95_high_pct": 14.73
+          },
+          "china_origin": {
+            "count": 19,
+            "denominator": 865,
+            "pct": 2.2,
+            "ci95_low_pct": 1.41,
+            "ci95_high_pct": 3.41
+          },
+          "china_share_of_non_us": {
+            "count": 19,
+            "denominator": 107,
+            "pct": 17.76,
+            "ci95_low_pct": 11.67,
+            "ci95_high_pct": 26.08
+          },
+          "classification_counts": {
+            "Class II": 752,
+            "Class III": 60,
+            "Class I": 51,
+            "Not Yet Classified": 2
+          },
+          "status_counts": {
+            "Ongoing": 861,
+            "Terminated": 3,
+            "Completed": 1
+          },
+          "top_non_us_countries": [
+            {
+              "country": "INDIA",
+              "count": 66,
+              "share_of_non_us": {
+                "count": 66,
+                "denominator": 107,
+                "pct": 61.68,
+                "ci95_low_pct": 52.22,
+                "ci95_high_pct": 70.34
+              }
+            },
+            {
+              "country": "CHINA",
+              "count": 19,
+              "share_of_non_us": {
+                "count": 19,
+                "denominator": 107,
+                "pct": 17.76,
+                "ci95_low_pct": 11.67,
+                "ci95_high_pct": 26.08
+              }
+            },
+            {
+              "country": "VIETNAM",
+              "count": 8,
+              "share_of_non_us": {
+                "count": 8,
+                "denominator": 107,
+                "pct": 7.48,
+                "ci95_low_pct": 3.84,
+                "ci95_high_pct": 14.06
+              }
+            },
+            {
+              "country": "SOUTH KOREA",
+              "count": 6,
+              "share_of_non_us": {
+                "count": 6,
+                "denominator": 107,
+                "pct": 5.61,
+                "ci95_low_pct": 2.6,
+                "ci95_high_pct": 11.7
+              }
+            },
+            {
+              "country": "CANADA",
+              "count": 2,
+              "share_of_non_us": {
+                "count": 2,
+                "denominator": 107,
+                "pct": 1.87,
+                "ci95_low_pct": 0.51,
+                "ci95_high_pct": 6.56
+              }
+            },
+            {
+              "country": "IRELAND",
+              "count": 2,
+              "share_of_non_us": {
+                "count": 2,
+                "denominator": 107,
+                "pct": 1.87,
+                "ci95_low_pct": 0.51,
+                "ci95_high_pct": 6.56
+              }
+            },
+            {
+              "country": "TAIWAN",
+              "count": 2,
+              "share_of_non_us": {
+                "count": 2,
+                "denominator": 107,
+                "pct": 1.87,
+                "ci95_low_pct": 0.51,
+                "ci95_high_pct": 6.56
+              }
+            },
+            {
+              "country": "JAPAN",
+              "count": 1,
+              "share_of_non_us": {
+                "count": 1,
+                "denominator": 107,
+                "pct": 0.93,
+                "ci95_low_pct": 0.17,
+                "ci95_high_pct": 5.1
+              }
+            }
+          ]
+        },
+        "device": {
+          "total_records": 2960,
+          "class_i_critical": {
+            "count": 346,
+            "denominator": 2960,
+            "pct": 11.69,
+            "ci95_low_pct": 10.58,
+            "ci95_high_pct": 12.9
+          },
+          "non_us_origin": {
+            "count": 445,
+            "denominator": 2960,
+            "pct": 15.03,
+            "ci95_low_pct": 13.79,
+            "ci95_high_pct": 16.37
+          },
+          "china_origin": {
+            "count": 33,
+            "denominator": 2960,
+            "pct": 1.11,
+            "ci95_low_pct": 0.79,
+            "ci95_high_pct": 1.56
+          },
+          "china_share_of_non_us": {
+            "count": 33,
+            "denominator": 445,
+            "pct": 7.42,
+            "ci95_low_pct": 5.33,
+            "ci95_high_pct": 10.23
+          },
+          "classification_counts": {
+            "Class II": 2567,
+            "Class I": 346,
+            "Class III": 47
+          },
+          "status_counts": {
+            "Ongoing": 2952,
+            "Completed": 8
+          },
+          "top_non_us_countries": [
+            {
+              "country": "NETHERLANDS",
+              "count": 93,
+              "share_of_non_us": {
+                "count": 93,
+                "denominator": 445,
+                "pct": 20.9,
+                "ci95_low_pct": 17.38,
+                "ci95_high_pct": 24.92
+              }
+            },
+            {
+              "country": "IRELAND",
+              "count": 59,
+              "share_of_non_us": {
+                "count": 59,
+                "denominator": 445,
+                "pct": 13.26,
+                "ci95_low_pct": 10.42,
+                "ci95_high_pct": 16.73
+              }
+            },
+            {
+              "country": "GERMANY",
+              "count": 52,
+              "share_of_non_us": {
+                "count": 52,
+                "denominator": 445,
+                "pct": 11.69,
+                "ci95_low_pct": 9.02,
+                "ci95_high_pct": 15.0
+              }
+            },
+            {
+              "country": "CHINA",
+              "count": 33,
+              "share_of_non_us": {
+                "count": 33,
+                "denominator": 445,
+                "pct": 7.42,
+                "ci95_low_pct": 5.33,
+                "ci95_high_pct": 10.23
+              }
+            },
+            {
+              "country": "SWEDEN",
+              "count": 24,
+              "share_of_non_us": {
+                "count": 24,
+                "denominator": 445,
+                "pct": 5.39,
+                "ci95_low_pct": 3.65,
+                "ci95_high_pct": 7.9
+              }
+            },
+            {
+              "country": "UNITED KINGDOM",
+              "count": 24,
+              "share_of_non_us": {
+                "count": 24,
+                "denominator": 445,
+                "pct": 5.39,
+                "ci95_low_pct": 3.65,
+                "ci95_high_pct": 7.9
+              }
+            },
+            {
+              "country": "SWITZERLAND",
+              "count": 21,
+              "share_of_non_us": {
+                "count": 21,
+                "denominator": 445,
+                "pct": 4.72,
+                "ci95_low_pct": 3.11,
+                "ci95_high_pct": 7.11
+              }
+            },
+            {
+              "country": "FINLAND",
+              "count": 20,
+              "share_of_non_us": {
+                "count": 20,
+                "denominator": 445,
+                "pct": 4.49,
+                "ci95_low_pct": 2.93,
+                "ci95_high_pct": 6.84
+              }
+            }
+          ]
+        }
+      }
+    },
+    "usitc_and_federal_register": {
+      "usitc_release_history": {
+        "source_url": "https://hts.usitc.gov/reststop/releaseList",
+        "response_bytes": 12161,
+        "truncated_at_256kb": false,
+        "total_releases_indexed": 188,
+        "current_edition": {
+          "name": "2027HTSBasic",
+          "description": "2027 Basic Edition",
+          "target_effective_date": "01/01/2027",
+          "release_start_date": "12/31/2026",
+          "status": "current"
+        },
+        "releases_by_year": {
+          "2018": 19,
+          "2019": 21,
+          "2020": 29,
+          "2021": 17,
+          "2022": 14,
+          "2023": 12,
+          "2024": 11,
+          "2025": 33,
+          "2026": 25,
+          "2027": 1,
+          "pre_2018_or_special": 6
+        },
+        "cadence_metrics": {
+          "revisions_2024": 11,
+          "revisions_2025": 33,
+          "revisions_2026": 25,
+          "revisions_2025_2026_combined": 58,
+          "share_2025_2026_of_all_188": {
+            "count": 58,
+            "denominator": 188,
+            "pct": 30.85,
+            "ci95_low_pct": 24.69,
+            "ci95_high_pct": 37.78
+          },
+          "avg_days_between_revisions_2025": 11.06,
+          "avg_days_between_revisions_2026": 14.6,
+          "avg_annual_revisions_2022_2024": 12.33,
+          "avg_annual_revisions_2025_2026": 29.0,
+          "multiple_2026_vs_2024": 2.27,
+          "multiple_2526_avg_vs_2224_avg": 2.35
+        }
+      },
+      "usitc_chapter_99_snapshot": {
+        "section_301_9903_88": {
+          "keyword": "9903.88",
+          "response_bytes": 1900,
+          "truncated_at_256kb": false,
+          "total_subheadings": 66,
+          "with_explicit_surcharge_rate": {
+            "count": 7,
+            "denominator": 66,
+            "pct": 10.61,
+            "ci95_low_pct": 5.23,
+            "ci95_high_pct": 20.31
+          },
+          "explicitly_referencing_china": {
+            "count": 66,
+            "denominator": 66,
+            "pct": 100.0,
+            "ci95_low_pct": 94.5,
+            "ci95_high_pct": 100.0
+          }
+        },
+        "ieepa_reciprocal_9903_01": {
+          "keyword": "9903.01",
+          "response_bytes": 6387,
+          "truncated_at_256kb": false,
+          "total_subheadings": 75,
+          "with_explicit_surcharge_rate": {
+            "count": 45,
+            "denominator": 75,
+            "pct": 60.0,
+            "ci95_low_pct": 48.69,
+            "ci95_high_pct": 70.34
+          },
+          "explicitly_referencing_china": {
+            "count": 6,
+            "denominator": 75,
+            "pct": 8.0,
+            "ci95_low_pct": 3.72,
+            "ci95_high_pct": 16.37
+          }
+        }
+      },
+      "federal_register_2026_trade_notices": {
+        "period": "2026-01-01 to 2026-12-31",
+        "dedup_total_four_agencies": 1562,
+        "tariff_keyword_subset_total": 1294,
+        "tariff_share_of_trade_notices": {
+          "count": 1294,
+          "denominator": 1562,
+          "pct": 82.84,
+          "ci95_low_pct": 80.89,
+          "ci95_high_pct": 84.63
+        },
+        "by_agency_counts": {
+          "USTR": 63,
+          "ITA": 1293,
+          "BIS": 67,
+          "CBP": 140
+        }
+      }
+    },
+    "uk_vs_eu_xi_2027_01_01_comparison": {
+      "effective_snapshot_date": "2027-01-01",
+      "hs6_basket_size": 15,
+      "uk_xi_latest_sync": {
+        "uk": {
+          "latest_update_id": "tariff_dailyExtract_v1_20261228T235959.gzip",
+          "applied_at": "2026-12-29T05:21:10.199Z",
+          "update_type": "TariffSynchronizer::CdsUpdate"
+        },
+        "eu_xi": {
+          "latest_update_id": "2026-09-16_TGB26259.xml",
+          "applied_at": "2027-01-01T00:00:08.328Z",
+          "update_type": "TariffSynchronizer::TaricUpdate"
+        }
+      },
+      "usitc_base_search_footnotes_empty_rate": {
+        "count": 12,
+        "denominator": 15,
+        "pct": 80.0,
+        "ci95_low_pct": 54.81,
+        "ci95_high_pct": 92.95
+      },
+      "uk_vs_eu_xi_third_country_duty_divergence_rate": {
+        "count": 3,
+        "denominator": 11,
+        "pct": 27.27,
+        "ci95_low_pct": 9.75,
+        "ci95_high_pct": 56.56
+      },
+      "uk_hs6_with_cn_specific_measures": {
+        "count": 1,
+        "denominator": 14,
+        "pct": 7.14,
+        "ci95_low_pct": 1.27,
+        "ci95_high_pct": 31.47
+      },
+      "eu_xi_hs6_with_cn_specific_measures": {
+        "count": 1,
+        "denominator": 12,
+        "pct": 8.33,
+        "ci95_low_pct": 1.49,
+        "ci95_high_pct": 35.39
+      },
+      "uk_hs6_with_cn_ad_cvd_remedies": {
+        "count": 1,
+        "denominator": 14,
+        "pct": 7.14,
+        "ci95_low_pct": 1.27,
+        "ci95_high_pct": 31.47
+      },
+      "eu_xi_hs6_with_cn_ad_cvd_remedies": {
+        "count": 1,
+        "denominator": 12,
+        "pct": 8.33,
+        "ci95_low_pct": 1.49,
+        "ci95_high_pct": 35.39
+      },
+      "eu_xi_more_cn_applicable_measures_than_uk": {
+        "count": 8,
+        "denominator": 11,
+        "pct": 72.73,
+        "ci95_low_pct": 43.44,
+        "ci95_high_pct": 90.25
+      },
+      "aggregate_measure_counts": {
+        "uk_total_cn_applicable_measures": 97,
+        "eu_xi_total_cn_applicable_measures": 104,
+        "uk_avg_cn_applicable_measures": 6.93,
+        "eu_xi_avg_cn_applicable_measures": 8.67,
+        "uk_total_cn_specific_measures": 6,
+        "eu_xi_total_cn_specific_measures": 1
+      },
+      "items": [
+        {
+          "hs6": "847130",
+          "hs6_formatted": "8471.30",
+          "category_zh": "便携式电脑/平板（<=10kg）",
+          "category_en": "Portable computers / laptops",
+          "us_2027_hts": {
+            "ok": true,
+            "general_rate": "Free",
+            "matched_lines": 1,
+            "footnotes_count": 0,
+            "footnotes_empty": true
+          },
+          "uk_2027_01_01": {
+            "ok": true,
+            "selected_code": "8471300000",
+            "declarable_codes_count": 1,
+            "response_bytes": 123536,
+            "truncated_at_256kb": false,
+            "third_country_duty": "0.00 %",
+            "third_country_effective_start": "2021-01-01",
+            "cn_applicable_measures_total": 5,
+            "cn_specific_measures_count": 0,
+            "cn_trade_remedy_ad_cvd_count": 0,
+            "measures_effective_2027_01_01": 0,
+            "cn_specific_measure_types": []
+          },
+          "eu_xi_2027_01_01": {
+            "ok": true,
+            "selected_code": "8471300000",
+            "declarable_codes_count": 1,
+            "response_bytes": 136848,
+            "truncated_at_256kb": false,
+            "third_country_duty": "0.00 %",
+            "third_country_effective_start": "2000-01-01",
+            "cn_applicable_measures_total": 6,
+            "cn_specific_measures_count": 0,
+            "cn_trade_remedy_ad_cvd_count": 0,
+            "measures_effective_2027_01_01": 0,
+            "cn_specific_measure_types": []
+          },
+          "uk_vs_eu_third_country_duty_diverges": false
+        },
+        {
+          "hs6": "850760",
+          "hs6_formatted": "8507.60",
+          "category_zh": "锂离子蓄电池",
+          "category_en": "Lithium-ion batteries",
+          "us_2027_hts": {
+            "ok": true,
+            "general_rate": "3.4%",
+            "matched_lines": 4,
+            "footnotes_count": 0,
+            "footnotes_empty": true
+          },
+          "uk_2027_01_01": {
+            "ok": true,
+            "selected_code": "8507609090",
+            "declarable_codes_count": 19,
+            "response_bytes": 172750,
+            "truncated_at_256kb": false,
+            "third_country_duty": "2.00 %",
+            "third_country_effective_start": "2027-01-01",
+            "cn_applicable_measures_total": 10,
+            "cn_specific_measures_count": 0,
+            "cn_trade_remedy_ad_cvd_count": 0,
+            "measures_effective_2027_01_01": 4,
+            "cn_specific_measure_types": []
+          },
+          "eu_xi_2027_01_01": {
+            "ok": true,
+            "selected_code": "8507609090",
+            "declarable_codes_count": 19,
+            "response_bytes": 211549,
+            "truncated_at_256kb": false,
+            "third_country_duty": "2.70 %",
+            "third_country_effective_start": "2027-01-01",
+            "cn_applicable_measures_total": 9,
+            "cn_specific_measures_count": 0,
+            "cn_trade_remedy_ad_cvd_count": 0,
+            "measures_effective_2027_01_01": 3,
+            "cn_specific_measure_types": []
+          },
+          "uk_vs_eu_third_country_duty_diverges": true
+        },
+        {
+          "hs6": "870380",
+          "hs6_formatted": "8703.80",
+          "category_zh": "纯电动汽车（EV）",
+          "category_en": "Battery electric vehicles",
+          "us_2027_hts": {
+            "ok": true,
+            "general_rate": "2.5%",
+            "matched_lines": 5,
+            "footnotes_count": 0,
+            "footnotes_empty": true
+          },
+          "uk_2027_01_01": {
+            "ok": true,
+            "selected_code": "8703801090",
+            "declarable_codes_count": 3,
+            "response_bytes": 212235,
+            "truncated_at_256kb": false,
+            "third_country_duty": "10.00 %",
+            "third_country_effective_start": "2023-01-01",
+            "cn_applicable_measures_total": 7,
+            "cn_specific_measures_count": 0,
+            "cn_trade_remedy_ad_cvd_count": 0,
+            "measures_effective_2027_01_01": 0,
+            "cn_specific_measure_types": []
+          },
+          "eu_xi_2027_01_01": {
+            "ok": true,
+            "selected_code": "8703801090",
+            "declarable_codes_count": 3,
+            "response_bytes": 217133,
+            "truncated_at_256kb": false,
+            "third_country_duty": "10.00 %",
+            "third_country_effective_start": "2017-01-01",
+            "cn_applicable_measures_total": 11,
+            "cn_specific_measures_count": 0,
+            "cn_trade_remedy_ad_cvd_count": 0,
+            "measures_effective_2027_01_01": 0,
+            "cn_specific_measure_types": []
+          },
+          "uk_vs_eu_third_country_duty_diverges": false
+        },
+        {
+          "hs6": "854143",
+          "hs6_formatted": "8541.43",
+          "category_zh": "光伏组件/太阳能电池板",
+          "category_en": "Photovoltaic solar modules",
+          "us_2027_hts": {
+            "ok": true,
+            "general_rate": "Free",
+            "matched_lines": 3,
+            "footnotes_count": 0,
+            "footnotes_empty": true
+          },
+          "uk_2027_01_01": {
+            "ok": true,
+            "selected_code": "8541430000",
+            "declarable_codes_count": 1,
+            "response_bytes": 117754,
+            "truncated_at_256kb": false,
+            "third_country_duty": "0.00 %",
+            "third_country_effective_start": "2022-01-01",
+            "cn_applicable_measures_total": 4,
+            "cn_specific_measures_count": 0,
+            "cn_trade_remedy_ad_cvd_count": 0,
+            "measures_effective_2027_01_01": 0,
+            "cn_specific_measure_types": []
+          },
+          "eu_xi_2027_01_01": {
+            "ok": true,
+            "selected_code": "8541430000",
+            "declarable_codes_count": 1,
+            "response_bytes": 142683,
+            "truncated_at_256kb": false,
+            "third_country_duty": "0.00 %",
+            "third_country_effective_start": "1998-01-01",
+            "cn_applicable_measures_total": 5,
+            "cn_specific_measures_count": 0,
+            "cn_trade_remedy_ad_cvd_count": 0,
+            "measures_effective_2027_01_01": 0,
+            "cn_specific_measure_types": []
+          },
+          "uk_vs_eu_third_country_duty_diverges": false
+        },
+        {
+          "hs6": "940360",
+          "hs6_formatted": "9403.60",
+          "category_zh": "其他木家具",
+          "category_en": "Other wooden furniture",
+          "us_2027_hts": {
+            "ok": true,
+            "general_rate": "Free",
+            "matched_lines": 7,
+            "footnotes_count": 0,
+            "footnotes_empty": true
+          },
+          "uk_2027_01_01": {
+            "ok": true,
+            "selected_code": "9403601000",
+            "declarable_codes_count": 3,
+            "response_bytes": 133827,
+            "truncated_at_256kb": false,
+            "third_country_duty": "0.00 %",
+            "third_country_effective_start": "2021-01-01",
+            "cn_applicable_measures_total": 9,
+            "cn_specific_measures_count": 0,
+            "cn_trade_remedy_ad_cvd_count": 0,
+            "measures_effective_2027_01_01": 0,
+            "cn_specific_measure_types": []
+          },
+          "eu_xi_2027_01_01": {
+            "ok": true,
+            "selected_code": "9403601000",
+            "declarable_codes_count": 3,
+            "response_bytes": 199967,
+            "truncated_at_256kb": false,
+            "third_country_duty": "0.00 %",
+            "third_country_effective_start": "1999-01-01",
+            "cn_applicable_measures_total": 15,
+            "cn_specific_measures_count": 0,
+            "cn_trade_remedy_ad_cvd_count": 0,
+            "measures_effective_2027_01_01": 0,
+            "cn_specific_measure_types": []
+          },
+          "uk_vs_eu_third_country_duty_diverges": false
+        },
+        {
+          "hs6": "851762",
+          "hs6_formatted": "8517.62",
+          "category_zh": "路由器/蓝牙数据通信设备",
+          "category_en": "Data reception/transmission devices",
+          "us_2027_hts": {
+            "ok": true,
+            "general_rate": "Free",
+            "matched_lines": 4,
+            "footnotes_count": 0,
+            "footnotes_empty": true
+          },
+          "uk_2027_01_01": {
+            "ok": true,
+            "selected_code": "8517620000",
+            "declarable_codes_count": 1,
+            "response_bytes": 128939,
+            "truncated_at_256kb": false,
+            "third_country_duty": "0.00 %",
+            "third_country_effective_start": "2021-01-01",
+            "cn_applicable_measures_total": 5,
+            "cn_specific_measures_count": 0,
+            "cn_trade_remedy_ad_cvd_count": 0,
+            "measures_effective_2027_01_01": 0,
+            "cn_specific_measure_types": []
+          },
+          "eu_xi_2027_01_01": {
+            "ok": true,
+            "selected_code": "8517620000",
+            "declarable_codes_count": 1,
+            "response_bytes": 153437,
+            "truncated_at_256kb": false,
+            "third_country_duty": "0.00 %",
+            "third_country_effective_start": "2007-01-01",
+            "cn_applicable_measures_total": 6,
+            "cn_specific_measures_count": 0,
+            "cn_trade_remedy_ad_cvd_count": 0,
+            "measures_effective_2027_01_01": 0,
+            "cn_specific_measure_types": []
+          },
+          "uk_vs_eu_third_country_duty_diverges": false
+        },
+        {
+          "hs6": "871160",
+          "hs6_formatted": "8711.60",
+          "category_zh": "电动自行车/电动摩托",
+          "category_en": "Electric bicycles / motorcycles",
+          "us_2027_hts": {
+            "ok": true,
+            "general_rate": "Free",
+            "matched_lines": 3,
+            "footnotes_count": 0,
+            "footnotes_empty": true
+          },
+          "uk_2027_01_01": {
+            "ok": true,
+            "selected_code": "8711609090",
+            "declarable_codes_count": 3,
+            "response_bytes": 134537,
+            "truncated_at_256kb": false,
+            "third_country_duty": "6.00 %",
+            "third_country_effective_start": "2021-01-01",
+            "cn_applicable_measures_total": 6,
+            "cn_specific_measures_count": 0,
+            "cn_trade_remedy_ad_cvd_count": 0,
+            "measures_effective_2027_01_01": 0,
+            "cn_specific_measure_types": []
+          },
+          "eu_xi_2027_01_01": {
+            "ok": true,
+            "selected_code": "8711609090",
+            "declarable_codes_count": 3,
+            "response_bytes": 190516,
+            "truncated_at_256kb": false,
+            "third_country_duty": "6.00 %",
+            "third_country_effective_start": "2017-01-01",
+            "cn_applicable_measures_total": 12,
+            "cn_specific_measures_count": 0,
+            "cn_trade_remedy_ad_cvd_count": 0,
+            "measures_effective_2027_01_01": 0,
+            "cn_specific_measure_types": []
+          },
+          "uk_vs_eu_third_country_duty_diverges": false
+        },
+        {
+          "hs6": "760429",
+          "hs6_formatted": "7604.29",
+          "category_zh": "铝合金条杆及型材",
+          "category_en": "Aluminum alloy bars & profiles",
+          "us_2027_hts": {
+            "ok": true,
+            "general_rate": "5%",
+            "matched_lines": 12,
+            "footnotes_count": 2,
+            "footnotes_empty": false
+          },
+          "uk_2027_01_01": {
+            "ok": true,
+            "selected_code": "7604299090",
+            "declarable_codes_count": 4,
+            "response_bytes": 160327,
+            "truncated_at_256kb": false,
+            "third_country_duty": "6.00 %",
+            "third_country_effective_start": "2021-01-01",
+            "cn_applicable_measures_total": 11,
+            "cn_specific_measures_count": 6,
+            "cn_trade_remedy_ad_cvd_count": 6,
+            "measures_effective_2027_01_01": 0,
+            "cn_specific_measure_types": [
+              "Definitive anti-dumping duty"
+            ]
+          },
+          "eu_xi_2027_01_01": {
+            "ok": false,
+            "selected_code": "7604299090",
+            "error": "commodity_200_trunc_True"
+          },
+          "uk_vs_eu_third_country_duty_diverges": false
+        },
+        {
+          "hs6": "731815",
+          "hs6_formatted": "7318.15",
+          "category_zh": "钢铁螺钉及螺栓紧固件",
+          "category_en": "Iron/steel screws & bolts",
+          "us_2027_hts": {
+            "ok": true,
+            "general_rate": "Free",
+            "matched_lines": 33,
+            "footnotes_count": 2,
+            "footnotes_empty": false
+          },
+          "uk_2027_01_01": {
+            "ok": true,
+            "selected_code": "7318159589",
+            "declarable_codes_count": 28,
+            "response_bytes": 101631,
+            "truncated_at_256kb": false,
+            "third_country_duty": "0.00 %",
+            "third_country_effective_start": "2026-07-01",
+            "cn_applicable_measures_total": 4,
+            "cn_specific_measures_count": 0,
+            "cn_trade_remedy_ad_cvd_count": 0,
+            "measures_effective_2027_01_01": 0,
+            "cn_specific_measure_types": []
+          },
+          "eu_xi_2027_01_01": {
+            "ok": false,
+            "selected_code": "7318159589",
+            "error": "commodity_200_trunc_True"
+          },
+          "uk_vs_eu_third_country_duty_diverges": false
+        },
+        {
+          "hs6": "732393",
+          "hs6_formatted": "7323.93",
+          "category_zh": "不锈钢餐桌及厨房器具",
+          "category_en": "Stainless steel kitchenware",
+          "us_2027_hts": {
+            "ok": true,
+            "general_rate": "2%",
+            "matched_lines": 6,
+            "footnotes_count": 0,
+            "footnotes_empty": true
+          },
+          "uk_2027_01_01": {
+            "ok": true,
+            "selected_code": "7323930090",
+            "declarable_codes_count": 2,
+            "response_bytes": 127884,
+            "truncated_at_256kb": false,
+            "third_country_duty": "0.00 %",
+            "third_country_effective_start": "2021-01-01",
+            "cn_applicable_measures_total": 6,
+            "cn_specific_measures_count": 0,
+            "cn_trade_remedy_ad_cvd_count": 0,
+            "measures_effective_2027_01_01": 0,
+            "cn_specific_measure_types": []
+          },
+          "eu_xi_2027_01_01": {
+            "ok": true,
+            "selected_code": "7323930090",
+            "declarable_codes_count": 2,
+            "response_bytes": 146518,
+            "truncated_at_256kb": false,
+            "third_country_duty": "3.20 %",
+            "third_country_effective_start": "2005-01-01",
+            "cn_applicable_measures_total": 8,
+            "cn_specific_measures_count": 0,
+            "cn_trade_remedy_ad_cvd_count": 0,
+            "measures_effective_2027_01_01": 0,
+            "cn_specific_measure_types": []
+          },
+          "uk_vs_eu_third_country_duty_diverges": true
+        },
+        {
+          "hs6": "691110",
+          "hs6_formatted": "6911.10",
+          "category_zh": "瓷质餐具及厨房器具",
+          "category_en": "Porcelain tableware & kitchenware",
+          "us_2027_hts": {
+            "ok": true,
+            "general_rate": "25%",
+            "matched_lines": 21,
+            "footnotes_count": 0,
+            "footnotes_empty": true
+          },
+          "uk_2027_01_01": {
+            "ok": false,
+            "selected_code": "6911100090",
+            "error": "commodity_200_trunc_True"
+          },
+          "eu_xi_2027_01_01": {
+            "ok": true,
+            "selected_code": "6911100090",
+            "declarable_codes_count": 2,
+            "response_bytes": 152390,
+            "truncated_at_256kb": false,
+            "third_country_duty": "12.00 %",
+            "third_country_effective_start": "2005-01-01",
+            "cn_applicable_measures_total": 11,
+            "cn_specific_measures_count": 1,
+            "cn_trade_remedy_ad_cvd_count": 1,
+            "measures_effective_2027_01_01": 0,
+            "cn_specific_measure_types": [
+              "Definitive anti-dumping duty"
+            ]
+          },
+          "uk_vs_eu_third_country_duty_diverges": false
+        },
+        {
+          "hs6": "392690",
+          "hs6_formatted": "3926.90",
+          "category_zh": "其他塑料制品",
+          "category_en": "Other articles of plastics",
+          "us_2027_hts": {
+            "ok": true,
+            "general_rate": "3.4%",
+            "matched_lines": 44,
+            "footnotes_count": 5,
+            "footnotes_empty": false
+          },
+          "uk_2027_01_01": {
+            "ok": true,
+            "selected_code": "3926909790",
+            "declarable_codes_count": 17,
+            "response_bytes": 209844,
+            "truncated_at_256kb": false,
+            "third_country_duty": "6.00 %",
+            "third_country_effective_start": "2022-11-01",
+            "cn_applicable_measures_total": 13,
+            "cn_specific_measures_count": 0,
+            "cn_trade_remedy_ad_cvd_count": 0,
+            "measures_effective_2027_01_01": 0,
+            "cn_specific_measure_types": []
+          },
+          "eu_xi_2027_01_01": {
+            "ok": false,
+            "selected_code": "3926909790",
+            "error": "commodity_200_trunc_True"
+          },
+          "uk_vs_eu_third_country_duty_diverges": false
+        },
+        {
+          "hs6": "610910",
+          "hs6_formatted": "6109.10",
+          "category_zh": "棉制针织 T 恤衫",
+          "category_en": "Cotton T-shirts & singlets",
+          "us_2027_hts": {
+            "ok": true,
+            "general_rate": "16.5%",
+            "matched_lines": 15,
+            "footnotes_count": 0,
+            "footnotes_empty": true
+          },
+          "uk_2027_01_01": {
+            "ok": true,
+            "selected_code": "6109100090",
+            "declarable_codes_count": 2,
+            "response_bytes": 110006,
+            "truncated_at_256kb": false,
+            "third_country_duty": "12.00 %",
+            "third_country_effective_start": "2021-01-01",
+            "cn_applicable_measures_total": 5,
+            "cn_specific_measures_count": 0,
+            "cn_trade_remedy_ad_cvd_count": 0,
+            "measures_effective_2027_01_01": 0,
+            "cn_specific_measure_types": []
+          },
+          "eu_xi_2027_01_01": {
+            "ok": true,
+            "selected_code": "6109100090",
+            "declarable_codes_count": 2,
+            "response_bytes": 105318,
+            "truncated_at_256kb": false,
+            "third_country_duty": "12.00 %",
+            "third_country_effective_start": "1997-01-01",
+            "cn_applicable_measures_total": 5,
+            "cn_specific_measures_count": 0,
+            "cn_trade_remedy_ad_cvd_count": 0,
+            "measures_effective_2027_01_01": 0,
+            "cn_specific_measure_types": []
+          },
+          "uk_vs_eu_third_country_duty_diverges": false
+        },
+        {
+          "hs6": "640299",
+          "hs6_formatted": "6402.99",
+          "category_zh": "橡胶/塑料外底鞋靴",
+          "category_en": "Rubber/plastic footwear",
+          "us_2027_hts": {
+            "ok": true,
+            "general_rate": "6%",
+            "matched_lines": 66,
+            "footnotes_count": 0,
+            "footnotes_empty": true
+          },
+          "uk_2027_01_01": {
+            "ok": true,
+            "selected_code": "6402993900",
+            "declarable_codes_count": 9,
+            "response_bytes": 89634,
+            "truncated_at_256kb": false,
+            "third_country_duty": "16.00 %",
+            "third_country_effective_start": "2021-01-01",
+            "cn_applicable_measures_total": 5,
+            "cn_specific_measures_count": 0,
+            "cn_trade_remedy_ad_cvd_count": 0,
+            "measures_effective_2027_01_01": 0,
+            "cn_specific_measure_types": []
+          },
+          "eu_xi_2027_01_01": {
+            "ok": true,
+            "selected_code": "6402993900",
+            "declarable_codes_count": 9,
+            "response_bytes": 85021,
+            "truncated_at_256kb": false,
+            "third_country_duty": "16.80 %",
+            "third_country_effective_start": "2007-01-01",
+            "cn_applicable_measures_total": 5,
+            "cn_specific_measures_count": 0,
+            "cn_trade_remedy_ad_cvd_count": 0,
+            "measures_effective_2027_01_01": 0,
+            "cn_specific_measure_types": []
+          },
+          "uk_vs_eu_third_country_duty_diverges": true
+        },
+        {
+          "hs6": "950300",
+          "hs6_formatted": "9503.00",
+          "category_zh": "儿童玩具及模型",
+          "category_en": "Toys & scale models",
+          "us_2027_hts": {
+            "ok": true,
+            "general_rate": "Free",
+            "matched_lines": 6,
+            "footnotes_count": 0,
+            "footnotes_empty": true
+          },
+          "uk_2027_01_01": {
+            "ok": true,
+            "selected_code": "9503009990",
+            "declarable_codes_count": 28,
+            "response_bytes": 111010,
+            "truncated_at_256kb": false,
+            "third_country_duty": "0.00 %",
+            "third_country_effective_start": "2021-01-01",
+            "cn_applicable_measures_total": 7,
+            "cn_specific_measures_count": 0,
+            "cn_trade_remedy_ad_cvd_count": 0,
+            "measures_effective_2027_01_01": 0,
+            "cn_specific_measure_types": []
+          },
+          "eu_xi_2027_01_01": {
+            "ok": true,
+            "selected_code": "9503009990",
+            "declarable_codes_count": 28,
+            "response_bytes": 129265,
+            "truncated_at_256kb": false,
+            "third_country_duty": "0.00 %",
+            "third_country_effective_start": "2007-01-01",
+            "cn_applicable_measures_total": 11,
+            "cn_specific_measures_count": 0,
+            "cn_trade_remedy_ad_cvd_count": 0,
+            "measures_effective_2027_01_01": 0,
+            "cn_specific_measure_types": []
+          },
+          "uk_vs_eu_third_country_duty_diverges": false
+        }
+      ]
     }
   }
 }

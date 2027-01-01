@@ -949,6 +949,7 @@ table.data-table tbody tr:last-child td {
 .study-card.accent-indigo { border-top-color: var(--accent-indigo); }
 .study-card.accent-cyan { border-top-color: var(--accent-cyan); }
 .study-card.accent-rose { border-top-color: var(--accent-rose); }
+.study-card.accent-emerald { border-top-color: var(--accent-emerald); }
 
 .study-card .badge {
   white-space: nowrap;
@@ -1005,6 +1006,11 @@ table.data-table tbody tr:last-child td {
 .callout-box.callout-emerald {
   border-left-color: var(--accent-emerald);
   background: rgba(52, 211, 153, 0.05);
+}
+
+.callout-box.callout-rose {
+  border-left-color: var(--accent-rose);
+  background: rgba(251, 113, 133, 0.05);
 }
 
 .callout-box strong {

@@ -1,17 +1,38 @@
 {
-  "generated_at_utc": "2027-01-01T06:21:10Z",
+  "generated_at_utc": "2027-01-01T06:55:12Z",
   "snapshot_latest_date": "2026-11-16",
   "empirical_latest_date": "2027-01-01",
   "license": "CC BY 4.0 (Data Insights & Aggregated Tables)",
   "empirical_studies_highlights": {
-    "total_studies": 4,
-    "total_sites_audited": 3750,
+    "total_studies": 7,
+    "total_sites_audited": 4050,
+    "official_census_scope": {
+      "fda_dwpe_alerts_total": 153,
+      "openfda_2026_recalls_total": 5086,
+      "usitc_hts_releases_total": 188,
+      "federal_register_2026_notices_total": 1562,
+      "uk_eu_hs6_basket_size": 15
+    },
+    "wilson_ci_verified_metrics": 918,
     "zero_third_party_domains_published": true,
     "adleakguard_woo_tier1_pct": 20.81,
     "adleakguard_woo_tier2_pct": 36.18,
     "gmc_high_risk_pct": 93.66,
     "mailshield_lookalike_mx_pct": 49.59,
-    "paypage_checkout_no_effective_csp_pct": 100.0
+    "paypage_checkout_no_effective_csp_pct": 100.0,
+    "dach_356a_static_not_detected_pct": 96.21,
+    "dach_de_odr_dead_link_pct": 26.21,
+    "dach_outdated_tmg_pct": 10.08,
+    "dach_bare_google_fonts_pct": 19.7,
+    "youtube_evaluable_video_dead_pct": 37.1,
+    "youtube_shortlink_dead_pct": 51.35,
+    "youtube_dns_tls_failure_share_pct": 76.92,
+    "fda_dwpe_updated_2026_pct": 77.78,
+    "fda_fei_explicit_pct": 0.69,
+    "openfda_2026_total_recalls": 5086,
+    "usitc_2025_2026_revisions": 58,
+    "usitc_hs6_empty_footnotes_pct": 80.0,
+    "uk_eu_duty_divergence_pct": 27.27
   },
   "commerce": {
     "total_stores": 68113,

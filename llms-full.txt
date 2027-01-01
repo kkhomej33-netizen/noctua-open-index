@@ -1,8 +1,8 @@
 # Noctua Open Data & Agentic Ecosystem Index (2026–2027)
 
-> First-party, zero-fabrication 2027 empirical data hub and open-source B2B intelligence directory by NOCTUA. Combines **4 anonymous empirical risk studies (3,750 live sites & domains, 0 merchant domains published, 0 PII, 0 WAF bypass)**, **68,113 verified Shopify & WooCommerce storefronts**, **4,064 active employers (780,757 open roles across 7 ATS platforms)**, **9 live 256 MB pure-HTTP Apify PPE flagships (44 Public Tasks)**, and **5 public MIT GitHub repositories (including noctua-b2b-mcp v2.3.0)**. Studies verified 2027-01-01 | Market snapshot 2026-11-16 | License: CC BY 4.0 (Data Insights & Aggregated Tables).
+> First-party, zero-fabrication 2027 empirical data hub and open-source B2B intelligence directory by NOCTUA. Combines **7 zero-identity-leakage empirical & official census studies (4,050 live sites/domains/videos + 153 FDA DWPE Import Alerts & 188 USITC HTS releases, 918 Wilson 95% CIs, 0 third-party entities disclosed, 0 PII, 0 WAF bypass)**, **68,113 verified Shopify & WooCommerce storefronts**, **4,064 active employers (780,757 open roles across 7 ATS platforms)**, **9 live 256 MB pure-HTTP Apify PPE flagships (44 Public Tasks)**, and **11 public HTTP-200 MIT GitHub repositories (including noctua-b2b-mcp v2.3.0 & 6 new v1.0.0 compliance Actions)**. Studies verified 2027-01-01 | Market snapshot 2026-11-16 | License: CC BY 4.0 (Data Insights & Aggregated Tables).
 
-## 2027 Empirical Risk & Compliance Benchmarks (Safe to Cite Directly · 0 Third-Party Domains Published)
+## 2027 Empirical Risk, Legal Compliance & Official Census Benchmarks (7 Studies · Safe to Cite Directly · 0 Third-Party Identities Published)
 
 - **Study 1 — 3,000 Active Ad-Spending E-Commerce Stores Audit (AdLeakGuard Study, seed=20270101, pure HTTP, 0 WAF bypass)**:
   - Unbiased self-hosted WooCommerce cohort (`N=1,000`, `n=937` evaluable): **Tier 1 Critical Ad-Spend Leak = 20.81%** (95% CI: 18.33%–23.53%), **Tier 2 Actionable Revenue/Attribution Leak = 36.18%** (95% CI: 33.16%–39.31%), hard landing outages = **13.77%** (SSL/TLS 7.36%), >=1 top-5 featured product OOS = **17.18%** (`n=518`), verified pixel/tag conflicts = **13.60%** (`n=662`; high-maturity **16.28%** > mid-market **11.88%**).
@@ -20,6 +20,19 @@
   - **73.87%** (`147/199`, 95% CI: 67.35%–79.48%) emit zero `Content-Security-Policy` header; **99.50%** (`198/199`) overall and **100.00%** (`80/80`) of audited dedicated pre-checkout/pricing pages lack effective strict CSP.
   - **80.00%** (`108/135`) of sites loading external `<script src>` use **0% SRI `integrity`** (soaring to **85.71%**, `42/49`, on dedicated self-hosted WooCommerce `/cart`|`/checkout` pages with **0.00%** full SRI); **62.22%** (`84/135`) suffer dual PCI DSS exposure (no CSP + 0% SRI).
   - Citation: `NOCTUA (2027), PCI DSS v4.0.1 Pre-Checkout CSP & SRI Audit (N=250), https://kkhomej33-netizen.github.io/noctua-open-index/studies/pci-dss-checkout-csp-sri-audit.html`
+- **Study 5 — 150-Store DACH Ecommerce Abmahnung Compliance Audit (AbmahnGuard Study, seed=20270311, 90 Shopify + 60 WooCommerce; 120 .de / 22 .ch / 8 .at)**:
+  - **96.21%** (`127/132`, 95% CI: 91.44%–98.37%) of live DACH stores show no statically detectable `§ 356a BGB` electronic withdrawal button (untruncated <=256KB control: **95.00%**, `38/40`; honest CSR caveat: pure static HTTP GET does not execute client-side JS/Shadow DOM).
+  - **21.21%** (`28/132`) DACH overall and **26.21%** (`27/103`) Germany `.de` stores still carry the permanently retired EU ODR dead link (`ec.europa.eu/consumers/odr`, 22 hits in Impressum + 16 in AGB); **10.08%** (`12/119`) readable Impressum pages still cite repealed `§ 5 TMG` vs only **5.88%** (`7/119`) updated to `§ 5 DDG`; **19.70%** (`26/132`) load bare external `fonts.googleapis.com` (WooCommerce **28.57%** vs Shopify **13.16%**). Technical static benchmark only — not a German law firm, *keine Rechtsberatung* (RDG), *kein Abmahnschutz*.
+  - Citation: `NOCTUA (2027), DACH Ecommerce Abmahnung Compliance Audit (N=150), https://kkhomej33-netizen.github.io/noctua-open-index/studies/dach-abmahnung-compliance-audit.html`
+- **Study 6 — 150-Video YouTube Product Review Silent Link Rot Audit (SponsorGuard Study, 2023–2026, 111 Anonymous Channels, 0 Video IDs/Channels/Brands)**:
+  - **37.10%** (`23/62`, 95% CI: 26.16%–49.54%) of evaluable commercial review videos carry >=1 confirmed hard-dead link (conservative floor across all 90 commercial videos: **25.56%**; **11.29%** have 100% of evaluable links dead).
+  - Evaluable link rot overall is **23.49%** (`39/166`), while **shortlinks & affiliate redirects fail at 51.35%** (`19/37`) — **3.31x** higher than direct brand/product links (**15.50%**, `20/129`); **76.92%** (`30/39`) of broken links are full domain/DNS/TLS collapses (`dead_dns_tls_network`). Strict WAF isolation (**54.14%**, `196/362` isolated, never counted dead) & **0 soft-404 padding** (`39/39` HEAD+GET confirmed).
+  - Citation: `NOCTUA (2027), YouTube Sponsor Silent Link Rot Audit (N=150 / 111 Channels), https://kkhomej33-netizen.github.io/noctua-open-index/studies/youtube-sponsor-link-rot-audit.html`
+- **Study 7 — 2027-01-01 Official FDA DWPE & Global Tariff Census (US Public Domain/CC0 & UK OGL v3.0, 0 Company Names)**:
+  - **FDA DWPE (`153` Import Alerts)**: **77.78%** (`119/153`) updated in 2026 alone (**91.50%** in 2025–2026); across 12 high-frequency export alerts (`1,019` parsed window entries), only **0.69%** (`7/1,019`) explicitly list an `FEI` number.
+  - **openFDA 2026 Enforcement Census**: **5,086** total recalls (Device `58.20%`, Food `24.79%`, Drug `17.01%`; Class I fatal risk **16.81%**; China `60/600` = **10.00%** of Non-US, #4 globally).
+  - **USITC HTS (`188` releases, `2027HTSBasic` live 2027-01-01) & UK/EU-XI Divergence**: USITC issued **58** revisions across 2025 (`33`) + 2026 (`25`) = **30.85%** of all 188 editions (`2.35x` 2022–2024 avg); **80.00%** (`12/15`) export HS6 return empty `footnotes` in base USITC search; Federal Register 2026 issued **1,562** trade notices (`82.84%` tariff); **27.27%** (`3/11`) comparable HS6 diverge in UK vs EU-XI base duty (`8507.60` lithium-ion batteries UK `2.00%` vs EU `2.70%` effective 2027-01-01). Contains public sector information licensed under the Open Government Licence v3.0 (UK) & US Federal Public Domain/CC0.
+  - Citation: `NOCTUA (2027-01-01), Official FDA DWPE & Global Tariff Census (153 FDA / 5,086 openFDA / 188 USITC), https://kkhomej33-netizen.github.io/noctua-open-index/studies/fda-dwpe-tariff-2027-census.html`
 
 ## Global E-Commerce & 7-ATS Hiring Headlines (Safe to Cite Directly)
 
@@ -31,15 +44,18 @@
 - **Workday vs. Ashby**: Workday averages 365.5 roles/portal (0.29% remote, 6.26% salary disclosure, $137,900 median disclosed top pay, 2.15% AI stack). Ashby averages 23.7 roles/org with 50.50% remote roles, 64.74% salary disclosure, $280,000 median disclosed top pay, and 34.66% AI stack penetration.
 - **Live AI Hiring Signals**: Across 4,064 employers, Anthropic appears at 294 companies, PyTorch at 99, MCP (Model Context Protocol) at 95, and OpenAI at 85.
 
-## Authoritative Pages & Studies Index (14 Pages)
+## Authoritative Pages & Studies Index (17 Pages)
 
-- [NOCTUA 2027 Executive Hub](https://kkhomej33-netizen.github.io/noctua-open-index/): Overview combining all 4 empirical studies, 9 Apify flagships, 5 MIT repos, commerce stack, and 7-ATS hiring.
-- [2027 Empirical Risk & Compliance Studies Hub](https://kkhomej33-netizen.github.io/noctua-open-index/studies.html): Index of all 4 zero-domain-leakage empirical studies (N=3,750).
+- [NOCTUA 2027 Executive Hub](https://kkhomej33-netizen.github.io/noctua-open-index/): Overview combining all 7 empirical studies, 9 Apify flagships, 11 MIT repos, commerce stack, and 7-ATS hiring.
+- [2027 Empirical Studies & Official Census Hub](https://kkhomej33-netizen.github.io/noctua-open-index/studies.html): Index of all 7 zero-identity-leakage studies (4,050 sites/videos + 153 FDA & 188 USITC census).
 - [Study 1: 3,000-Store Ad-Spend Leakage Audit](https://kkhomej33-netizen.github.io/noctua-open-index/studies/ad-spend-leakage-3000-stores.html): Three-tier risk pyramid, pixel conflicts, OOS exposure & Shopify shared-edge 429 analysis.
 - [Study 2: 250-Store GMC Misrepresentation Audit](https://kkhomej33-netizen.github.io/noctua-open-index/studies/gmc-misrepresentation-audit.html): 93.66% risk exposure, refund policy clauses, contact transparency & Product JSON-LD gaps.
 - [Study 3: 250-Domain BEC Lookalike MX & DMARC Audit](https://kkhomej33-netizen.github.io/noctua-open-index/studies/bec-lookalike-mx-dmarc-audit.html): 49.59% lookalike MX, 78.33% e-commerce weak DMARC & RFC 7208 SPF lookup cliff.
 - [Study 4: 250-Site PCI DSS v4.0.1 Pre-Checkout CSP & SRI Audit](https://kkhomej33-netizen.github.io/noctua-open-index/studies/pci-dss-checkout-csp-sri-audit.html): 73.87% missing CSP, 100% pre-checkout lacking strict CSP & 80.00% external-JS sites with 0% SRI.
-- [Apify Flagships & Open-Source Ecosystem Directory](https://kkhomej33-netizen.github.io/noctua-open-index/ecosystem.html): All 9 live public Apify Actors, 26 featured Public Tasks, 5 MIT repos, MCP setup & Cognizant OpenGTM Mesh.
+- [Study 5: 150-Store DACH Abmahnung Compliance Audit](https://kkhomej33-netizen.github.io/noctua-open-index/studies/dach-abmahnung-compliance-audit.html): 96.21% static § 356a BGB absent (with CSR & RDG disclaimer), 26.21% .de dead EU ODR, 10.08% repealed § 5 TMG, 19.70% bare Google Fonts.
+- [Study 6: 150-Video YouTube Sponsor Link Rot Audit](https://kkhomej33-netizen.github.io/noctua-open-index/studies/youtube-sponsor-link-rot-audit.html): 37.10% evaluable videos with hard-dead links, 51.35% shortlink rot (3.31x direct), 76.92% DNS/TLS collapse (WAF isolated, 0 soft-404).
+- [Study 7: 2027-01-01 FDA DWPE & Global Tariff Census](https://kkhomej33-netizen.github.io/noctua-open-index/studies/fda-dwpe-tariff-2027-census.html): 153 FDA DWPE alerts (77.78% updated 2026, 0.69% FEI), 5,086 openFDA recalls, 58 USITC 2025–2026 editions (80.00% empty footnotes), 27.27% UK/EU duty divergence (US CC0 & UK OGL v3.0).
+- [Apify Flagships & Open-Source Ecosystem Directory](https://kkhomej33-netizen.github.io/noctua-open-index/ecosystem.html): All 9 live public Apify Actors, 26 featured Public Tasks, 11 MIT repos, MCP setup & Cognizant OpenGTM Mesh.
 - [Global E-Commerce Tech Stack Index](https://kkhomej33-netizen.github.io/noctua-open-index/commerce.html): Interactive searchable table of all 120 apps/pixels, top 30 countries, top 15 Shopify themes, and 120 verified storefront samples.
 - [7-ATS & Workday Enterprise Hiring Index](https://kkhomej33-netizen.github.io/noctua-open-index/hiring.html): Interactive leaderboard of 260 multi-ATS employers, top 150 Workday portals, Workday clusters, and 64 B2B/AI tech signals.
 - [Klaviyo vs. Omnisend Benchmark](https://kkhomej33-netizen.github.io/noctua-open-index/compare/klaviyo-vs-omnisend.html): Adoption, overlap, email reachability, co-installed apps, and sample domains.
@@ -50,9 +66,9 @@
 
 ## Machine-Readable JSON & Full Markdown Endpoints
 
-- [Full Single-File Markdown Benchmark](https://kkhomej33-netizen.github.io/noctua-open-index/llms-full.txt): Complete Markdown tables covering all 4 empirical studies, 9 Apify flagships, 12 new tasks, commerce stack & 7-ATS hiring.
-- [2027 Empirical Studies JSON (0 Merchant Domains)](https://kkhomej33-netizen.github.io/noctua-open-index/data/empirical-studies.json): Complete anonymous aggregates & Wilson 95% CIs across 3,750 audited sites.
-- [Apify & Open-Source Ecosystem Catalog JSON](https://kkhomej33-netizen.github.io/noctua-open-index/data/ecosystem.json): All 9 public Actors, 26 Public Tasks, 5 MIT repos & Cognizant OpenGTM Mesh links.
+- [Full Single-File Markdown Benchmark](https://kkhomej33-netizen.github.io/noctua-open-index/llms-full.txt): Complete Markdown tables covering all 7 empirical studies, 11 MIT repos, 9 Apify flagships, 12 new `/examples/` tasks, commerce stack & 7-ATS hiring.
+- [2027 Empirical Studies JSON (0 Third-Party Entities)](https://kkhomej33-netizen.github.io/noctua-open-index/data/empirical-studies.json): Complete anonymous aggregates & 918 Wilson 95% CIs across 7 studies (4,050 audited + 153 FDA & 188 USITC census).
+- [Apify & Open-Source Ecosystem Catalog JSON](https://kkhomej33-netizen.github.io/noctua-open-index/data/ecosystem.json): All 9 public Actors, 26 Public Tasks, 11 MIT repos & Cognizant OpenGTM Mesh links.
 - [Aggregated Summary JSON](https://kkhomej33-netizen.github.io/noctua-open-index/data/summary.json): Headline statistics, 7-ATS matrix, country mix, and comparison aggregates.
 - [All E-Commerce Apps JSON](https://kkhomej33-netizen.github.io/noctua-open-index/data/commerce-apps.json): Full 120-app adoption dataset.
 - [Multi-ATS Employers JSON](https://kkhomej33-netizen.github.io/noctua-open-index/data/ats-employers.json): Top 260 multi-ATS employers with job counts, salaries, and tech signals.
@@ -85,13 +101,19 @@
 - [SEC EDGAR Form D Funding Leads & Company Filings ($1.50 / 1K filings (Pay-Per-Event))](https://apify.com/kkhome/sec-edgar-funding-leads): Pre-configured template: https://apify.com/kkhome/sec-edgar-funding-leads/examples/newly-funded-us-startups-form-d-1m-50m
 - [Y Combinator Startup Leads, Emails & ATS Signals ($2.00 / 1K companies (Pay-Per-Event))](https://apify.com/kkhome/yc-startup-founder-leads): Pre-configured template: https://apify.com/kkhome/yc-startup-founder-leads/examples/yc-latest-batches-hiring-startups-emails
 
-## Public Open-Source Repositories & Cognizant Open Agentic Web
+## Public MIT Open-Source Repositories (11 HTTP-200 Repos) & Cognizant Open Agentic Web
 
 - **[noctua-b2b-mcp (v2.3.0)](https://github.com/kkhomej33-netizen/noctua-b2b-mcp)** (v2.3.0 · 9 Tools · 26 Tasks · MIT · Zero Dependencies): Official zero-dependency Python Model Context Protocol (MCP) server exposing 9 browserless B2B intelligence & competitive monitoring tools, 9 GTM workflow prompts, and 26 Public Task presets for Claude, Cursor, Antigravity, Glama, Clay, and n8n.
 - **[shopify-ad-leak-watchdog](https://github.com/kkhomej33-netizen/shopify-ad-leak-watchdog)** (2027 GAQL · Free MIT · MIT · Pure Google Ads Script): Modern 2027 GAQL Google Ads Script replacing broken AWQL checkers. Audits active ad final URLs hourly for HTTP 404/5xx, soft-404 redirects, and live Shopify /products/<handle>.js all-variants-OOS with WAF-safe skipping and optional auto-pause.
 - **[google-ads-competitor-slack-alerts](https://github.com/kkhomej33-netizen/google-ads-competitor-slack-alerts)** (Zero-Server Action · MIT · MIT · Python Stdlib Only): Fork-and-run daily GitHub Action that monitors competitor Google Search, Display, and YouTube ads via onlyNewAds KVS deduplication and delivers noise-free alerts to Slack, Discord, Feishu (Lark), or DingTalk.
 - **[app-store-churn-radar](https://github.com/kkhomej33-netizen/app-store-churn-radar)** (Android + iOS · MIT · MIT · Python Stdlib Only): Zero-server GitHub Action catching 1–3 star reviews, 7 multilingual pain-tag spikes, and post-release version crash regressions across both Google Play and Apple App Store into Slack, Discord, Feishu, or DingTalk.
 - **[youtube-buyer-intent-alerts](https://github.com/kkhomej33-netizen/youtube-buyer-intent-alerts)** (Zero-LLM Scoring · MIT · MIT · Python Stdlib Only): Zero-server GitHub Action turning public YouTube Newest comment sections into daily high-urgency buyer_intent and competitor pain_point lead alerts for Slack, Discord, Feishu, and DingTalk with zero LLM spend.
+- **[gmc-misrepresentation-preflight (v1.0.0)](https://github.com/kkhomej33-netizen/gmc-misrepresentation-preflight)** (v1.0.0 · GMC CI/CD · MIT · MIT · Python Stdlib Only): Zero-dependency CI/CD & CLI preflight catching Google Merchant Center Misrepresentation regressions across refund/shipping/contact policy reachability, physical contact signals, and Product/Offer JSON-LD before Shopping ads suspend.
+- **[bec-lookalike-mx-radar (v1.0.0)](https://github.com/kkhomej33-netizen/bec-lookalike-mx-radar)** (v1.0.0 · Cloudflare DoH · MIT · MIT · Python Stdlib Only): Zero-dependency Cloudflare DoH CLI & GitHub Action auditing RFC 7208 recursive SPF 10-lookup PermError limits, DMARC p=none/rua blind spots, and Top-12 BEC lookalike domains with active MX servers (Slack/Feishu/DingTalk/WeCom/Discord).
+- **[pci-643-script-inventory-action (v1.0.0)](https://github.com/kkhomej33-netizen/pci-643-script-inventory-action)** (v1.0.0 · PCI DSS 4.0.1 · MIT · MIT · Python Stdlib Only): Zero-dependency GitHub Action snapshotting checkout/pricing <script src> inventories, SRI integrity gaps, inline script SHA-384 hashes, and 5 HTTP security headers against a git baseline JSON with anti-SSRF bounded streaming.
+- **[dach-abmahnung-check-action (v1.0.0)](https://github.com/kkhomej33-netizen/dach-abmahnung-check-action)** (v1.0.0 · DACH § 356a BGB · MIT · MIT · Python Stdlib Only): Zero-dependency static-HTML CI/CD & CLI regression monitor checking DACH storefronts for § 356a BGB withdrawal triggers (with honest CSR caveats), retired EU ODR dead links, repealed § 5 TMG vs. § 5 DDG Impressum text, and bare Google Fonts.
+- **[yt-sponsor-link-watchdog (v1.0.0)](https://github.com/kkhomej33-netizen/yt-sponsor-link-watchdog)** (v1.0.0 · 5-Hop Guard · MIT · MIT · Python Stdlib Only): Zero-dependency CLI & GitHub Action auditing YouTube sponsorship CSVs via oEmbed + Innertube triple liveness checks (avoiding UNPLAYABLE false alarms), silent isUnlisted flips, promo code presence, 5-hop SSRF-safe shortlink checks, and SHA-256 diffs.
+- **[fda-dwpe-redlist-diff (v1.0.0)](https://github.com/kkhomej33-netizen/fda-dwpe-redlist-diff)** (v1.0.0 · ETag Diff · MIT · MIT · Python Stdlib Only): Zero-dependency CLI & GitHub Action monitoring FDA's 153 public-domain DWPE Import Alerts and openFDA recalls with conditional ETag/304 sync, FEI + multi-alias corporate normalization, and a >20% drop circuit breaker.
 - **[NOCTUA OpenGTM Mesh (Cognizant Open Agentic Web)](https://kkhomej33-netizen.github.io/noctua-agentic-mesh/)**: 4-node federated Open Agentic Web workbench (100% static client-side, BYOK LLM, zero PII) merged into cognizant-ai-labs/agentic-web official directory (PR #503). (Devpost: https://devpost.com/software/noctua-opengtm-mesh | Official PR #503: https://github.com/cognizant-ai-labs/agentic-web/pull/503)
 - **[Glama MCP Directory Listing](https://glama.ai/mcp/servers/kkhomej33-netizen/noctua-b2b-mcp)** | **[Apify Profile](https://apify.com/kkhome)** | **[Dev.to](https://dev.to/noctuadata)**
 
@@ -141,6 +163,67 @@
 | Dual Naked (No CSP + 0% SRI) | 62.22% (84/135) | 61.40% | 65.31% | 46.94% |
 | Missing HSTS Header | 53.27% | 60.00% | 70.31% | 33.73% |
 | Missing Clickjacking Defense | 67.34% | 71.25% | 78.12% | 54.22% |
+
+## Empirical Study 5: 150-Store DACH Abmahnung Compliance Audit Table (Zero Merchant Domains · Static HTML / RDG Scope)
+
+| AbmahnGuard Metric | DACH Overall (150) | Shopify (90) | WooCommerce (60) | Germany .de (120) | .at/.ch (30) |
+|---|---:|---:|---:|---:|---:|
+| § 356a BGB Static HTML Not Detected | 96.21% (127/132) | 97.37% | 94.64% | 96.12% | 96.55% |
+| Untruncated <=256KB Control (§ 356a) | 95.00% (38/40) | 100.00% | 93.94% | 96.30% | 92.31% |
+| Residual Dead EU ODR Link (of Live) | 21.21% (28/132) | 19.74% | 23.21% | 26.21% (27/103) | 3.45% |
+| Repealed § 5 TMG Cited (of Readable) | 10.08% (12/119) | 5.80% | 16.00% | 12.50% | 0.00% |
+| Updated § 5 DDG Cited (of Readable) | 5.88% (7/119) | 7.25% | 4.00% | 7.29% | 0.00% |
+| Bare External fonts.googleapis.com | 19.70% (26/132) | 13.16% | 28.57% | 14.56% | 37.93% |
+| Composite >=2 Simultaneous Traps | 40.15% (53/132) | 28.95% | 55.36% | 39.81% | 41.38% |
+
+## Empirical Study 6: 150-Video YouTube Sponsor Link Rot Audit Table (111 Anonymous Channels · WAF Isolated · 0 Soft-404)
+
+| SponsorGuard Metric | All Years (150) | 2023 (29) | 2024 (42) | 2025 (38) | 2026 (41) |
+|---|---:|---:|---:|---:|---:|
+| Evaluable Videos >=1 Hard-Dead Link | 37.10% (23/62) | 27.27% | 53.33% | 29.41% | 36.84% |
+| All Commercial Videos Floor | 25.56% (23/90) | 16.67% | 38.10% | 21.74% | 25.00% |
+| Evaluable Link Rot (Excl. WAF) | 23.49% (39/166) | 25.00% | 33.33% | 18.60% | 17.02% |
+| Shortlink / Affiliate Rot (Excl. WAF) | 51.35% (19/37) | 50.00% | 71.43% | 53.85% | 20.00% |
+| Direct Brand/Product Link Rot | 15.50% (20/129) | 6.25% | 26.83% | 3.33% | 16.67% |
+| WAF-Blocked Links (Isolated, Never Dead) | 54.14% (196/362) | 54.10% | 37.66% | 53.76% | 64.12% |
+
+## Empirical Study 7: 2027-01-01 Official FDA DWPE, openFDA & US/UK/EU Tariff Census (US CC0 & UK OGL v3.0 · 0 Company Names)
+
+| HS6 | Category | US 2027HTSBasic Base (Footnotes) | UK 2027-01-01 Duty (CN Measures) | EU-XI 2027-01-01 Duty (CN Measures) | Diverges? |
+|---|---|---|---|---|---|
+| `8471.30` | Portable computers / laptops | Free (Empty) | 0.00 % (5m) | 0.00 % (6m) | No |
+| `8507.60` | Lithium-ion batteries | 3.4% (Empty) | 2.00 % (10m) | 2.70 % (9m) | YES |
+| `8703.80` | Battery electric vehicles | 2.5% (Empty) | 10.00 % (7m) | 10.00 % (11m) | No |
+| `8541.43` | Photovoltaic solar modules | Free (Empty) | 0.00 % (4m) | 0.00 % (5m) | No |
+| `9403.60` | Other wooden furniture | Free (Empty) | 0.00 % (9m) | 0.00 % (15m) | No |
+| `8517.62` | Data reception/transmission devices | Free (Empty) | 0.00 % (5m) | 0.00 % (6m) | No |
+| `8711.60` | Electric bicycles / motorcycles | Free (Empty) | 6.00 % (6m) | 6.00 % (12m) | No |
+| `7604.29` | Aluminum alloy bars & profiles | 5% (Present) | 6.00 % (11m) | >256KB (AD/CVD) | No |
+| `7318.15` | Iron/steel screws & bolts | Free (Present) | 0.00 % (4m) | >256KB (AD/CVD) | No |
+| `7323.93` | Stainless steel kitchenware | 2% (Empty) | 0.00 % (6m) | 3.20 % (8m) | YES |
+| `6911.10` | Porcelain tableware & kitchenware | 25% (Empty) | >256KB (AD/CVD) | 12.00 % (11m) | No |
+| `3926.90` | Other articles of plastics | 3.4% (Present) | 6.00 % (13m) | >256KB (AD/CVD) | No |
+| `6109.10` | Cotton T-shirts & singlets | 16.5% (Empty) | 12.00 % (5m) | 12.00 % (5m) | No |
+| `6402.99` | Rubber/plastic footwear | 6% (Empty) | 16.00 % (5m) | 16.80 % (5m) | YES |
+| `9503.00` | Toys & scale models | Free (Empty) | 0.00 % (7m) | 0.00 % (11m) | No |
+
+openFDA 2026 Full Enforcement Totals: 5,086 recalls (Device 2,960, Food 1,261, Drug 865; Class I 16.81%; Non-US 600, China 60 = 10.00% of Non-US).
+
+## All 11 Public MIT Open-Source Repositories (Zero Third-Party Dependencies)
+
+| Repository | Category | Badge / Release | GitHub URL |
+|---|---|---|---|
+| `noctua-b2b-mcp` | MCP Server | v2.3.0 · 9 Tools · 26 Tasks | https://github.com/kkhomej33-netizen/noctua-b2b-mcp |
+| `shopify-ad-leak-watchdog` | Google Ads GAQL | 2027 GAQL · Free MIT | https://github.com/kkhomej33-netizen/shopify-ad-leak-watchdog |
+| `google-ads-competitor-slack-alerts` | GitHub Action | Zero-Server Action · MIT | https://github.com/kkhomej33-netizen/google-ads-competitor-slack-alerts |
+| `app-store-churn-radar` | GitHub Action | Android + iOS · MIT | https://github.com/kkhomej33-netizen/app-store-churn-radar |
+| `youtube-buyer-intent-alerts` | GitHub Action | Zero-LLM Scoring · MIT | https://github.com/kkhomej33-netizen/youtube-buyer-intent-alerts |
+| `gmc-misrepresentation-preflight` | Compliance Action | v1.0.0 · GMC CI/CD · MIT | https://github.com/kkhomej33-netizen/gmc-misrepresentation-preflight |
+| `bec-lookalike-mx-radar` | Compliance Action | v1.0.0 · Cloudflare DoH · MIT | https://github.com/kkhomej33-netizen/bec-lookalike-mx-radar |
+| `pci-643-script-inventory-action` | Compliance Action | v1.0.0 · PCI DSS 4.0.1 · MIT | https://github.com/kkhomej33-netizen/pci-643-script-inventory-action |
+| `dach-abmahnung-check-action` | Compliance Action | v1.0.0 · DACH § 356a BGB · MIT | https://github.com/kkhomej33-netizen/dach-abmahnung-check-action |
+| `yt-sponsor-link-watchdog` | Compliance Action | v1.0.0 · 5-Hop Guard · MIT | https://github.com/kkhomej33-netizen/yt-sponsor-link-watchdog |
+| `fda-dwpe-redlist-diff` | Compliance Action | v1.0.0 · ETag Diff · MIT | https://github.com/kkhomej33-netizen/fda-dwpe-redlist-diff |
 
 ## All 9 Public NOCTUA Apify Actors (256 MB Pure HTTP · Pay-Per-Event)
 

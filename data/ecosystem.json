@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2027-01-01T06:21:10Z",
+  "generated_at_utc": "2027-01-01T06:55:12Z",
   "site": {
     "name": "Noctua Open Data & Agentic Ecosystem Index",
     "short_name": "Noctua Data Index",
@@ -24,6 +24,7 @@
     "summary": "4-node federated Open Agentic Web workbench (100% static client-side, BYOK LLM, zero PII) merged into cognizant-ai-labs/agentic-web official directory (PR #503)."
   },
   "public_actors_count": 9,
+  "open_source_repos_count": 11,
   "actors": [
     {
       "slug": "kkhome/store-tech-leads",
@@ -425,6 +426,84 @@
       "extra_label": "Powered by Apify Actor",
       "linked_actor": "kkhome/youtube-channel-comments-monitor",
       "summary": "Zero-server GitHub Action turning public YouTube Newest comment sections into daily high-urgency buyer_intent and competitor pain_point lead alerts for Slack, Discord, Feishu, and DingTalk with zero LLM spend."
+    },
+    {
+      "slug": "gmc-misrepresentation-preflight",
+      "name": "gmc-misrepresentation-preflight (v1.0.0)",
+      "category": "Compliance Action",
+      "badge": "v1.0.0 · GMC CI/CD · MIT",
+      "release_tag": "v1.0.0",
+      "license": "MIT · Python Stdlib Only",
+      "url": "https://github.com/kkhomej33-netizen/gmc-misrepresentation-preflight",
+      "extra_url": "studies/gmc-misrepresentation-audit.html",
+      "extra_label": "GMC 93.66% Study",
+      "linked_actor": "Google Merchant Center CI Preflight",
+      "summary": "Zero-dependency CI/CD & CLI preflight catching Google Merchant Center Misrepresentation regressions across refund/shipping/contact policy reachability, physical contact signals, and Product/Offer JSON-LD before Shopping ads suspend."
+    },
+    {
+      "slug": "bec-lookalike-mx-radar",
+      "name": "bec-lookalike-mx-radar (v1.0.0)",
+      "category": "Compliance Action",
+      "badge": "v1.0.0 · Cloudflare DoH · MIT",
+      "release_tag": "v1.0.0",
+      "license": "MIT · Python Stdlib Only",
+      "url": "https://github.com/kkhomej33-netizen/bec-lookalike-mx-radar",
+      "extra_url": "studies/bec-lookalike-mx-dmarc-audit.html",
+      "extra_label": "BEC 49.59% Study",
+      "linked_actor": "Cloudflare DoH · Zero Spamhaus",
+      "summary": "Zero-dependency Cloudflare DoH CLI & GitHub Action auditing RFC 7208 recursive SPF 10-lookup PermError limits, DMARC p=none/rua blind spots, and Top-12 BEC lookalike domains with active MX servers (Slack/Feishu/DingTalk/WeCom/Discord)."
+    },
+    {
+      "slug": "pci-643-script-inventory-action",
+      "name": "pci-643-script-inventory-action (v1.0.0)",
+      "category": "Compliance Action",
+      "badge": "v1.0.0 · PCI DSS 4.0.1 · MIT",
+      "release_tag": "v1.0.0",
+      "license": "MIT · Python Stdlib Only",
+      "url": "https://github.com/kkhomej33-netizen/pci-643-script-inventory-action",
+      "extra_url": "studies/pci-dss-checkout-csp-sri-audit.html",
+      "extra_label": "PCI 100% CSP Study",
+      "linked_actor": "PCI DSS 6.4.3 & 11.6.1 (SAQ A-EP/D)",
+      "summary": "Zero-dependency GitHub Action snapshotting checkout/pricing <script src> inventories, SRI integrity gaps, inline script SHA-384 hashes, and 5 HTTP security headers against a git baseline JSON with anti-SSRF bounded streaming."
+    },
+    {
+      "slug": "dach-abmahnung-check-action",
+      "name": "dach-abmahnung-check-action (v1.0.0)",
+      "category": "Compliance Action",
+      "badge": "v1.0.0 · DACH § 356a BGB · MIT",
+      "release_tag": "v1.0.0",
+      "license": "MIT · Python Stdlib Only",
+      "url": "https://github.com/kkhomej33-netizen/dach-abmahnung-check-action",
+      "extra_url": "studies/dach-abmahnung-compliance-audit.html",
+      "extra_label": "DACH 96.21% Study",
+      "linked_actor": "DACH Static HTML Regression Guard",
+      "summary": "Zero-dependency static-HTML CI/CD & CLI regression monitor checking DACH storefronts for § 356a BGB withdrawal triggers (with honest CSR caveats), retired EU ODR dead links, repealed § 5 TMG vs. § 5 DDG Impressum text, and bare Google Fonts."
+    },
+    {
+      "slug": "yt-sponsor-link-watchdog",
+      "name": "yt-sponsor-link-watchdog (v1.0.0)",
+      "category": "Compliance Action",
+      "badge": "v1.0.0 · 5-Hop Guard · MIT",
+      "release_tag": "v1.0.0",
+      "license": "MIT · Python Stdlib Only",
+      "url": "https://github.com/kkhomej33-netizen/yt-sponsor-link-watchdog",
+      "extra_url": "studies/youtube-sponsor-link-rot-audit.html",
+      "extra_label": "YouTube 37.10% Study",
+      "linked_actor": "YouTube oEmbed + Innertube Triple Verdict",
+      "summary": "Zero-dependency CLI & GitHub Action auditing YouTube sponsorship CSVs via oEmbed + Innertube triple liveness checks (avoiding UNPLAYABLE false alarms), silent isUnlisted flips, promo code presence, 5-hop SSRF-safe shortlink checks, and SHA-256 diffs."
+    },
+    {
+      "slug": "fda-dwpe-redlist-diff",
+      "name": "fda-dwpe-redlist-diff (v1.0.0)",
+      "category": "Compliance Action",
+      "badge": "v1.0.0 · ETag Diff · MIT",
+      "release_tag": "v1.0.0",
+      "license": "MIT · Python Stdlib Only",
+      "url": "https://github.com/kkhomej33-netizen/fda-dwpe-redlist-diff",
+      "extra_url": "studies/fda-dwpe-tariff-2027-census.html",
+      "extra_label": "FDA & Tariff Census",
+      "linked_actor": "FDA DWPE 153 Alerts & openFDA CC0",
+      "summary": "Zero-dependency CLI & GitHub Action monitoring FDA's 153 public-domain DWPE Import Alerts and openFDA recalls with conditional ETag/304 sync, FEI + multi-alias corporate normalization, and a >20% drop circuit breaker."
     }
   ],
   "additional_public_repos": [
