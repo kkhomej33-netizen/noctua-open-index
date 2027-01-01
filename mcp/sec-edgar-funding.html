@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SEC EDGAR Form D &amp; XBRL Filings MCP Server (sec-edgar-funding-mcp) — Hosted Streamable HTTP MCP Docs | Noctua</title>
+  <meta name="description" content="Hosted Streamable HTTP MCP server io.github.kkhomej33-netizen/sec-edgar-funding-mcp at https://kkhome--sec-edgar-funding-leads.apify.actor/mcp. Tools: search_sec_form_d_leads, get_sec_company_filings. Auth: Bearer APIFY_TOKEN, Claude Code &amp; Cursor setup, PPE pricing, Glama &amp; Official MCP Registry." />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
+  <link rel="canonical" href="https://kkhomej33-netizen.github.io/noctua-open-index/mcp/sec-edgar-funding.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Noctua Open Data &amp; Agentic Ecosystem Index" />
+  <meta property="og:title" content="SEC EDGAR Form D &amp; XBRL Filings MCP Server (sec-edgar-funding-mcp) — Hosted Streamable HTTP MCP Docs | Noctua" />
+  <meta property="og:description" content="Hosted Streamable HTTP MCP server io.github.kkhomej33-netizen/sec-edgar-funding-mcp at https://kkhome--sec-edgar-funding-leads.apify.actor/mcp. Tools: search_sec_form_d_leads, get_sec_company_filings. Auth: Bearer APIFY_TOKEN, Claude Code &amp; Cursor setup, PPE pricing, Glama &amp; Official MCP Registry." />
+  <meta property="og:url" content="https://kkhomej33-netizen.github.io/noctua-open-index/mcp/sec-edgar-funding.html" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="SEC EDGAR Form D &amp; XBRL Filings MCP Server (sec-edgar-funding-mcp) — Hosted Streamable HTTP MCP Docs | Noctua" />
+  <meta name="twitter:description" content="Hosted Streamable HTTP MCP server io.github.kkhomej33-netizen/sec-edgar-funding-mcp at https://kkhome--sec-edgar-funding-leads.apify.actor/mcp. Tools: search_sec_form_d_leads, get_sec_company_filings. Auth: Bearer APIFY_TOKEN, Claude Code &amp; Cursor setup, PPE pricing, Glama &amp; Official MCP Registry." />
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg" />
+  <link rel="stylesheet" href="../assets/style.css" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Overview",
+      "item": "https://kkhomej33-netizen.github.io/noctua-open-index/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Ecosystem & MCP",
+      "item": "https://kkhomej33-netizen.github.io/noctua-open-index/ecosystem.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "SEC EDGAR Funding MCP",
+      "item": "https://kkhomej33-netizen.github.io/noctua-open-index/mcp/sec-edgar-funding.html"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "SEC EDGAR Form D & XBRL Filings MCP Server — Streamable HTTP Endpoint, Auth, Tools & PPE Docs",
+  "description": "Hosted 256 MB pure-HTTP Model Context Protocol (MCP) server for official US SEC EDGAR Form D private startup funding leads ($1M–$50M+ raises, executives, Rule 506(b)/506(c) exemptions, excludePooledFunds startup filter) and live public company 10-K/10-Q/8-K/S-1 filings with normalized XBRL financials.",
+  "url": "https://kkhomej33-netizen.github.io/noctua-open-index/mcp/sec-edgar-funding.html",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://kkhomej33-netizen.github.io/noctua-open-index/mcp/sec-edgar-funding.html"
+  },
+  "datePublished": "2027-01-01",
+  "dateModified": "2027-01-01",
+  "inLanguage": "en",
+  "isAccessibleForFree": true,
+  "proficiencyLevel": "Expert",
+  "author": {
+    "@type": "Organization",
+    "name": "NOCTUA (Independent AI-Assisted Data Project)",
+    "url": "https://github.com/kkhomej33-netizen/noctua-b2b-mcp"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Noctua Open Data & Agentic Ecosystem Index",
+    "url": "https://kkhomej33-netizen.github.io/noctua-open-index/"
+  },
+  "keywords": [
+    "io.github.kkhomej33-netizen/sec-edgar-funding-mcp",
+    "SEC EDGAR Form D & XBRL Filings MCP Server",
+    "Model Context Protocol",
+    "Streamable HTTP MCP",
+    "Apify Standby MCP",
+    "search_sec_form_d_leads",
+    "get_sec_company_filings"
+  ],
+  "about": [
+    {
+      "@type": "Thing",
+      "name": "Model Context Protocol"
+    },
+    {
+      "@type": "Thing",
+      "name": "Streamable HTTP"
+    },
+    {
+      "@type": "Thing",
+      "name": "Apify Standby"
+    },
+    {
+      "@type": "Thing",
+      "name": "SEC EDGAR Funding MCP"
+    }
+  ],
+  "license": "https://creativecommons.org/licenses/by/4.0/"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "SEC EDGAR Form D & XBRL Filings MCP Server",
+  "alternateName": "io.github.kkhomej33-netizen/sec-edgar-funding-mcp",
+  "applicationCategory": "DeveloperApplication",
+  "applicationSubCategory": "Model Context Protocol (MCP) Remote Server",
+  "operatingSystem": "Cloud (Streamable HTTP / JSON-RPC 2.0)",
+  "softwareVersion": "1.1.1",
+  "description": "Hosted 256 MB pure-HTTP Model Context Protocol (MCP) server for official US SEC EDGAR Form D private startup funding leads ($1M–$50M+ raises, executives, Rule 506(b)/506(c) exemptions, excludePooledFunds startup filter) and live public company 10-K/10-Q/8-K/S-1 filings with normalized XBRL financials.",
+  "url": "https://kkhomej33-netizen.github.io/noctua-open-index/mcp/sec-edgar-funding.html",
+  "installUrl": "https://kkhome--sec-edgar-funding-leads.apify.actor/mcp",
+  "softwareHelp": "https://kkhomej33-netizen.github.io/noctua-open-index/mcp/sec-edgar-funding.html",
+  "codeRepository": "https://github.com/kkhomej33-netizen/noctua-b2b-mcp",
+  "isAccessibleForFree": true,
+  "featureList": [
+    "MCP Tool: search_sec_form_d_leads",
+    "MCP Tool: get_sec_company_filings",
+    "Transport: Streamable HTTP (POST /mcp JSON-RPC 2.0)",
+    "Auth: Authorization: Bearer <APIFY_TOKEN>",
+    "Health probe: GET /health",
+    "Runtime: 256 MB Pure-HTTP Apify Standby",
+    "Official MCP Registry: io.github.kkhomej33-netizen/sec-edgar-funding-mcp"
+  ],
+  "offers": {
+    "@type": "Offer",
+    "price": "0.0015",
+    "priceCurrency": "USD",
+    "description": "$1.50 → $1.20 / 1K filings (+$0.00005 startup · Free preview 15 full filings/run)",
+    "url": "https://apify.com/kkhome/sec-edgar-funding-leads"
+  },
+  "provider": {
+    "@type": "Organization",
+    "name": "NOCTUA (Independent AI-Assisted Data Project)",
+    "url": "https://apify.com/kkhome"
+  },
+  "sameAs": [
+    "https://apify.com/kkhome/sec-edgar-funding-leads",
+    "https://glama.ai/mcp/connectors/io.github.kkhomej33-netizen/sec-edgar-funding-mcp",
+    "https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.kkhomej33-netizen",
+    "https://github.com/kkhomej33-netizen/noctua-b2b-mcp"
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How do I filter out hedge funds and SPVs to keep only funded operating startups?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Set excludePooledFunds=true in search_sec_form_d_leads. The parser checks SEC industryGroupType, investmentFundType, isPooledInvestmentFundType, and Section 3(c) exemptions before delivering or charging any record."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How does get_sec_company_filings separate single-quarter XBRL revenue from YTD totals?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The XBRL companyfacts normalizer resolves US-GAAP and IFRS taxonomy transitions by period end date and reporting duration span (320–400 days for annual vs. 70–115 days for single quarter), returning clean latestAnnual, latestQuarterly, and filingSpecific figures."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does this MCP server require an SEC API key or incur browser compute overhead?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Zero SEC API keys and zero headless browsers are required. The server runs in a 256 MB pure-HTTP Apify Standby container authenticated only with your Authorization: Bearer <APIFY_TOKEN> header."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-mark">N</span>
+        <span>Noctua Data Index</span>
+        <span class="brand-edition">2026–2027</span>
+      </a>
+      <button type="button" class="mobile-menu-btn" data-mobile-menu aria-expanded="false" aria-controls="main-nav">Menu</button>
+      <nav id="main-nav" class="main-nav" data-main-nav aria-label="Primary navigation">
+        <a href="../index.html">Overview</a>
+        <a href="../studies.html">2027 Studies</a>
+        <a href="../tools/mcp-config-generator.html">Free Tools</a>
+        <a href="../ecosystem.html" class="active">Ecosystem &amp; MCP</a>
+        <a href="../commerce.html">Commerce</a>
+        <a href="../hiring.html">ATS &amp; Workday</a>
+        <a href="../llms.txt">llms.txt</a>
+        <a class="nav-pill-cta" href="https://apify.com/kkhome" target="_blank" rel="noopener noreferrer">Apify Actors ↗</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+  <div class="breadcrumb">
+    <a href="../index.html">Overview</a>
+    <span>/</span>
+    <a href="../ecosystem.html">Ecosystem &amp; MCP</a>
+    <span>/</span>
+    <span>SEC EDGAR Funding MCP</span>
+  </div>
+  <div class="eyebrow-row">
+    <span class="badge badge-emerald">Official MCP Registry · Active (10/10)</span>
+    <span class="badge badge-cyan">Streamable HTTP · v1.1.1 · Store Listed (9/9)</span>
+    <span class="badge badge-indigo">256 MB Pure HTTP · GET /openapi.json + Apify OpenAPI 3.0.0</span>
+  </div>
+  <h1>SEC EDGAR Form D &amp; XBRL Filings MCP Server</h1>
+  <p class="hero-lead">Hosted 256 MB pure-HTTP Model Context Protocol (MCP) server for official US SEC EDGAR Form D private startup funding leads ($1M–$50M+ raises, executives, Rule 506(b)/506(c) exemptions, excludePooledFunds startup filter) and live public company 10-K/10-Q/8-K/S-1 filings with normalized XBRL financials.</p>
+  <div class="hero-actions">
+    <a class="btn btn-primary" href="https://apify.com/kkhome/sec-edgar-funding-leads" target="_blank" rel="noopener noreferrer">Open on Apify Store ↗</a>
+    <a class="btn btn-secondary" href="https://glama.ai/mcp/connectors/io.github.kkhomej33-netizen/sec-edgar-funding-mcp" target="_blank" rel="noopener noreferrer">Glama Connector ↗</a>
+    <a class="btn btn-ghost" href="https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.kkhomej33-netizen" target="_blank" rel="noopener noreferrer">Official MCP Registry API ↗</a>
+    <a class="btn btn-ghost" href="https://github.com/kkhomej33-netizen/noctua-b2b-mcp" target="_blank" rel="noopener noreferrer">GitHub (noctua-b2b-mcp) ↗</a>
+    <a class="btn btn-ghost" href="../ecosystem.html#official-mcp-registry">All 10 MCP Servers</a>
+  </div>
+</section>
+
+<section class="kpi-grid" aria-label="Remote MCP server specifications">
+  <div class="kpi-card">
+    <div class="kpi-label">Registry Identifier</div>
+    <div class="kpi-value mono" style="font-size:15px;line-height:1.35;color:var(--accent-cyan);word-break:break-word;">io.github.kkhomej33-netizen/sec-edgar-funding-mcp</div>
+    <div class="kpi-sub">Status: active · Version v1.1.1</div>
+  </div>
+  <div class="kpi-card">
+    <div class="kpi-label">Exposed MCP Tools</div>
+    <div class="kpi-value num" style="color:var(--accent-emerald);">2 Tools</div>
+    <div class="kpi-sub mono" style="font-size:11.5px;word-break:break-word;">search_sec_form_d_leads, get_sec_company_filings</div>
+  </div>
+  <div class="kpi-card">
+    <div class="kpi-label">Pay-Per-Event Pricing</div>
+    <div class="kpi-value num" style="font-size:22px;color:var(--accent-amber);">$1.50 → $1.20 / 1K filings</div>
+    <div class="kpi-sub">+$0.00005 startup · Free preview 15 full filings/run</div>
+  </div>
+  <div class="kpi-card">
+    <div class="kpi-label">Authentication</div>
+    <div class="kpi-value mono" style="font-size:16px;color:var(--accent-indigo);">Bearer Token</div>
+    <div class="kpi-sub">Authorization: Bearer &lt;APIFY_TOKEN&gt; (caller-billed)</div>
+  </div>
+</section>
+
+<section class="section" id="endpoint-and-protocol">
+  <div class="section-header">
+    <div>
+      <h2 class="section-title">1. Hosted Streamable HTTP Endpoint, Health Probe &amp; OpenAPI</h2>
+      <p class="section-desc">
+        Direct serverless Apify Standby endpoint with millisecond readiness probes, zero cold browser overhead, and standard JSON-RPC 2.0 MCP transport (2024-11-05, 2025-03-26 &amp; 2025-06-18 (Streamable HTTP JSON-RPC 2.0)).
+      </p>
+    </div>
+  </div>
+
+  <div class="card" style="margin-bottom:18px;">
+    <div class="code-header">
+      <span class="mono" style="font-size:12px;color:var(--accent-cyan);text-transform:uppercase;letter-spacing:0.06em;">Streamable HTTP MCP Endpoint URL</span>
+      <button type="button" class="btn btn-ghost" data-copy-target="mcp-endpoint-url">Copy Endpoint URL</button>
+    </div>
+    <pre id="mcp-endpoint-url" class="cite-box" style="margin:0;">https://kkhome--sec-edgar-funding-leads.apify.actor/mcp</pre>
+    <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:12px;font-size:12.5px;color:var(--text-secondary);">
+      <span><strong>Health Probe:</strong> <code>GET https://kkhome--sec-edgar-funding-leads.apify.actor/health</code></span>
+      <span><strong>OpenAPI Spec:</strong> <code>GET https://kkhome--sec-edgar-funding-leads.apify.actor/openapi.json</code></span>
+    </div>
+  </div>
+
+  <div class="card" style="margin-bottom:18px;">
+    <h3>HTTP Routes &amp; Discovery Matrix</h3>
+    <p class="card-meta">All routes run inside the same 256 MB pure-HTTP Apify Standby container</p>
+    <div class="table-scroll">
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>Route</th>
+            <th>Contract</th>
+            <th>Operational Behavior</th>
+          </tr>
+        </thead>
+        <tbody><tr><td><code>POST /mcp</code></td><td><span class='tag tag-cyan'>Streamable HTTP JSON-RPC 2.0</span></td><td>Primary MCP endpoint supporting initialize, notifications/initialized, ping, tools/list, and tools/call.</td></tr><tr><td><code>GET /mcp</code></td><td><span class='tag tag-cyan'>MCP Discovery JSON</span></td><td>Returns supported protocol versions, server metadata, and full JSON Schemas for search_sec_form_d_leads &amp; get_sec_company_filings.</td></tr><tr><td><code>GET /health</code></td><td><span class='tag tag-cyan'>Readiness &amp; Health Probe</span></td><td>Returns millisecond HTTP 200 JSON ({status: &#x27;ok&#x27;, service: &#x27;sec-edgar-funding-leads&#x27;, version: &#x27;1.1.0&#x27;, standby: true, ppeEvent: &#x27;filing-extracted&#x27;}) also on GET /.</td></tr><tr><td><code>GET /openapi.json</code></td><td><span class='tag tag-cyan'>OpenAPI 3.0.0 Contract</span></td><td>Serves the exact .actor/openapi.json OpenAPI 3.0.0 specification published on Apify Store for REST, n8n, and agent tool importers.</td></tr><tr><td><code>GET /form-d &amp; GET /filings</code></td><td><span class='tag tag-cyan'>Direct Standby REST API</span></td><td>Real-time Form D search (GET /form-d?daysBack=14&amp;minOfferingAmount=1000000&amp;excludePooledFunds=true&amp;maxResults=10) and XBRL filings (GET /filings?companies=NVDA,AAPL&amp;filingTypes=10-K,10-Q&amp;maxResults=10).</td></tr></tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="grid-2">
+    <div class="card">
+      <div class="code-header">
+        <h3 style="margin:0;">Verify Standby Health (GET /health)</h3>
+        <button type="button" class="btn btn-ghost" data-copy-target="curl-health-cmd">Copy curl</button>
+      </div>
+      <p class="card-meta">Confirms HTTP 200 readiness probe before connecting an AI client</p>
+      <pre id="curl-health-cmd" class="cite-box" style="margin:0;">curl -s https://kkhome--sec-edgar-funding-leads.apify.actor/health \
+  -H &quot;Authorization: Bearer $APIFY_TOKEN&quot;</pre>
+    </div>
+    <div class="card">
+      <div class="code-header">
+        <h3 style="margin:0;">Inspect Live MCP Tools (POST /mcp)</h3>
+        <button type="button" class="btn btn-ghost" data-copy-target="curl-mcp-list">Copy curl</button>
+      </div>
+      <p class="card-meta">Standard JSON-RPC 2.0 tools/list handshake over Streamable HTTP</p>
+      <pre id="curl-mcp-list" class="cite-box" style="margin:0;">curl -s -X POST https://kkhome--sec-edgar-funding-leads.apify.actor/mcp \
+  -H &quot;Authorization: Bearer $APIFY_TOKEN&quot; \
+  -H &quot;Content-Type: application/json&quot; \
+  -d &#x27;{&quot;jsonrpc&quot;:&quot;2.0&quot;,&quot;id&quot;:1,&quot;method&quot;:&quot;tools/list&quot;,&quot;params&quot;:{}}&#x27;</pre>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="client-setup">
+  <div class="section-header">
+    <div>
+      <h2 class="section-title">2. Quick-Connect Setup: Claude Code, Cursor &amp; VS Code</h2>
+      <p class="section-desc">
+        Copy-paste configurations using your personal Apify API token. Zero local Python/Node installation required.
+      </p>
+    </div>
+  </div>
+
+  <div class="callout-box callout-emerald">
+    <strong>Authentication &amp; Caller-Paid Metering:</strong> Send <code>Authorization: Bearer &lt;APIFY_TOKEN&gt;</code> on every request.
+    Create or copy your token in <a href="https://console.apify.com/settings/integrations" target="_blank" rel="noopener noreferrer">Apify Console &rarr; Settings &rarr; API &amp; Integrations ↗</a>.
+    All tool invocations are billed directly to the caller's own Apify account strictly per delivered result (Pay-Per-Event) — zero middleman keys or recurring vendor subscriptions.
+  </div>
+
+  <div class="grid-2">
+    <div class="card">
+      <div class="code-header">
+        <h3 style="margin:0;">Claude Code CLI</h3>
+        <button type="button" class="btn btn-ghost" data-copy-target="claude-code-cmd">Copy Command</button>
+      </div>
+      <p class="card-meta">Registers the hosted Streamable HTTP server natively via <code>claude mcp add --transport http</code></p>
+      <pre id="claude-code-cmd" class="cite-box" style="margin:0;">claude mcp add --transport http sec-edgar-funding \
+  https://kkhome--sec-edgar-funding-leads.apify.actor/mcp \
+  --header &quot;Authorization: Bearer &lt;APIFY_TOKEN&gt;&quot;</pre>
+    </div>
+    <div class="card">
+      <div class="code-header">
+        <h3 style="margin:0;">Cursor / VS Code (<code>mcp.json</code>)</h3>
+        <button type="button" class="btn btn-ghost" data-copy-target="cursor-vscode-json">Copy mcp.json</button>
+      </div>
+      <p class="card-meta">Paste into <code>.cursor/mcp.json</code> or <code>.vscode/mcp.json</code> with <code>APIFY_TOKEN</code> in your environment</p>
+      <pre id="cursor-vscode-json" class="cite-box" style="margin:0;">{
+  &quot;mcpServers&quot;: {
+    &quot;sec-edgar-funding&quot;: {
+      &quot;type&quot;: &quot;http&quot;,
+      &quot;url&quot;: &quot;https://kkhome--sec-edgar-funding-leads.apify.actor/mcp&quot;,
+      &quot;headers&quot;: {
+        &quot;Authorization&quot;: &quot;Bearer ${env:APIFY_TOKEN}&quot;
+      }
+    }
+  }
+}</pre>
+    </div>
+  </div>
+
+  <div class="card" style="margin-top:18px;">
+    <h3>Official Registry &amp; Directory Verification Links</h3>
+    <p class="card-meta">Machine-verifiable listings across Official Model Context Protocol Registry, Glama, Apify Store, and GitHub</p>
+    <div style="display:flex;flex-wrap:wrap;gap:10px;">
+      <a class="btn btn-secondary" style="padding:8px 13px;font-size:12.5px;" href="https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.kkhomej33-netizen" target="_blank" rel="noopener noreferrer">Official MCP Registry API (v0.1) ↗</a>
+      <a class="btn btn-secondary" style="padding:8px 13px;font-size:12.5px;" href="https://glama.ai/mcp/connectors/io.github.kkhomej33-netizen/sec-edgar-funding-mcp" target="_blank" rel="noopener noreferrer">Glama Remote Connector ↗</a>
+      <a class="btn btn-secondary" style="padding:8px 13px;font-size:12.5px;" href="https://apify.com/kkhome/sec-edgar-funding-leads" target="_blank" rel="noopener noreferrer">Apify Store Page (kkhome/sec-edgar-funding-leads) ↗</a>
+      <a class="btn btn-ghost" href="https://apify.com/kkhome/sec-edgar-funding-leads/examples/newly-funded-us-startups-form-d-1m-50m" target="_blank" rel="noopener noreferrer">Run SEC Form D Funded Startups Template ↗</a>
+      <a class="btn btn-ghost" href="https://github.com/kkhomej33-netizen/noctua-b2b-mcp" target="_blank" rel="noopener noreferrer">GitHub Repository ↗</a>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="tools-and-schema">
+  <div class="section-header">
+    <div>
+      <h2 class="section-title">3. Exposed MCP Tools, Parameters &amp; Return Fields</h2>
+      <p class="section-desc">
+        Exact tool names, JSON Schema inputs, defaults, and structured return fields exposed by <code>io.github.kkhomej33-netizen/sec-edgar-funding-mcp</code>.
+      </p>
+    </div>
+  </div>
+  <article class="card tool-card" id="tool-search_sec_form_d_leads" style="margin-bottom:18px;">
+  <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px;">
+    <div style="display:flex;flex-wrap:wrap;align-items:center;gap:8px;">
+      <span class="badge badge-cyan">Tool 1 / 2</span>
+      <h3 style="margin:0;font-family:var(--font-mono);font-size:17px;">search_sec_form_d_leads</h3>
+    </div>
+    <span class="tag tag-emerald">PPE: filing-extracted ($1.50 -&gt; $1.20 / 1K)</span>
+  </div>
+  <p style="margin:0;font-size:13.5px;color:var(--text-secondary);">Discover newly funded US startups and private placements directly from live SEC EDGAR Form D XML filings with offering amounts, amount sold, executives &amp; directors, Rule 506(b)/506(c) exemptions, industry group, US state, excludePooledFunds operating-startup filter, and optional polite pure-HTTP website/email enrichment.</p>
+  
+            <div class="table-scroll" style="margin-top:14px;">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Parameter</th>
+                    <th>Type</th>
+                    <th>Default</th>
+                    <th>Description</th>
+                  </tr>
+                </thead>
+                <tbody><tr><td><code>searchQuery</code></td><td><span class='mono' style='font-size:12px;color:var(--accent-indigo);'>string</span></td><td><code>—</code></td><td>Optional full-text query sent to SEC EDGAR EFTS (e.g. &#x27;AI&#x27;, &#x27;Software&#x27;, &#x27;Biotech&#x27;, &#x27;Robotics&#x27;).</td></tr><tr><td><code>daysBack</code></td><td><span class='mono' style='font-size:12px;color:var(--accent-indigo);'>integer</span></td><td><code>14</code></td><td>Number of UTC days to look back from today (1–365; Standby default: 14).</td></tr><tr><td><code>includeAmendments</code></td><td><span class='mono' style='font-size:12px;color:var(--accent-indigo);'>boolean</span></td><td><code>false</code></td><td>When true, include Form D/A amendments alongside initial Form D filings.</td></tr><tr><td><code>minOfferingAmount / maxOfferingAmount</code></td><td><span class='mono' style='font-size:12px;color:var(--accent-indigo);'>integer</span></td><td><code>0 / 0</code></td><td>USD offering bounds (e.g. 1000000 to 50000000; falls back to totalAmountSold when Indefinite; 0 = no bound).</td></tr><tr><td><code>industryGroups</code></td><td><span class='mono' style='font-size:12px;color:var(--accent-indigo);'>string[]</span></td><td><code>[]</code></td><td>Case-insensitive SEC Form D industry filters (e.g. [&#x27;Technology&#x27;, &#x27;Biotechnology&#x27;, &#x27;Health Care&#x27;]).</td></tr><tr><td><code>excludePooledFunds</code></td><td><span class='mono' style='font-size:12px;color:var(--accent-indigo);'>boolean</span></td><td><code>false</code></td><td>Exclude hedge funds, VC funds, SPVs, and Section 3(c) vehicles so only operating startups remain.</td></tr><tr><td><code>states</code></td><td><span class='mono' style='font-size:12px;color:var(--accent-indigo);'>string[]</span></td><td><code>[]</code></td><td>Two-letter US state codes (e.g. [&#x27;CA&#x27;, &#x27;NY&#x27;, &#x27;TX&#x27;, &#x27;MA&#x27;, &#x27;WA&#x27;]).</td></tr><tr><td><code>exemptions</code></td><td><span class='mono' style='font-size:12px;color:var(--accent-indigo);'>string[]</span></td><td><code>[]</code></td><td>Regulation D exemptions filter (e.g. [&#x27;506(b)&#x27;, &#x27;506(c)&#x27;, &#x27;504&#x27;]).</td></tr><tr><td><code>enrichCompanyWebsite</code></td><td><span class='mono' style='font-size:12px;color:var(--accent-indigo);'>boolean</span></td><td><code>false</code></td><td>Politely probe candidate public corporate homepages over pure HTTP for public emails, tech signals, and social links.</td></tr><tr><td><code>skipPreviousFilings / dedupListName</code></td><td><span class='mono' style='font-size:12px;color:var(--accent-indigo);'>bool / str</span></td><td><code>false / &#x27;default&#x27;</code></td><td>Persist delivered SEC accession numbers in Named KVS so recurring schedules never bill the same filing twice.</td></tr><tr><td><code>maxResults</code></td><td><span class='mono' style='font-size:12px;color:var(--accent-indigo);'>integer</span></td><td><code>15</code></td><td>Maximum Form D filings delivered and billed (1–10,000; Standby MCP default: 15).</td></tr></tbody>
+              </table>
+            </div>
+            
+  <div style="margin-top:14px;">
+    <div style="font-size:11.5px;font-family:var(--font-mono);color:var(--text-muted);text-transform:uppercase;letter-spacing:0.06em;margin-bottom:6px;">
+      Structured JSON Return Fields
+    </div>
+    <div style="display:flex;flex-wrap:wrap;gap:4px;"><span class="tag tag-cyan">count</span><span class="tag tag-cyan">summary</span><span class="tag tag-cyan">items[].filingUid</span><span class="tag tag-cyan">items[].accessionNumber</span><span class="tag tag-cyan">items[].cik</span><span class="tag tag-cyan">items[].companyName</span><span class="tag tag-cyan">items[].industryGroup</span><span class="tag tag-cyan">items[].isPooledInvestmentFund</span><span class="tag tag-cyan">items[].totalOfferingAmount</span><span class="tag tag-cyan">items[].totalAmountSold</span><span class="tag tag-cyan">items[].totalRemaining</span><span class="tag tag-cyan">items[].filingDate</span><span class="tag tag-cyan">items[].city</span><span class="tag tag-cyan">items[].state</span><span class="tag tag-cyan">items[].exemptions</span><span class="tag tag-cyan">items[].executiveNames</span><span class="tag tag-cyan">items[].relatedPersons</span><span class="tag tag-cyan">items[].companyWebsite</span><span class="tag tag-cyan">items[].contactEmails</span><span class="tag tag-cyan">items[].techSignals</span><span class="tag tag-cyan">items[].filingUrl</span></div>
+  </div>
+</article>
+<article class="card tool-card" id="tool-get_sec_company_filings" style="margin-bottom:18px;">
+  <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px;">
+    <div style="display:flex;flex-wrap:wrap;align-items:center;gap:8px;">
+      <span class="badge badge-cyan">Tool 2 / 2</span>
+      <h3 style="margin:0;font-family:var(--font-mono);font-size:17px;">get_sec_company_filings</h3>
+    </div>
+    <span class="tag tag-emerald">PPE: filing-extracted ($1.50 -&gt; $1.20 / 1K)</span>
+  </div>
+  <p style="margin:0;font-size:13.5px;color:var(--text-secondary);">Fetch live public company SEC filings (10-K, 10-Q, 8-K, S-1, 20-F, DEF 14A) plus normalized SEC XBRL companyfacts financial summaries (Revenue, Net Income, Cash &amp; Equivalents, Operating Income, Total Assets) for any stock ticker, 10-digit/bare CIK, or company name.</p>
+  
+            <div class="table-scroll" style="margin-top:14px;">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Parameter</th>
+                    <th>Type</th>
+                    <th>Default</th>
+                    <th>Description</th>
+                  </tr>
+                </thead>
+                <tbody><tr><td><code>company</code></td><td><span class='mono' style='font-size:12px;color:var(--accent-indigo);'>string</span></td><td><code>—</code></td><td>Single stock ticker, CIK, or company name shortcut (e.g. &#x27;NVDA&#x27; or &#x27;0001045810&#x27;).</td></tr><tr><td><code>companies</code></td><td><span class='mono' style='font-size:12px;color:var(--accent-indigo);'>string[]</span></td><td><code>[&#x27;NVDA&#x27;,&#x27;AAPL&#x27;]</code></td><td>List of tickers (&#x27;NVDA&#x27;, &#x27;AAPL&#x27;, &#x27;MSFT&#x27;), CIK numbers, or company names.</td></tr><tr><td><code>filingTypes</code></td><td><span class='mono' style='font-size:12px;color:var(--accent-indigo);'>string[]</span></td><td><code>[&#x27;10-K&#x27;,&#x27;10-Q&#x27;,&#x27;8-K&#x27;,&#x27;S-1&#x27;]</code></td><td>SEC form codes to return (also supports &#x27;20-F&#x27;, &#x27;DEF 14A&#x27;, &#x27;4&#x27;).</td></tr><tr><td><code>daysBack</code></td><td><span class='mono' style='font-size:12px;color:var(--accent-indigo);'>integer</span></td><td><code>0</code></td><td>Optional lookback window in UTC days (0 = all recent filings, max 3,650).</td></tr><tr><td><code>includeFinancialSummary</code></td><td><span class='mono' style='font-size:12px;color:var(--accent-indigo);'>boolean</span></td><td><code>true</code></td><td>Attach normalized US-GAAP / IFRS XBRL metrics (latestAnnual, latestQuarterly, filingSpecific) to every record.</td></tr><tr><td><code>maxFilingsPerCompany</code></td><td><span class='mono' style='font-size:12px;color:var(--accent-indigo);'>integer</span></td><td><code>10</code></td><td>Maximum matching filings returned per company (1–200).</td></tr><tr><td><code>skipPreviousFilings / dedupListName</code></td><td><span class='mono' style='font-size:12px;color:var(--accent-indigo);'>bool / str</span></td><td><code>false / &#x27;default&#x27;</code></td><td>Skip SEC accession numbers already delivered under this dedupListName bucket.</td></tr><tr><td><code>maxResults</code></td><td><span class='mono' style='font-size:12px;color:var(--accent-indigo);'>integer</span></td><td><code>15</code></td><td>Total filings delivered and billed (1–10,000; Standby MCP default: 15).</td></tr></tbody>
+              </table>
+            </div>
+            
+  <div style="margin-top:14px;">
+    <div style="font-size:11.5px;font-family:var(--font-mono);color:var(--text-muted);text-transform:uppercase;letter-spacing:0.06em;margin-bottom:6px;">
+      Structured JSON Return Fields
+    </div>
+    <div style="display:flex;flex-wrap:wrap;gap:4px;"><span class="tag tag-cyan">count</span><span class="tag tag-cyan">summary</span><span class="tag tag-cyan">items[].accessionNumber</span><span class="tag tag-cyan">items[].cik</span><span class="tag tag-cyan">items[].companyName</span><span class="tag tag-cyan">items[].ticker</span><span class="tag tag-cyan">items[].formType</span><span class="tag tag-cyan">items[].filingDate</span><span class="tag tag-cyan">items[].reportDate</span><span class="tag tag-cyan">items[].isXBRL</span><span class="tag tag-cyan">items[].revenue</span><span class="tag tag-cyan">items[].netIncome</span><span class="tag tag-cyan">items[].cashAndEquivalents</span><span class="tag tag-cyan">items[].operatingIncome</span><span class="tag tag-cyan">items[].totalAssets</span><span class="tag tag-cyan">items[].financialSummary</span><span class="tag tag-cyan">items[].documentUrl</span></div>
+  </div>
+</article>
+</section>
+
+<section class="section" id="pricing-and-compliance">
+  <div class="section-header">
+    <div>
+      <h2 class="section-title">4. Transparent Pay-Per-Event (PPE) Pricing &amp; Compliance Boundary</h2>
+      <p class="section-desc">Billed strictly per delivered output record on Apify with zero headless browser CU bloat.</p>
+    </div>
+  </div>
+
+  <div class="card" style="margin-bottom:18px;">
+    <h3>Apify Pay-Per-Event Rate Card</h3>
+    <p class="card-meta">Free Apify accounts receive up to 15 full-quality, unmasked SEC filings per run (complete offering amounts, executives, normalized XBRL financial metrics, and optional website enrichment with zero errors). Paid Apify tiers unlock up to 10,000 filings/run and persistent cross-run accession deduplication.</p>
+    <div class="table-scroll">
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>PPE Event / Tool</th>
+            <th class="cell-num">Free Tier</th>
+            <th class="cell-num">Gold+ Tier</th>
+            <th>Trigger Condition</th>
+          </tr>
+        </thead>
+        <tbody><tr><td><code>apify-actor-start</code></td><td class='cell-num'><strong>$0.00005 / start</strong></td><td class='cell-num' style='color:var(--accent-emerald);'><strong>$0.00005 / start</strong></td><td>Minimal 256 MB pure-HTTP container startup event.</td></tr><tr><td><code>filing-extracted</code></td><td class='cell-num'><strong>$0.0015 / filing ($1.50/1K)</strong></td><td class='cell-num' style='color:var(--accent-emerald);'><strong>$0.0012 / filing ($1.20/1K)</strong></td><td>All-inclusive PPE event (Bronze $1.40/1K, Silver $1.30/1K, Gold+ $1.20/1K) covering Form D XML, XBRL companyfacts, and optional polite website enrichment.</td></tr></tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="callout-box callout-amber">
+    <strong>Compliance &amp; Scope Disclosure:</strong> Queries exclusively public US federal SEC EDGAR regulatory disclosures (EFTS, Submissions, Archives XML, and XBRL companyfacts) using a compliant contact User-Agent and global smooth rate limit of &lt;= 6 req/s (well below SEC&#x27;s 10 req/s Fair Access ceiling). Optional website enrichment reads only public homepages over polite HTTP without login or bypassing any anti-bot gates. Independent research tool, not affiliated with the SEC.
+  </div>
+</section>
+
+<section class="section" id="public-tasks">
+  <div class="section-header">
+    <div>
+      <h2 class="section-title">5. One-Click Apify Public Tasks (<code>/examples/</code>) &amp; Sibling MCP Servers</h2>
+      <p class="section-desc">Run pre-configured batch templates directly in Apify Console or jump to NOCTUA's other 8 hosted Standby MCP servers.</p>
+    </div>
+  </div>
+
+  <div class="card" style="margin-bottom:18px;">
+    <h3>Pre-Configured Public Tasks (2 Featured · 4 Live on Apify)</h3>
+    <p class="card-meta">Share the exact same normalized JSON output schema as the Standby <code>/mcp</code> endpoint</p>
+    <div class="task-list" style="border-top:none;padding-top:0;">
+      <a class="task-link" href="https://apify.com/kkhome/sec-edgar-funding-leads/examples/newly-funded-us-startups-form-d-1m-50m" target="_blank" rel="noopener noreferrer">
+  <div>
+    <div style="color:var(--text-primary);font-weight:600;">Newly Funded US Startups ($1M-$50M SEC Form D + Emails)</div>
+    <div class="mono" style="font-size:11.5px;color:var(--text-muted);">/examples/newly-funded-us-startups-form-d-1m-50m</div>
+  </div>
+  <span class="mono" style="color:var(--accent-cyan);flex-shrink:0;">Run Template ↗</span>
+</a><a class="task-link" href="https://apify.com/kkhome/sec-edgar-funding-leads/examples/sp500-sec-10k-10q-xbrl-financials" target="_blank" rel="noopener noreferrer">
+  <div>
+    <div style="color:var(--text-primary);font-weight:600;">NVIDIA, Apple &amp; Microsoft 10-K/10-Q Filings &amp; XBRL Metrics</div>
+    <div class="mono" style="font-size:11.5px;color:var(--text-muted);">/examples/sp500-sec-10k-10q-xbrl-financials</div>
+  </div>
+  <span class="mono" style="color:var(--accent-cyan);flex-shrink:0;">Run Template ↗</span>
+</a>
+    </div>
+  </div>
+
+  <aside class="cta-band" aria-label="Export live data on Apify">
+  <div class="cta-copy">
+    <div class="cta-kicker">Hosted Standby MCP · io.github.kkhomej33-netizen/sec-edgar-funding-mcp · $1.50 → $1.20 / 1K filings (Pay-Per-Event)</div>
+    <h3>Extract newly funded US startups from live SEC Form D XML &amp; XBRL 10-K/10-Q filings</h3>
+    <p>Dual-mode official SEC EDGAR engine covering live Form D offerings ($1M–$50M+), operating-startup filters, executive rosters, website/email enrichment, plus 10-K/10-Q/8-K/S-1 XBRL revenue and cash metrics with zero API keys.</p>
+  </div>
+  <div class="cta-actions">
+    <a class="btn btn-primary" href="https://apify.com/kkhome/sec-edgar-funding-leads/examples/newly-funded-us-startups-form-d-1m-50m" target="_blank" rel="noopener noreferrer">Run SEC Form D Funded Startups Template →</a>
+    <a class="btn btn-secondary" href="https://apify.com/kkhome/sec-edgar-funding-leads" target="_blank" rel="noopener noreferrer">Open Actor &amp; API</a>
+  </div>
+</aside>
+
+  <div class="card" style="margin-top:20px;">
+    <h3>Explore All 9 Dedicated NOCTUA Remote Standby MCP Servers (9/9 Store Listed)</h3>
+    <p class="card-meta">Every public flagship ships native Streamable HTTP <code>/mcp</code>, OpenAPI 3.0.0, Official MCP Registry registration (10/10 active), and Glama connector links</p>
+    <div style="display:flex;flex-wrap:wrap;gap:8px;">
+      <a class="btn btn-ghost" href="./google-ads-transparency.html">Google Ads Transparency MCP</a><a class="btn btn-ghost" href="./app-store-reviews.html">App Store Reviews MCP</a><a class="btn btn-ghost" href="./youtube-channel-comments.html">YouTube Channel &amp; Comments MCP</a><a class="btn btn-ghost" href="./store-tech-leads.html">Store Tech Leads MCP</a><a class="btn btn-ghost" href="./marketplace-app-reviews.html">Marketplace App Reviews MCP</a><a class="btn btn-ghost" href="./unified-ats-jobs.html">Unified ATS Jobs MCP</a><a class="btn btn-ghost" href="./workday-jobs.html">Workday Jobs MCP</a><a class="btn btn-ghost" href="./yc-startup-leads.html">YC Startup Leads MCP</a>
+      <a class="btn btn-secondary" style="padding:7px 12px;font-size:12.5px;" href="../ecosystem.html#official-mcp-registry">Full 10/10 MCP Registry Matrix →</a>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="section-header">
+    <div>
+      <h2 class="section-title">Operational FAQ &amp; Troubleshooting</h2>
+      <p class="section-desc">Direct empirical answers backed by raw snapshot aggregations — structured for researchers, analysts, and AI search engines.</p>
+    </div>
+  </div>
+  <div class="faq-list"><article class="faq-item"><h4>How do I filter out hedge funds and SPVs to keep only funded operating startups?</h4><p>Set excludePooledFunds=true in search_sec_form_d_leads. The parser checks SEC industryGroupType, investmentFundType, isPooledInvestmentFundType, and Section 3(c) exemptions before delivering or charging any record.</p></article><article class="faq-item"><h4>How does get_sec_company_filings separate single-quarter XBRL revenue from YTD totals?</h4><p>The XBRL companyfacts normalizer resolves US-GAAP and IFRS taxonomy transitions by period end date and reporting duration span (320–400 days for annual vs. 70–115 days for single quarter), returning clean latestAnnual, latestQuarterly, and filingSpecific figures.</p></article><article class="faq-item"><h4>Does this MCP server require an SEC API key or incur browser compute overhead?</h4><p>Zero SEC API keys and zero headless browsers are required. The server runs in a 256 MB pure-HTTP Apify Standby container authenticated only with your Authorization: Bearer &lt;APIFY_TOKEN&gt; header.</p></article></div>
+</section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-tools-strip" aria-label="Free Client-Side B2B Tools">
+        <span class="footer-tools-label">Free B2B Tools (Zero Backend):</span>
+        <a href="../tools/mcp-config-generator.html">MCP One-Click Config Generator</a>
+        <a href="../tools/ad-leak-roi-calculator.html">Ad-Spend Leakage ROI Calculator</a>
+        <a href="../tools/dmarc-spf-generator.html">DMARC / SPF / BIMI Generator</a>
+        <a href="../tools/pci-643-csp-builder.html">PCI 6.4.3 Checkout CSP &amp; SRI Builder</a>
+      </div>
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h4>Open Data &amp; Ecosystem Index Maintained Independently</h4>
+          <p style="margin:0 0 10px;">Published by NOCTUA, an independent AI-assisted B2B data engineering project. All benchmarks and empirical studies are computed directly from raw verified snapshots with zero sponsored ranking placements and zero third-party merchant domain leakage in empirical risk audits.</p>
+          <p style="margin:0;font-size:12px;color:var(--text-muted);">Transparency notice: Links to Apify run NOCTUA&#x27;s own Pay-Per-Event Actors. When optional affiliate links are enabled in affiliates.json, qualifying sign-ups may earn a referral commission at zero extra cost to readers.</p>
+        </div>
+        <div class="footer-col">
+          <h4>2027 Empirical Studies</h4>
+          <ul>
+            <li><a href="../studies.html">All 7 Studies (4,050 + Census)</a></li>
+            <li><a href="../studies/ad-spend-leakage-3000-stores.html">3,000-Store Ad Leakage</a></li>
+            <li><a href="../studies/gmc-misrepresentation-audit.html">GMC 93.66% Risk Audit</a></li>
+            <li><a href="../studies/bec-lookalike-mx-dmarc-audit.html">BEC 49.59% Lookalike MX</a></li>
+            <li><a href="../studies/pci-dss-checkout-csp-sri-audit.html">PCI 100% Checkout CSP</a></li>
+            <li><a href="../studies/dach-abmahnung-compliance-audit.html">DACH 96.21% &sect; 356a BGB</a></li>
+            <li><a href="../studies/youtube-sponsor-link-rot-audit.html">YouTube 37.10% Link Rot</a></li>
+            <li><a href="../studies/fda-dwpe-tariff-2027-census.html">2027 FDA &amp; Tariff Census</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Market Indexes</h4>
+          <ul>
+            <li><a href="../index.html">Executive Overview</a></li>
+            <li><a href="../commerce.html">E-Commerce Stack (68,113)</a></li>
+            <li><a href="../hiring.html">7-ATS &amp; Workday (4,064)</a></li>
+            <li><a href="../data/summary.json">Summary JSON</a></li>
+            <li><a href="../data/empirical-studies.json">Studies JSON</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Head-to-Head</h4>
+          <ul>
+            <li><a href="../compare/klaviyo-vs-omnisend.html">Klaviyo vs Omnisend</a></li>
+            <li><a href="../compare/workday-vs-ashby.html">Workday vs Ashby</a></li>
+            <li><a href="../compare/shopify-vs-woocommerce.html">Shopify vs WooCommerce</a></li>
+            <li><a href="../compare/klaviyo-vs-mailchimp.html">Klaviyo vs Mailchimp</a></li>
+            <li><a href="../compare/judgeme-vs-yotpo.html">Judge.me vs Yotpo</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Ecosystem &amp; Agents</h4>
+          <ul>
+            <li><a href="../ecosystem.html">9/9 Store-Listed Actors &amp; 11 MIT Repos</a></li>
+            <li><a href="../ecosystem.html#official-mcp-registry">10/10 Official MCP Registry &amp; 9 Docs</a></li>
+            <li><a href="../llms.txt">llms.txt (Agent Index)</a></li>
+            <li><a href="../llms-full.txt">llms-full.txt (Full Markdown)</a></li>
+            <li><a href="https://github.com/kkhomej33-netizen/noctua-b2b-mcp" target="_blank" rel="noopener noreferrer">noctua-b2b-mcp v2.3 ↗</a></li>
+            <li><a href="https://kkhomej33-netizen.github.io/noctua-agentic-mesh/" target="_blank" rel="noopener noreferrer">Cognizant OpenGTM Mesh ↗</a></li>
+            <li><a href="https://apify.com/kkhome" target="_blank" rel="noopener noreferrer">Apify Store Profile ↗</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>Studies verified 2027-01-01 · Market snapshot 2026-11-16 · License: CC BY 4.0 (Data Insights &amp; Aggregated Tables)</span>
+        <span>Publisher: NOCTUA (Independent AI-Assisted Data Project)</span>
+      </div>
+    </div>
+  </footer>
+  <script src="../assets/app.js" defer></script>
+</body>
+</html>

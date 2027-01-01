@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2027-01-01T10:09:37Z",
+  "generated_at_utc": "2027-01-01T10:48:41Z",
   "site": {
     "name": "Noctua Open Data & Agentic Ecosystem Index",
     "short_name": "Noctua Data Index",
@@ -25,7 +25,8 @@
   },
   "official_mcp_registry": {
     "search_url": "https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.kkhomej33-netizen",
-    "status": "8/8 active",
+    "status": "10/10 active",
+    "store_listed_status": "9/9 Store Listed",
     "servers": [
       {
         "registry_name": "io.github.kkhomej33-netizen/google-ads-transparency-mcp",
@@ -149,6 +150,40 @@
         "summary": "Query 554,734+ enterprise roles across 1,514 Fortune 500 Workday CXS portals with Pay Transparency salaries & 95+ tech signals."
       },
       {
+        "registry_name": "io.github.kkhomej33-netizen/sec-edgar-funding-mcp",
+        "registry_slug": "sec-edgar-funding-mcp",
+        "title": "SEC EDGAR Form D & XBRL Filings MCP",
+        "version": "1.1.1",
+        "transport": "streamable-http",
+        "endpoint_url": "https://kkhome--sec-edgar-funding-leads.apify.actor/mcp",
+        "glama_connector_url": "https://glama.ai/mcp/connectors/io.github.kkhomej33-netizen/sec-edgar-funding-mcp",
+        "mcp_docs_path": "mcp/sec-edgar-funding.html",
+        "store_url": "https://apify.com/kkhome/sec-edgar-funding-leads",
+        "repo_url": "https://github.com/kkhomej33-netizen/noctua-b2b-mcp",
+        "tools": [
+          "search_sec_form_d_leads",
+          "get_sec_company_filings"
+        ],
+        "summary": "Query live US SEC EDGAR Form D funded startups ($1M–$50M+) and public 10-K/10-Q/8-K/S-1 XBRL financial metrics via 256 MB Apify Standby."
+      },
+      {
+        "registry_name": "io.github.kkhomej33-netizen/yc-startup-leads-mcp",
+        "registry_slug": "yc-startup-leads-mcp",
+        "title": "Y Combinator Startup & Founder Leads MCP",
+        "version": "1.1.1",
+        "transport": "streamable-http",
+        "endpoint_url": "https://kkhome--yc-startup-founder-leads.apify.actor/mcp",
+        "glama_connector_url": "https://glama.ai/mcp/connectors/io.github.kkhomej33-netizen/yc-startup-leads-mcp",
+        "mcp_docs_path": "mcp/yc-startup-leads.html",
+        "store_url": "https://apify.com/kkhome/yc-startup-founder-leads",
+        "repo_url": "https://github.com/kkhomej33-netizen/noctua-b2b-mcp",
+        "tools": [
+          "search_yc_startups",
+          "get_yc_batch_stats"
+        ],
+        "summary": "Search 6,400+ daily-updated Y Combinator startups with public emails, ATS hiring boards, tech signals & per-batch stats via 256 MB Apify Standby."
+      },
+      {
         "registry_name": "io.github.kkhomej33-netizen/noctua-b2b-intelligence-mcp",
         "registry_slug": "noctua-b2b-intelligence-mcp",
         "title": "Noctua B2B Data & GTM MCP (Unified Suite)",
@@ -171,7 +206,7 @@
       }
     ]
   },
-  "official_mcp_registry_count": 8,
+  "official_mcp_registry_count": 10,
   "mcp_docs_pages": [
     "mcp/google-ads-transparency.html",
     "mcp/app-store-reviews.html",
@@ -179,7 +214,9 @@
     "mcp/store-tech-leads.html",
     "mcp/marketplace-app-reviews.html",
     "mcp/unified-ats-jobs.html",
-    "mcp/workday-jobs.html"
+    "mcp/workday-jobs.html",
+    "mcp/sec-edgar-funding.html",
+    "mcp/yc-startup-leads.html"
   ],
   "interactive_tools_count": 4,
   "interactive_tools": [
@@ -237,6 +274,8 @@
     }
   ],
   "public_actors_count": 9,
+  "store_listed_actors_count": 9,
+  "standby_mcp_actors_count": 9,
   "open_source_repos_count": 11,
   "actors": [
     {
@@ -581,12 +620,21 @@
       "actor_id": "lKrphJ16wvhlRTBLt",
       "name": "SEC EDGAR Form D Funding Leads & Company Filings",
       "group": "cognizant_pinned",
-      "badge": "Cognizant Pinned · SEC XML",
+      "badge": "Cognizant Pinned · v1.1 · Standby MCP",
+      "version": "1.1.1",
       "icon": "assets/icons/sec-edgar.jpg",
       "memory_mb": 256,
-      "standby_mcp": false,
-      "mcp_tool": "search_sec_edgar_funding",
-      "pricing_label": "$1.50 / 1K filings (Pay-Per-Event)",
+      "standby_mcp": true,
+      "standby_url": "https://kkhome--sec-edgar-funding-leads.apify.actor",
+      "mcp_docs_path": "mcp/sec-edgar-funding.html",
+      "registry_name": "io.github.kkhomej33-netizen/sec-edgar-funding-mcp",
+      "glama_connector_url": "https://glama.ai/mcp/connectors/io.github.kkhomej33-netizen/sec-edgar-funding-mcp",
+      "mcp_tool": "search_sec_form_d_leads",
+      "mcp_tools": [
+        "search_sec_form_d_leads",
+        "get_sec_company_filings"
+      ],
+      "pricing_label": "$1.50 → $1.20 / 1K filings (Pay-Per-Event)",
       "store_url": "https://apify.com/kkhome/sec-edgar-funding-leads",
       "task_url": "https://apify.com/kkhome/sec-edgar-funding-leads/examples/newly-funded-us-startups-form-d-1m-50m",
       "task_label": "Run SEC Form D Funded Startups Template",
@@ -613,12 +661,21 @@
       "actor_id": "SytYUeJXJwC7fSUgv",
       "name": "Y Combinator Startup Leads, Emails & ATS Signals",
       "group": "cognizant_pinned",
-      "badge": "Cognizant Pinned · 6,400+ YC",
+      "badge": "Cognizant Pinned · v1.1 · Standby MCP",
+      "version": "1.1.1",
       "icon": "assets/icons/yc-leads.jpg",
       "memory_mb": 256,
-      "standby_mcp": false,
+      "standby_mcp": true,
+      "standby_url": "https://kkhome--yc-startup-founder-leads.apify.actor",
+      "mcp_docs_path": "mcp/yc-startup-leads.html",
+      "registry_name": "io.github.kkhomej33-netizen/yc-startup-leads-mcp",
+      "glama_connector_url": "https://glama.ai/mcp/connectors/io.github.kkhomej33-netizen/yc-startup-leads-mcp",
       "mcp_tool": "search_yc_startups",
-      "pricing_label": "$2.00 / 1K companies (Pay-Per-Event)",
+      "mcp_tools": [
+        "search_yc_startups",
+        "get_yc_batch_stats"
+      ],
+      "pricing_label": "$2.00 → $1.50 / 1K companies (Pay-Per-Event)",
       "store_url": "https://apify.com/kkhome/yc-startup-founder-leads",
       "task_url": "https://apify.com/kkhome/yc-startup-founder-leads/examples/yc-latest-batches-hiring-startups-emails",
       "task_label": "Run Latest YC Hiring Startups Template",
