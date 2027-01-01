@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>DMARC / SPF / BIMI Policy Generator &amp; Syntax Checker (RFC 7208 Guard) — Noctua</title>
+  <meta name="description" content="Free browser-local DMARC, SPF, and BIMI DNS TXT record generator with real-time RFC 7208 10-lookup counter and syntax validator. Anchored to NOCTUA&#x27;s N=250 BEC study (49.59% active lookalike MX)." />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
+  <link rel="canonical" href="https://kkhomej33-netizen.github.io/noctua-open-index/tools/dmarc-spf-generator.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Noctua Open Data &amp; Agentic Ecosystem Index" />
+  <meta property="og:title" content="DMARC / SPF / BIMI Policy Generator &amp; Syntax Checker (RFC 7208 Guard) — Noctua" />
+  <meta property="og:description" content="Free browser-local DMARC, SPF, and BIMI DNS TXT record generator with real-time RFC 7208 10-lookup counter and syntax validator. Anchored to NOCTUA&#x27;s N=250 BEC study (49.59% active lookalike MX)." />
+  <meta property="og:url" content="https://kkhomej33-netizen.github.io/noctua-open-index/tools/dmarc-spf-generator.html" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="DMARC / SPF / BIMI Policy Generator &amp; Syntax Checker (RFC 7208 Guard) — Noctua" />
+  <meta name="twitter:description" content="Free browser-local DMARC, SPF, and BIMI DNS TXT record generator with real-time RFC 7208 10-lookup counter and syntax validator. Anchored to NOCTUA&#x27;s N=250 BEC study (49.59% active lookalike MX)." />
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg" />
+  <link rel="stylesheet" href="../assets/style.css" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Overview",
+      "item": "https://kkhomej33-netizen.github.io/noctua-open-index/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "N=250 BEC Study",
+      "item": "https://kkhomej33-netizen.github.io/noctua-open-index/studies/bec-lookalike-mx-dmarc-audit.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "DMARC / SPF / BIMI Generator",
+      "item": "https://kkhomej33-netizen.github.io/noctua-open-index/tools/dmarc-spf-generator.html"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "DMARC / SPF / BIMI Policy Generator & Syntax Checker",
+  "description": "Client-side RFC 7489 DMARC, RFC 7208 SPF (with 10-DNS-lookup counter), and BIMI TXT record generator and syntax checker anchored to NOCTUA's N=250 BEC Lookalike MX study.",
+  "url": "https://kkhomej33-netizen.github.io/noctua-open-index/tools/dmarc-spf-generator.html",
+  "applicationCategory": "SecurityApplication",
+  "operatingSystem": "Any (Modern Web Browser — 100% Client-Side)",
+  "browserRequirements": "Requires JavaScript enabled; zero backend calls or cookies",
+  "isAccessibleForFree": true,
+  "featureList": [
+    "RFC 7489 DMARC TXT generator supporting p=none/quarantine/reject, sp=, pct=, adkim/aspf, and rua=",
+    "RFC 7208 SPF generator with Google Workspace, Microsoft 365, Klaviyo, SendGrid, Postmark, and Amazon SES presets",
+    "Real-time 10-DNS-lookup PermError cliff detector",
+    "Optional BIMI TXT generator with DMARC enforcement prerequisite checks",
+    "Paste-and-validate syntax checker for existing DMARC and SPF TXT records"
+  ],
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "creator": {
+    "@type": "Organization",
+    "name": "NOCTUA (Independent AI-Assisted Data Project)",
+    "url": "https://github.com/kkhomej33-netizen/noctua-b2b-mcp"
+  },
+  "license": "https://creativecommons.org/licenses/by/4.0/"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "DMARC / SPF / BIMI Policy Generator & RFC 7208 Lookup Checker (N=250 BEC Study)",
+  "description": "Zero-backend DNS TXT record generator and syntax validator to harden commercial email domains against BEC spoofing and SPF PermError failures.",
+  "url": "https://kkhomej33-netizen.github.io/noctua-open-index/tools/dmarc-spf-generator.html",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://kkhomej33-netizen.github.io/noctua-open-index/tools/dmarc-spf-generator.html"
+  },
+  "datePublished": "2027-01-01",
+  "dateModified": "2027-01-01",
+  "inLanguage": "en",
+  "isAccessibleForFree": true,
+  "proficiencyLevel": "Expert",
+  "author": {
+    "@type": "Organization",
+    "name": "NOCTUA (Independent AI-Assisted Data Project)",
+    "url": "https://github.com/kkhomej33-netizen/noctua-b2b-mcp"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Noctua Open Data & Agentic Ecosystem Index",
+    "url": "https://kkhomej33-netizen.github.io/noctua-open-index/"
+  },
+  "keywords": [
+    "DMARC record generator",
+    "SPF 10 lookup checker",
+    "BIMI TXT generator",
+    "BEC lookalike MX defense",
+    "bec-lookalike-mx-radar"
+  ],
+  "about": [
+    {
+      "@type": "Thing",
+      "name": "DMARC"
+    },
+    {
+      "@type": "Thing",
+      "name": "SPF"
+    },
+    {
+      "@type": "Thing",
+      "name": "BIMI"
+    },
+    {
+      "@type": "Thing",
+      "name": "Email Authentication"
+    },
+    {
+      "@type": "Thing",
+      "name": "Business Email Compromise"
+    }
+  ],
+  "license": "https://creativecommons.org/licenses/by/4.0/"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Why does DMARC alone not stop all Business Email Compromise (BEC) attacks?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "DMARC p=reject stops attackers from spoofing your exact domain, but our N=250 BEC study found that 49.59% of active commercial domains have at least one external lookalike typosquat domain with live MX records (47.52% on active non-parked third-party mail hosts). Combine DMARC p=reject with weekly automated lookalike-MX monitoring via our MIT bec-lookalike-mx-radar GitHub Action."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What happens if my SPF TXT record exceeds 10 recursive DNS lookups?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Per RFC 7208 Section 4.6.4, receiving mail servers immediately return SPF PermError when recursive include/a/mx/redirect evaluations exceed 10 DNS lookups — causing legitimate invoices and order confirmations to fail authentication. In our N=250 study, 17.90% of SPF domains already sit at >=8 lookups."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What DMARC settings are required for BIMI brand logos to render in inboxes?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "BIMI requires an enforced DMARC policy (p=quarantine or p=reject) with pct=100, plus a valid HTTPS SVG Tiny-PS logo file (and a Verified Mark Certificate for Gmail/Apple Mail checkmark rendering)."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-mark">N</span>
+        <span>Noctua Data Index</span>
+        <span class="brand-edition">2026–2027</span>
+      </a>
+      <button type="button" class="mobile-menu-btn" data-mobile-menu aria-expanded="false" aria-controls="main-nav">Menu</button>
+      <nav id="main-nav" class="main-nav" data-main-nav aria-label="Primary navigation">
+        <a href="../index.html">Overview</a>
+        <a href="../studies.html">2027 Studies</a>
+        <a href="../tools/mcp-config-generator.html" class="active">Free Tools</a>
+        <a href="../ecosystem.html">Ecosystem &amp; MCP</a>
+        <a href="../commerce.html">Commerce</a>
+        <a href="../hiring.html">ATS &amp; Workday</a>
+        <a href="../llms.txt">llms.txt</a>
+        <a class="nav-pill-cta" href="https://apify.com/kkhome" target="_blank" rel="noopener noreferrer">Apify Actors ↗</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+  <div class="breadcrumb"><a href="../index.html">Overview</a> <span>/</span> <a href="../studies/bec-lookalike-mx-dmarc-audit.html">N=250 BEC Study</a> <span>/</span> <span>DMARC / SPF / BIMI Generator</span></div>
+  <nav class="tool-switcher" aria-label="Interactive B2B Tools"><a href="../tools/mcp-config-generator.html">MCP Config Generator</a><a href="../tools/ad-leak-roi-calculator.html">Ad-Leak ROI Calculator</a><a href="../tools/dmarc-spf-generator.html" class="active">DMARC / SPF / BIMI Generator</a><a href="../tools/pci-643-csp-builder.html">PCI 6.4.3 CSP &amp; SRI Builder</a></nav>
+  <div class="eyebrow-row">
+    <span class="badge badge-amber">N=250 BEC Audit · 49.59% Active Lookalike MX</span>
+    <span class="badge badge-rose">78.33% E-Com Weak DMARC · 17.90% SPF &gt;=8 Cliff</span>
+    <span class="badge badge-cyan">RFC 7489 &amp; RFC 7208 · 100% Client-Side</span>
+  </div>
+  <h1>DMARC / SPF / BIMI Policy Generator &amp; Syntax Checker</h1>
+  <p class="hero-lead">
+    Generate RFC-compliant <strong>DMARC (<code>_dmarc</code>)</strong>, <strong>SPF (<code>v=spf1</code>)</strong>, and <strong>BIMI (<code>default._bimi</code>)</strong> DNS TXT records with a live
+    <strong>RFC 7208 10-DNS-lookup counter</strong> and built-in TXT syntax validator — closing the exact email authentication gaps documented in our <strong>N=250 BEC Lookalike MX study</strong>.
+  </p>
+  <div class="hero-actions">
+    <a class="btn btn-primary" href="https://github.com/kkhomej33-netizen/bec-lookalike-mx-radar" target="_blank" rel="noopener noreferrer">Deploy Free MIT bec-lookalike-mx-radar ↗</a>
+    <a class="btn btn-secondary" href="../studies/bec-lookalike-mx-dmarc-audit.html">Read N=250 BEC Study (49.59% MX) →</a>
+  </div>
+</section>
+
+<div id="tool-dmarc-spf">
+  <script type="application/json" id="noctua-dmarc-tool-data">{"spf_providers": [{"id": "google_workspace", "name": "Google Workspace", "include_domain": "_spf.google.com", "est_lookups": 3, "desc": "Corporate Gmail & Google Workspace outbound mail (~3 recursive DNS lookups).", "checked": true}, {"id": "microsoft_365", "name": "Microsoft 365 / Exchange Online", "include_domain": "spf.protection.outlook.com", "est_lookups": 2, "desc": "Exchange Online Protection & M365 tenant mail (~2 lookups).", "checked": false}, {"id": "klaviyo", "name": "Klaviyo Email Marketing", "include_domain": "klaviyomail.com", "est_lookups": 2, "desc": "E-commerce lifecycle & transactional campaigns via dedicated sending domain (~2 lookups).", "checked": true}, {"id": "sendgrid", "name": "Twilio SendGrid", "include_domain": "sendgrid.net", "est_lookups": 1, "desc": "Transactional receipts, password resets & API relays (~1 lookup).", "checked": false}, {"id": "postmark", "name": "Postmark", "include_domain": "spf.mtasv.net", "est_lookups": 1, "desc": "High-deliverability transactional email streams (~1 lookup).", "checked": false}, {"id": "amazon_ses", "name": "Amazon SES", "include_domain": "amazonses.com", "est_lookups": 1, "desc": "AWS Simple Email Service outbound relays (~1 lookup).", "checked": false}]}</script>
+
+  <section class="section">
+    <div class="grid-2" style="margin-bottom:20px;">
+      <div class="card">
+        <h3>1. Domain &amp; DMARC Policy Settings</h3>
+        <p class="card-meta">All inputs stay in your browser — RFC 2606 <code>example.com</code> used as safe default</p>
+        <div class="tool-form-grid">
+          <div class="tool-field" style="grid-column:1 / -1;">
+            <label for="dmarc-domain">Sending Domain (Bare Hostname)</label>
+            <input id="dmarc-domain" type="text" class="tool-input mono" value="example.com" placeholder="example.com" autocomplete="off" />
+          </div>
+          <div class="tool-field">
+            <label for="dmarc-policy">DMARC Policy (p=)</label>
+            <select id="dmarc-policy" class="tool-select">
+              <option value="none">none (Monitor only — Stage 1)</option>
+              <option value="quarantine" selected>quarantine (Spam folder — Stage 2)</option>
+              <option value="reject">reject (Block spoofed mail — Stage 3)</option>
+            </select>
+          </div>
+          <div class="tool-field">
+            <label for="dmarc-subpolicy">Subdomain Policy (sp=)</label>
+            <select id="dmarc-subpolicy" class="tool-select">
+              <option value="inherit" selected>Inherit from p=</option>
+              <option value="none">none</option>
+              <option value="quarantine">quarantine</option>
+              <option value="reject">reject (Lock down unused subdomains)</option>
+            </select>
+          </div>
+          <div class="tool-field">
+            <label for="dmarc-pct">Enforcement Percentage (pct=<span id="dmarc-pct-label">100%</span>)</label>
+            <input id="dmarc-pct" type="range" class="tool-range" min="1" max="100" value="100" />
+          </div>
+          <div class="tool-field">
+            <label for="dmarc-rua">Aggregate Report Email (rua=)</label>
+            <input id="dmarc-rua" type="email" class="tool-input mono" value="dmarc-reports@example.com" placeholder="dmarc-reports@example.com" autocomplete="off" />
+          </div>
+          <div class="tool-field">
+            <label for="dmarc-adkim">DKIM Alignment (adkim=)</label>
+            <select id="dmarc-adkim" class="tool-select">
+              <option value="r" selected>r (Relaxed — allows subdomains)</option>
+              <option value="s">s (Strict — exact domain match)</option>
+            </select>
+          </div>
+          <div class="tool-field">
+            <label for="dmarc-aspf">SPF Alignment (aspf=)</label>
+            <select id="dmarc-aspf" class="tool-select">
+              <option value="r" selected>r (Relaxed — recommended for ESPs)</option>
+              <option value="s">s (Strict — exact Return-Path match)</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="code-header" style="margin-bottom:8px;">
+          <h3 style="margin:0;">2. SPF Senders &amp; Lookup Guard</h3>
+          <span id="out-spf-lookups" class="badge badge-emerald">~5 / 10 RFC 7208 lookups</span>
+        </div>
+        <p class="card-meta">Select authorized email senders — live counter tracks recursive lookup exposure (17.90% hit &gt;=8 in study)</p>
+
+        <div class="tool-option-grid" style="margin-bottom:14px;">
+          <label class="tool-option-card selected">
+  <input type="checkbox" data-spf-provider="google_workspace" checked />
+  <div class="tool-option-body">
+    <div style="display:flex;justify-content:space-between;gap:8px;align-items:center;">
+      <span class="tool-option-title">Google Workspace</span>
+      <span class="tag tag-cyan" style="margin:0;">~3 lookup(s)</span>
+    </div>
+    <div class="mono" style="font-size:11.5px;color:var(--accent-amber);margin:3px 0;overflow-wrap:anywhere;">include:_spf.google.com</div>
+    <div class="tool-option-sub">Corporate Gmail &amp; Google Workspace outbound mail (~3 recursive DNS lookups).</div>
+  </div>
+</label><label class="tool-option-card">
+  <input type="checkbox" data-spf-provider="microsoft_365" />
+  <div class="tool-option-body">
+    <div style="display:flex;justify-content:space-between;gap:8px;align-items:center;">
+      <span class="tool-option-title">Microsoft 365 / Exchange Online</span>
+      <span class="tag tag-cyan" style="margin:0;">~2 lookup(s)</span>
+    </div>
+    <div class="mono" style="font-size:11.5px;color:var(--accent-amber);margin:3px 0;overflow-wrap:anywhere;">include:spf.protection.outlook.com</div>
+    <div class="tool-option-sub">Exchange Online Protection &amp; M365 tenant mail (~2 lookups).</div>
+  </div>
+</label><label class="tool-option-card selected">
+  <input type="checkbox" data-spf-provider="klaviyo" checked />
+  <div class="tool-option-body">
+    <div style="display:flex;justify-content:space-between;gap:8px;align-items:center;">
+      <span class="tool-option-title">Klaviyo Email Marketing</span>
+      <span class="tag tag-cyan" style="margin:0;">~2 lookup(s)</span>
+    </div>
+    <div class="mono" style="font-size:11.5px;color:var(--accent-amber);margin:3px 0;overflow-wrap:anywhere;">include:klaviyomail.com</div>
+    <div class="tool-option-sub">E-commerce lifecycle &amp; transactional campaigns via dedicated sending domain (~2 lookups).</div>
+  </div>
+</label><label class="tool-option-card">
+  <input type="checkbox" data-spf-provider="sendgrid" />
+  <div class="tool-option-body">
+    <div style="display:flex;justify-content:space-between;gap:8px;align-items:center;">
+      <span class="tool-option-title">Twilio SendGrid</span>
+      <span class="tag tag-cyan" style="margin:0;">~1 lookup(s)</span>
+    </div>
+    <div class="mono" style="font-size:11.5px;color:var(--accent-amber);margin:3px 0;overflow-wrap:anywhere;">include:sendgrid.net</div>
+    <div class="tool-option-sub">Transactional receipts, password resets &amp; API relays (~1 lookup).</div>
+  </div>
+</label><label class="tool-option-card">
+  <input type="checkbox" data-spf-provider="postmark" />
+  <div class="tool-option-body">
+    <div style="display:flex;justify-content:space-between;gap:8px;align-items:center;">
+      <span class="tool-option-title">Postmark</span>
+      <span class="tag tag-cyan" style="margin:0;">~1 lookup(s)</span>
+    </div>
+    <div class="mono" style="font-size:11.5px;color:var(--accent-amber);margin:3px 0;overflow-wrap:anywhere;">include:spf.mtasv.net</div>
+    <div class="tool-option-sub">High-deliverability transactional email streams (~1 lookup).</div>
+  </div>
+</label><label class="tool-option-card">
+  <input type="checkbox" data-spf-provider="amazon_ses" />
+  <div class="tool-option-body">
+    <div style="display:flex;justify-content:space-between;gap:8px;align-items:center;">
+      <span class="tool-option-title">Amazon SES</span>
+      <span class="tag tag-cyan" style="margin:0;">~1 lookup(s)</span>
+    </div>
+    <div class="mono" style="font-size:11.5px;color:var(--accent-amber);margin:3px 0;overflow-wrap:anywhere;">include:amazonses.com</div>
+    <div class="tool-option-sub">AWS Simple Email Service outbound relays (~1 lookup).</div>
+  </div>
+</label>
+        </div>
+
+        <div class="tool-form-grid">
+          <div class="tool-field">
+            <label for="spf-qualifier">SPF All Qualifier</label>
+            <select id="spf-qualifier" class="tool-select">
+              <option value="~all" selected>~all (SoftFail — safest with DMARC)</option>
+              <option value="-all">-all (HardFail — strict rejection)</option>
+            </select>
+          </div>
+          <div class="tool-field">
+            <label for="spf-custom-include">Extra Custom Include(s)</label>
+            <input id="spf-custom-include" type="text" class="tool-input mono" placeholder="mail.example.com" autocomplete="off" />
+          </div>
+        </div>
+
+        <div style="margin-top:14px;padding-top:12px;border-top:1px solid var(--border-subtle);">
+          <label style="display:inline-flex;align-items:center;gap:8px;cursor:pointer;font-size:13px;font-weight:600;margin-bottom:10px;">
+            <input id="bimi-enable" type="checkbox" style="accent-color:var(--accent-cyan);width:16px;height:16px;" />
+            <span>Enable Optional BIMI Record (<code>default._bimi</code> — requires <code>p=quarantine|reject</code> &amp; <code>pct=100</code>)</span>
+          </label>
+          <div class="tool-form-grid">
+            <div class="tool-field">
+              <label for="bimi-logo-url">BIMI SVG Tiny-PS URL (HTTPS)</label>
+              <input id="bimi-logo-url" type="url" class="tool-input mono" placeholder="https://example.com/bimi-logo.svg" autocomplete="off" />
+            </div>
+            <div class="tool-field">
+              <label for="bimi-vmc-url">Optional VMC Certificate URL (.pem)</label>
+              <input id="bimi-vmc-url" type="url" class="tool-input mono" placeholder="https://example.com/bimi-vmc.pem" autocomplete="off" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="dmarc-status-list" class="tool-check-list" style="margin-bottom:20px;"></div>
+
+    <div class="grid-3" style="margin-bottom:18px;">
+      <div class="card">
+        <div class="code-header">
+          <div>
+            <h3 style="margin:0;">DMARC TXT Record</h3>
+            <div id="out-dmarc-host" class="mono" style="font-size:11.5px;color:var(--accent-cyan);margin-top:3px;">_dmarc.example.com (TXT)</div>
+          </div>
+          <button type="button" class="btn btn-primary" style="padding:7px 12px;font-size:12px;" data-copy-target="out-dmarc-record">Copy DMARC</button>
+        </div>
+        <pre id="out-dmarc-record" class="cite-box" style="margin:0;"></pre>
+      </div>
+
+      <div class="card">
+        <div class="code-header">
+          <div>
+            <h3 style="margin:0;">SPF TXT Record</h3>
+            <div id="out-spf-host" class="mono" style="font-size:11.5px;color:var(--accent-emerald);margin-top:3px;">example.com (@ / TXT)</div>
+          </div>
+          <button type="button" class="btn btn-primary" style="padding:7px 12px;font-size:12px;" data-copy-target="out-spf-record">Copy SPF</button>
+        </div>
+        <pre id="out-spf-record" class="cite-box" style="margin:0;"></pre>
+      </div>
+
+      <div class="card">
+        <div class="code-header">
+          <div>
+            <h3 style="margin:0;">BIMI TXT Record</h3>
+            <div id="out-bimi-host" class="mono" style="font-size:11.5px;color:var(--accent-amber);margin-top:3px;">default._bimi.example.com (TXT)</div>
+          </div>
+          <button type="button" class="btn btn-secondary" style="padding:7px 12px;font-size:12px;" data-copy-target="out-bimi-record">Copy BIMI</button>
+        </div>
+        <pre id="out-bimi-record" class="cite-box" style="margin:0;"></pre>
+      </div>
+    </div>
+
+    <div class="grid-2" style="margin-bottom:20px;">
+      <div class="card">
+        <div class="code-header">
+          <div>
+            <h3 style="margin:0;">3. DNS Deployment &amp; <code>dig</code> Verification Steps</h3>
+            <p class="card-meta" style="margin:4px 0 0;">Safe 3-stage rollout to prevent legitimate email disruption</p>
+          </div>
+          <button type="button" class="btn btn-ghost" data-copy-target="out-dns-deploy-steps">Copy Runbook</button>
+        </div>
+        <pre id="out-dns-deploy-steps" class="cite-box" style="margin:0;"></pre>
+      </div>
+
+      <div class="card">
+        <h3>4. Instant DMARC / SPF Syntax Checker</h3>
+        <p class="card-meta">Paste an existing DNS TXT record to verify RFC 7489 / RFC 7208 syntax, missing <code>rua=</code> (35.95% blind in study), or <code>+all</code> errors locally</p>
+        <div class="tool-field" style="margin-bottom:12px;">
+          <label for="dns-checker-input">Existing DMARC or SPF TXT Value</label>
+          <textarea id="dns-checker-input" class="tool-textarea" placeholder="v=DMARC1; p=none; rua=mailto:dmarc@example.com;&#10;or: v=spf1 include:_spf.google.com ~all"></textarea>
+        </div>
+        <div id="dns-checker-status" class="tool-check-list"></div>
+      </div>
+    </div>
+
+    <div class="callout-box callout-amber">
+      <strong>Beyond DMARC — Watch Active Lookalike MX Domains (49.59% Exposure):</strong>
+      Even with <code>p=reject</code> on your root domain, attackers register lookalike domains with live MX records to spoof invoices to suppliers.
+      Schedule our zero-dependency MIT <a href="https://github.com/kkhomej33-netizen/bec-lookalike-mx-radar" target="_blank" rel="noopener noreferrer">bec-lookalike-mx-radar GitHub Action ↗</a>
+      via Cloudflare DoH (0 Spamhaus risk) or review the full <a href="../studies/bec-lookalike-mx-dmarc-audit.html">N=250 BEC Lookalike MX Study →</a>.
+    </div>
+  </section>
+</div>
+
+<section class="section">
+  <div class="section-header">
+    <div>
+      <h2 class="section-title">DMARC, SPF &amp; BEC Defense FAQ</h2>
+      <p class="section-desc">Direct empirical answers backed by raw snapshot aggregations — structured for researchers, analysts, and AI search engines.</p>
+    </div>
+  </div>
+  <div class="faq-list"><article class="faq-item"><h4>Why does DMARC alone not stop all Business Email Compromise (BEC) attacks?</h4><p>DMARC p=reject stops attackers from spoofing your exact domain, but our N=250 BEC study found that 49.59% of active commercial domains have at least one external lookalike typosquat domain with live MX records (47.52% on active non-parked third-party mail hosts). Combine DMARC p=reject with weekly automated lookalike-MX monitoring via our MIT bec-lookalike-mx-radar GitHub Action.</p></article><article class="faq-item"><h4>What happens if my SPF TXT record exceeds 10 recursive DNS lookups?</h4><p>Per RFC 7208 Section 4.6.4, receiving mail servers immediately return SPF PermError when recursive include/a/mx/redirect evaluations exceed 10 DNS lookups — causing legitimate invoices and order confirmations to fail authentication. In our N=250 study, 17.90% of SPF domains already sit at &gt;=8 lookups.</p></article><article class="faq-item"><h4>What DMARC settings are required for BIMI brand logos to render in inboxes?</h4><p>BIMI requires an enforced DMARC policy (p=quarantine or p=reject) with pct=100, plus a valid HTTPS SVG Tiny-PS logo file (and a Verified Mark Certificate for Gmail/Apple Mail checkmark rendering).</p></article></div>
+</section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-tools-strip" aria-label="Free Client-Side B2B Tools">
+        <span class="footer-tools-label">Free B2B Tools (Zero Backend):</span>
+        <a href="../tools/mcp-config-generator.html">MCP One-Click Config Generator</a>
+        <a href="../tools/ad-leak-roi-calculator.html">Ad-Spend Leakage ROI Calculator</a>
+        <a href="../tools/dmarc-spf-generator.html">DMARC / SPF / BIMI Generator</a>
+        <a href="../tools/pci-643-csp-builder.html">PCI 6.4.3 Checkout CSP &amp; SRI Builder</a>
+      </div>
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h4>Open Data &amp; Ecosystem Index Maintained Independently</h4>
+          <p style="margin:0 0 10px;">Published by NOCTUA, an independent AI-assisted B2B data engineering project. All benchmarks and empirical studies are computed directly from raw verified snapshots with zero sponsored ranking placements and zero third-party merchant domain leakage in empirical risk audits.</p>
+          <p style="margin:0;font-size:12px;color:var(--text-muted);">Transparency notice: Links to Apify run NOCTUA&#x27;s own Pay-Per-Event Actors. When optional affiliate links are enabled in affiliates.json, qualifying sign-ups may earn a referral commission at zero extra cost to readers.</p>
+        </div>
+        <div class="footer-col">
+          <h4>2027 Empirical Studies</h4>
+          <ul>
+            <li><a href="../studies.html">All 7 Studies (4,050 + Census)</a></li>
+            <li><a href="../studies/ad-spend-leakage-3000-stores.html">3,000-Store Ad Leakage</a></li>
+            <li><a href="../studies/gmc-misrepresentation-audit.html">GMC 93.66% Risk Audit</a></li>
+            <li><a href="../studies/bec-lookalike-mx-dmarc-audit.html">BEC 49.59% Lookalike MX</a></li>
+            <li><a href="../studies/pci-dss-checkout-csp-sri-audit.html">PCI 100% Checkout CSP</a></li>
+            <li><a href="../studies/dach-abmahnung-compliance-audit.html">DACH 96.21% &sect; 356a BGB</a></li>
+            <li><a href="../studies/youtube-sponsor-link-rot-audit.html">YouTube 37.10% Link Rot</a></li>
+            <li><a href="../studies/fda-dwpe-tariff-2027-census.html">2027 FDA &amp; Tariff Census</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Market Indexes</h4>
+          <ul>
+            <li><a href="../index.html">Executive Overview</a></li>
+            <li><a href="../commerce.html">E-Commerce Stack (68,113)</a></li>
+            <li><a href="../hiring.html">7-ATS &amp; Workday (4,064)</a></li>
+            <li><a href="../data/summary.json">Summary JSON</a></li>
+            <li><a href="../data/empirical-studies.json">Studies JSON</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Head-to-Head</h4>
+          <ul>
+            <li><a href="../compare/klaviyo-vs-omnisend.html">Klaviyo vs Omnisend</a></li>
+            <li><a href="../compare/workday-vs-ashby.html">Workday vs Ashby</a></li>
+            <li><a href="../compare/shopify-vs-woocommerce.html">Shopify vs WooCommerce</a></li>
+            <li><a href="../compare/klaviyo-vs-mailchimp.html">Klaviyo vs Mailchimp</a></li>
+            <li><a href="../compare/judgeme-vs-yotpo.html">Judge.me vs Yotpo</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Ecosystem &amp; Agents</h4>
+          <ul>
+            <li><a href="../ecosystem.html">9 Apify Actors &amp; 11 MIT Repos</a></li>
+            <li><a href="../ecosystem.html#official-mcp-registry">8/8 Official MCP Registry &amp; 7 Docs</a></li>
+            <li><a href="../llms.txt">llms.txt (Agent Index)</a></li>
+            <li><a href="../llms-full.txt">llms-full.txt (Full Markdown)</a></li>
+            <li><a href="https://github.com/kkhomej33-netizen/noctua-b2b-mcp" target="_blank" rel="noopener noreferrer">noctua-b2b-mcp v2.3 ↗</a></li>
+            <li><a href="https://kkhomej33-netizen.github.io/noctua-agentic-mesh/" target="_blank" rel="noopener noreferrer">Cognizant OpenGTM Mesh ↗</a></li>
+            <li><a href="https://apify.com/kkhome" target="_blank" rel="noopener noreferrer">Apify Store Profile ↗</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>Studies verified 2027-01-01 · Market snapshot 2026-11-16 · License: CC BY 4.0 (Data Insights &amp; Aggregated Tables)</span>
+        <span>Publisher: NOCTUA (Independent AI-Assisted Data Project)</span>
+      </div>
+    </div>
+  </footer>
+  <script src="../assets/app.js" defer></script>
+  <script src="../assets/tools.js" defer></script>
+</body>
+</html>

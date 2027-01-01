@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2027-01-01T08:54:12Z",
+  "generated_at_utc": "2027-01-01T09:59:17Z",
   "site": {
     "name": "Noctua Open Data & Agentic Ecosystem Index",
     "short_name": "Noctua Data Index",
@@ -180,6 +180,61 @@
     "mcp/marketplace-app-reviews.html",
     "mcp/unified-ats-jobs.html",
     "mcp/workday-jobs.html"
+  ],
+  "interactive_tools_count": 4,
+  "interactive_tools": [
+    {
+      "slug": "mcp-config-generator",
+      "path": "tools/mcp-config-generator.html",
+      "nav_label": "MCP Config Generator",
+      "title": "NOCTUA MCP One-Click Config Generator",
+      "badge": "8 Live Registry + 2 Rollout",
+      "accent": "cyan",
+      "category": "Developer & AI Agent Tool",
+      "summary": "Select from 10 NOCTUA remote Streamable HTTP MCP servers and instantly generate copy-ready Claude Code CLI, Cursor / VS Code mcp.json, and Claude Desktop (uvx noctua-b2b-mcp) configs.",
+      "benchmark_tag": "8/8 Official MCP Registry Active",
+      "linked_repo": "https://github.com/kkhomej33-netizen/noctua-b2b-mcp",
+      "linked_study": "ecosystem.html#official-mcp-registry"
+    },
+    {
+      "slug": "ad-leak-roi-calculator",
+      "path": "tools/ad-leak-roi-calculator.html",
+      "nav_label": "Ad-Leak ROI Calculator",
+      "title": "Shopify & WooCommerce Ad-Spend Leakage ROI Calculator",
+      "badge": "N=3,000 Empirical Model",
+      "accent": "rose",
+      "category": "Performance Marketing Calculator",
+      "summary": "Estimate monthly and annual recoverable ad spend across Tier 1 landing outages (20.81%), Top-5 SKU OOS burn (17.18%), and high-maturity pixel conflicts (16.28%) with zero data upload.",
+      "benchmark_tag": "20.81% Tier 1 · 17.18% OOS · 16.28% Pixel",
+      "linked_repo": "https://github.com/kkhomej33-netizen/shopify-ad-leak-watchdog",
+      "linked_study": "studies/ad-spend-leakage-3000-stores.html"
+    },
+    {
+      "slug": "dmarc-spf-generator",
+      "path": "tools/dmarc-spf-generator.html",
+      "nav_label": "DMARC / SPF / BIMI Generator",
+      "title": "DMARC / SPF / BIMI Policy Generator & Syntax Checker",
+      "badge": "N=250 BEC Audit · RFC 7489/7208",
+      "accent": "amber",
+      "category": "Email Security & DNS Generator",
+      "summary": "Build RFC-valid DMARC, SPF (with live 10-DNS-lookup budget guard), and BIMI TXT records plus inspect existing records in-browser to eliminate the 49.59% BEC lookalike MX blind spot.",
+      "benchmark_tag": "49.59% Lookalike MX · 17.90% SPF >=8 Cliff",
+      "linked_repo": "https://github.com/kkhomej33-netizen/bec-lookalike-mx-radar",
+      "linked_study": "studies/bec-lookalike-mx-dmarc-audit.html"
+    },
+    {
+      "slug": "pci-643-csp-builder",
+      "path": "tools/pci-643-csp-builder.html",
+      "nav_label": "PCI 6.4.3 CSP & SRI Builder",
+      "title": "PCI DSS v4.0.1 Req 6.4.3 Checkout CSP & SRI Policy Builder",
+      "badge": "N=250 PCI Audit · 100% CSP Gap",
+      "accent": "emerald",
+      "category": "Payment Security & Compliance",
+      "summary": "Compose least-privilege checkout Content-Security-Policy headers for Stripe, PayPal, Adyen, Braintree, Klarna, and Shopify Pay with Report-Only/Enforce templates and Req 6.4.3 SRI checklists.",
+      "benchmark_tag": "100% Pre-Checkout Weak/No CSP · 80% 0% SRI",
+      "linked_repo": "https://github.com/kkhomej33-netizen/pci-643-script-inventory-action",
+      "linked_study": "studies/pci-dss-checkout-csp-sri-audit.html"
+    }
   ],
   "public_actors_count": 9,
   "open_source_repos_count": 11,

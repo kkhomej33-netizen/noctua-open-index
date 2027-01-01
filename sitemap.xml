@@ -61,6 +61,30 @@
     <priority>0.95</priority>
   </url>
   <url>
+    <loc>https://kkhomej33-netizen.github.io/noctua-open-index/tools/mcp-config-generator.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.93</priority>
+  </url>
+  <url>
+    <loc>https://kkhomej33-netizen.github.io/noctua-open-index/tools/ad-leak-roi-calculator.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.93</priority>
+  </url>
+  <url>
+    <loc>https://kkhomej33-netizen.github.io/noctua-open-index/tools/dmarc-spf-generator.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.93</priority>
+  </url>
+  <url>
+    <loc>https://kkhomej33-netizen.github.io/noctua-open-index/tools/pci-643-csp-builder.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.93</priority>
+  </url>
+  <url>
     <loc>https://kkhomej33-netizen.github.io/noctua-open-index/mcp/google-ads-transparency.html</loc>
     <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>

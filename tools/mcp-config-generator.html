@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>NOCTUA MCP One-Click Config Generator (Claude Code, Cursor, VS Code &amp; Claude Desktop)</title>
+  <meta name="description" content="Free browser-local MCP configuration generator for all 8 active NOCTUA Official MCP Registry Streamable HTTP endpoints (+ SEC EDGAR &amp; YC rollout). Copy Claude Code CLI, Cursor/VS Code mcp.json, and Claude Desktop uvx configs." />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
+  <link rel="canonical" href="https://kkhomej33-netizen.github.io/noctua-open-index/tools/mcp-config-generator.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Noctua Open Data &amp; Agentic Ecosystem Index" />
+  <meta property="og:title" content="NOCTUA MCP One-Click Config Generator (Claude Code, Cursor, VS Code &amp; Claude Desktop)" />
+  <meta property="og:description" content="Free browser-local MCP configuration generator for all 8 active NOCTUA Official MCP Registry Streamable HTTP endpoints (+ SEC EDGAR &amp; YC rollout). Copy Claude Code CLI, Cursor/VS Code mcp.json, and Claude Desktop uvx configs." />
+  <meta property="og:url" content="https://kkhomej33-netizen.github.io/noctua-open-index/tools/mcp-config-generator.html" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="NOCTUA MCP One-Click Config Generator (Claude Code, Cursor, VS Code &amp; Claude Desktop)" />
+  <meta name="twitter:description" content="Free browser-local MCP configuration generator for all 8 active NOCTUA Official MCP Registry Streamable HTTP endpoints (+ SEC EDGAR &amp; YC rollout). Copy Claude Code CLI, Cursor/VS Code mcp.json, and Claude Desktop uvx configs." />
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg" />
+  <link rel="stylesheet" href="../assets/style.css" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Overview",
+      "item": "https://kkhomej33-netizen.github.io/noctua-open-index/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Ecosystem & MCP",
+      "item": "https://kkhomej33-netizen.github.io/noctua-open-index/ecosystem.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "MCP One-Click Config Generator",
+      "item": "https://kkhomej33-netizen.github.io/noctua-open-index/tools/mcp-config-generator.html"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "NOCTUA MCP One-Click Config Generator",
+  "description": "Client-side Model Context Protocol configuration builder for Claude Code CLI, Cursor, VS Code, and Claude Desktop across 8 active Official MCP Registry endpoints + 2 Standby rollout servers.",
+  "url": "https://kkhomej33-netizen.github.io/noctua-open-index/tools/mcp-config-generator.html",
+  "applicationCategory": "DeveloperApplication",
+  "operatingSystem": "Any (Modern Web Browser — 100% Client-Side)",
+  "browserRequirements": "Requires JavaScript enabled; zero backend calls or cookies",
+  "isAccessibleForFree": true,
+  "featureList": [
+    "Multi-select across 8 active Official MCP Registry Streamable HTTP endpoints plus SEC EDGAR & YC Startups",
+    "Instant Claude Code CLI (claude mcp add --transport http) command generation",
+    "Cursor and VS Code mcp.json generator with Bearer token placeholder options",
+    "Claude Desktop uvx noctua-b2b-mcp stdio configuration generator"
+  ],
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "creator": {
+    "@type": "Organization",
+    "name": "NOCTUA (Independent AI-Assisted Data Project)",
+    "url": "https://github.com/kkhomej33-netizen/noctua-b2b-mcp"
+  },
+  "license": "https://creativecommons.org/licenses/by/4.0/"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "NOCTUA MCP One-Click Config Generator — Claude Code, Cursor, VS Code & Claude Desktop",
+  "description": "Interactive zero-backend configuration builder for NOCTUA's Official MCP Registry Streamable HTTP servers and noctua-b2b-mcp v2.3.0.",
+  "url": "https://kkhomej33-netizen.github.io/noctua-open-index/tools/mcp-config-generator.html",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://kkhomej33-netizen.github.io/noctua-open-index/tools/mcp-config-generator.html"
+  },
+  "datePublished": "2027-01-01",
+  "dateModified": "2027-01-01",
+  "inLanguage": "en",
+  "isAccessibleForFree": true,
+  "proficiencyLevel": "Expert",
+  "author": {
+    "@type": "Organization",
+    "name": "NOCTUA (Independent AI-Assisted Data Project)",
+    "url": "https://github.com/kkhomej33-netizen/noctua-b2b-mcp"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Noctua Open Data & Agentic Ecosystem Index",
+    "url": "https://kkhomej33-netizen.github.io/noctua-open-index/"
+  },
+  "keywords": [
+    "MCP config generator",
+    "claude mcp add transport http",
+    "Cursor mcp.json",
+    "Official MCP Registry",
+    "noctua-b2b-mcp",
+    "Apify Standby MCP"
+  ],
+  "about": [
+    {
+      "@type": "Thing",
+      "name": "Model Context Protocol"
+    },
+    {
+      "@type": "Thing",
+      "name": "Claude Code"
+    },
+    {
+      "@type": "Thing",
+      "name": "Cursor IDE"
+    },
+    {
+      "@type": "Thing",
+      "name": "Streamable HTTP"
+    }
+  ],
+  "license": "https://creativecommons.org/licenses/by/4.0/"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Does this MCP Config Generator send or store my Apify API token?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Never. This page runs 100% client-side in your browser with zero backend API calls, zero analytics scripts, and zero cookies. By default it emits clean placeholders (<YOUR_APIFY_API_TOKEN> or ${APIFY_TOKEN}) that you substitute locally in your terminal or IDE."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the difference between remote Streamable HTTP MCP and Claude Desktop uvx noctua-b2b-mcp?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Claude Code CLI, Cursor, and VS Code natively connect to NOCTUA's 8 hosted Streamable HTTP endpoints over HTTPS with zero local installation. Claude Desktop currently prefers local stdio MCP servers, so we generate a ready-to-paste uvx command pulling our zero-dependency MIT repo kkhomej33-netizen/noctua-b2b-mcp."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Are SEC EDGAR and Y Combinator Actors already usable today before dedicated Standby rollout finishes?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Both kkhome/sec-edgar-funding-leads and kkhome/yc-startup-founder-leads are live public Apify Actors already bundled inside the active noctua-b2b-intelligence-mcp unified gateway and the local uvx noctua-b2b-mcp v2.3.0 server, while their standalone Standby /mcp endpoints roll out."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How is usage billed when my AI agent calls a NOCTUA MCP tool?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Every request authenticates with your personal Apify Bearer token (Authorization: Bearer <APIFY_TOKEN>). Usage is billed transparently per delivered result (Pay-Per-Event) directly on your Apify account with free preview quotas on every flagship."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-mark">N</span>
+        <span>Noctua Data Index</span>
+        <span class="brand-edition">2026–2027</span>
+      </a>
+      <button type="button" class="mobile-menu-btn" data-mobile-menu aria-expanded="false" aria-controls="main-nav">Menu</button>
+      <nav id="main-nav" class="main-nav" data-main-nav aria-label="Primary navigation">
+        <a href="../index.html">Overview</a>
+        <a href="../studies.html">2027 Studies</a>
+        <a href="../tools/mcp-config-generator.html" class="active">Free Tools</a>
+        <a href="../ecosystem.html">Ecosystem &amp; MCP</a>
+        <a href="../commerce.html">Commerce</a>
+        <a href="../hiring.html">ATS &amp; Workday</a>
+        <a href="../llms.txt">llms.txt</a>
+        <a class="nav-pill-cta" href="https://apify.com/kkhome" target="_blank" rel="noopener noreferrer">Apify Actors ↗</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+  <div class="breadcrumb"><a href="../index.html">Overview</a> <span>/</span> <a href="../ecosystem.html">Ecosystem &amp; MCP</a> <span>/</span> <span>MCP Config Generator</span></div>
+  <nav class="tool-switcher" aria-label="Interactive B2B Tools"><a href="../tools/mcp-config-generator.html" class="active">MCP Config Generator</a><a href="../tools/ad-leak-roi-calculator.html">Ad-Leak ROI Calculator</a><a href="../tools/dmarc-spf-generator.html">DMARC / SPF / BIMI Generator</a><a href="../tools/pci-643-csp-builder.html">PCI 6.4.3 CSP &amp; SRI Builder</a></nav>
+  <div class="eyebrow-row">
+    <span class="badge badge-cyan">100% Client-Side · Zero Backend</span>
+    <span class="badge badge-emerald">8/8 Official MCP Registry Active + 2 Rollout</span>
+    <span class="badge badge-indigo">Claude Code · Cursor · VS Code · Claude Desktop</span>
+  </div>
+  <h1>NOCTUA MCP One-Click Config Generator</h1>
+  <p class="hero-lead">
+    Select any combination of NOCTUA's <strong>8 active Official MCP Registry Streamable HTTP servers</strong> (plus <strong>SEC EDGAR &amp; YC Startups</strong> Standby rollout endpoints)
+    to generate copy-ready configurations for <strong>Claude Code CLI</strong>, <strong>Cursor / VS Code (<code>mcp.json</code>)</strong>, and <strong>Claude Desktop (<code>uvx noctua-b2b-mcp</code>)</strong> in real time.
+  </p>
+  <div class="hero-actions">
+    <a class="btn btn-secondary" href="https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.kkhomej33-netizen" target="_blank" rel="noopener noreferrer">Verify 8/8 on Official MCP Registry ↗</a>
+    <a class="btn btn-ghost" href="https://console.apify.com/settings/integrations" target="_blank" rel="noopener noreferrer">Get Apify API Token ↗</a>
+    <a class="btn btn-ghost" href="../ecosystem.html#official-mcp-registry">All 7 Hosted /mcp/*.html Docs →</a>
+  </div>
+</section>
+
+<div id="tool-mcp-config">
+  <script type="application/json" id="noctua-mcp-tool-data">{"servers": [{"id": "google-ads-transparency-mcp", "registry_slug": "google-ads-transparency-mcp", "registry_name": "io.github.kkhomej33-netizen/google-ads-transparency-mcp", "client_id": "google-ads-transparency", "title": "Google Ads Transparency MCP", "short_title": "Google Ads Transparency", "version": "1.0.2", "status": "active", "endpoint_url": "https://kkhome--google-ads-transparency-scraper.apify.actor/mcp", "glama_connector_url": "https://glama.ai/mcp/connectors/io.github.kkhomej33-netizen/google-ads-transparency-mcp", "docs_href": "../mcp/google-ads-transparency.html", "store_url": "https://apify.com/kkhome/google-ads-transparency-scraper", "tools": ["search_google_ads", "lookup_advertisers"], "summary": "Search Google Ads Transparency creatives, EU DSA impressions, and 64 KB landing-page UTM/pixels via 256 MB Apify Standby.", "checked": true}, {"id": "app-store-reviews-mcp", "registry_slug": "app-store-reviews-mcp", "registry_name": "io.github.kkhomej33-netizen/app-store-reviews-mcp", "client_id": "app-store-reviews", "title": "Google Play & App Store Reviews MCP", "short_title": "Google Play & App Store Reviews", "version": "1.0.2", "status": "active", "endpoint_url": "https://kkhome--google-play-reviews-scraper.apify.actor/mcp", "glama_connector_url": "https://glama.ai/mcp/connectors/io.github.kkhomej33-netizen/app-store-reviews-mcp", "docs_href": "../mcp/app-store-reviews.html", "store_url": "https://apify.com/kkhome/google-play-reviews-scraper", "tools": ["fetch_app_reviews", "analyze_app_version_pain"], "summary": "Fetch Google Play & Apple App Store reviews with 7 zero-LLM multilingual pain tags and version crash regression breakdown.", "checked": false}, {"id": "youtube-channel-comments-mcp", "registry_slug": "youtube-channel-comments-mcp", "registry_name": "io.github.kkhomej33-netizen/youtube-channel-comments-mcp", "client_id": "youtube-channel-comments", "title": "YouTube Channel & Comments MCP", "short_title": "YouTube Channel & Comments", "version": "1.0.2", "status": "active", "endpoint_url": "https://kkhome--youtube-channel-comments-monitor.apify.actor/mcp", "glama_connector_url": "https://glama.ai/mcp/connectors/io.github.kkhomej33-netizen/youtube-channel-comments-mcp", "docs_href": "../mcp/youtube-channel-comments.html", "store_url": "https://apify.com/kkhome/youtube-channel-comments-monitor", "tools": ["monitor_youtube_channels", "get_youtube_video_comments"], "summary": "Monitor public YouTube channel uploads and Newest-first comments with deterministic 0–100 buyer_intent & pain_point scoring.", "checked": false}, {"id": "ecommerce-store-leads-mcp", "registry_slug": "ecommerce-store-leads-mcp", "registry_name": "io.github.kkhomej33-netizen/ecommerce-store-leads-mcp", "client_id": "ecommerce-store-leads", "title": "Shopify & WooCommerce Store Leads MCP", "short_title": "Shopify & WooCommerce Store Leads", "version": "2.1.1", "status": "active", "endpoint_url": "https://kkhome--store-tech-leads.apify.actor/mcp", "glama_connector_url": "https://glama.ai/mcp/connectors/io.github.kkhomej33-netizen/ecommerce-store-leads-mcp", "docs_href": "../mcp/store-tech-leads.html", "store_url": "https://apify.com/kkhome/store-tech-leads", "tools": ["discover_ecommerce_stores", "enrich_store_tech_stack", "get_store_index_stats"], "summary": "Discover 68,113+ Shopify & WooCommerce stores with verified public emails, 85+ apps, ad pixels, and monthly SaaS tech spend.", "checked": true}, {"id": "marketplace-app-reviews-mcp", "registry_slug": "marketplace-app-reviews-mcp", "registry_name": "io.github.kkhomej33-netizen/marketplace-app-reviews-mcp", "client_id": "marketplace-app-reviews", "title": "Shopify, Chrome & WordPress App Reviews MCP", "short_title": "Shopify, Chrome & WordPress App Reviews", "version": "1.3.1", "status": "active", "endpoint_url": "https://kkhome--shopify-chrome-app-reviews.apify.actor/mcp", "glama_connector_url": "https://glama.ai/mcp/connectors/io.github.kkhomej33-netizen/marketplace-app-reviews-mcp", "docs_href": "../mcp/marketplace-app-reviews.html", "store_url": "https://apify.com/kkhome/shopify-chrome-app-reviews", "tools": ["fetch_marketplace_app_reviews", "analyze_app_churn_leads", "classify_review_pain_signals"], "summary": "Extract Shopify App Store, Chrome Web Store & WordPress.org reviews with 8 churn/pain categories and Shopify merchant emails.", "checked": false}, {"id": "unified-ats-jobs-mcp", "registry_slug": "unified-ats-jobs-mcp", "registry_name": "io.github.kkhomej33-netizen/unified-ats-jobs-mcp", "client_id": "unified-ats-jobs", "title": "Multi-ATS Jobs Scraper MCP (7 Boards)", "short_title": "Multi-ATS Jobs Scraper (7 Boards)", "version": "0.5.1", "status": "active", "endpoint_url": "https://kkhome--unified-ats-jobs.apify.actor/mcp", "glama_connector_url": "https://glama.ai/mcp/connectors/io.github.kkhomej33-netizen/unified-ats-jobs-mcp", "docs_href": "../mcp/unified-ats-jobs.html", "store_url": "https://apify.com/kkhome/unified-ats-jobs", "tools": ["search_unified_ats_jobs", "list_ats_employers"], "summary": "Search 780,757+ live roles across 4,064 verified employers on Workday, Greenhouse, Ashby, Lever, Workable, SmartRecruiters & Recruitee.", "checked": true}, {"id": "workday-jobs-mcp", "registry_slug": "workday-jobs-mcp", "registry_name": "io.github.kkhomej33-netizen/workday-jobs-mcp", "client_id": "workday-jobs", "title": "Fortune 500 Workday Jobs MCP", "short_title": "Fortune 500 Workday Jobs", "version": "1.2.1", "status": "active", "endpoint_url": "https://kkhome--workday-jobs-scraper.apify.actor/mcp", "glama_connector_url": "https://glama.ai/mcp/connectors/io.github.kkhomej33-netizen/workday-jobs-mcp", "docs_href": "../mcp/workday-jobs.html", "store_url": "https://apify.com/kkhome/workday-jobs-scraper", "tools": ["search_workday_jobs", "lookup_workday_portals"], "summary": "Query 554,734+ enterprise roles across 1,514 Fortune 500 Workday CXS portals with Pay Transparency salaries & 95+ tech signals.", "checked": true}, {"id": "noctua-b2b-intelligence-mcp", "registry_slug": "noctua-b2b-intelligence-mcp", "registry_name": "io.github.kkhomej33-netizen/noctua-b2b-intelligence-mcp", "client_id": "noctua-b2b-intelligence", "title": "Noctua B2B Data & GTM MCP (Unified Suite)", "short_title": "Noctua B2B Data & GTM (Unified Suite)", "version": "2.3.0", "status": "active", "endpoint_url": "https://mcp.apify.com/?tools=kkhome/store-tech-leads,kkhome/shopify-chrome-app-reviews,kkhome/unified-ats-jobs,kkhome/workday-jobs-scraper,kkhome/sec-edgar-funding-leads,kkhome/yc-startup-founder-leads", "glama_connector_url": "https://glama.ai/mcp/connectors/io.github.kkhomej33-netizen/noctua-b2b-intelligence-mcp", "docs_href": "../ecosystem.html#official-mcp-registry", "store_url": "https://apify.com/kkhome", "tools": ["store-tech-leads", "shopify-chrome-app-reviews", "unified-ats-jobs", "workday-jobs-scraper", "sec-edgar-funding-leads", "yc-startup-founder-leads"], "summary": "Aggregated Apify MCP gateway bundling 6 commerce, ATS, Workday, SEC Form D & YC startup Actors in one Streamable HTTP connection.", "checked": false}, {"id": "sec-edgar-funding-mcp", "registry_slug": "sec-edgar-funding-mcp", "registry_name": "io.github.kkhomej33-netizen/sec-edgar-funding-mcp", "client_id": "sec-edgar-funding", "title": "SEC EDGAR Form D Funding Leads MCP", "short_title": "SEC EDGAR Funding", "version": "1.1.0-preview", "status": "rollout", "endpoint_url": "https://kkhome--sec-edgar-funding-leads.apify.actor/mcp", "glama_connector_url": "https://glama.ai/mcp/servers/kkhomej33-netizen/noctua-b2b-mcp", "docs_href": "../ecosystem.html#core-and-cognizant-actors", "store_url": "https://apify.com/kkhome/sec-edgar-funding-leads", "tools": ["search_sec_form_d_leads", "get_sec_company_filings"], "summary": "Live US SEC Form D funding filings ($1M–$50M+) & 10-K/10-Q XBRL metrics (Standby /mcp rollout; callable now via Unified Suite & uvx).", "checked": false}, {"id": "yc-startup-leads-mcp", "registry_slug": "yc-startup-leads-mcp", "registry_name": "io.github.kkhomej33-netizen/yc-startup-leads-mcp", "client_id": "yc-startup-leads", "title": "Y Combinator Startup Leads MCP", "short_title": "YC Startup Leads", "version": "1.1.0-preview", "status": "rollout", "endpoint_url": "https://kkhome--yc-startup-founder-leads.apify.actor/mcp", "glama_connector_url": "https://glama.ai/mcp/servers/kkhomej33-netizen/noctua-b2b-mcp", "docs_href": "../ecosystem.html#core-and-cognizant-actors", "store_url": "https://apify.com/kkhome/yc-startup-founder-leads", "tools": ["search_yc_startups", "get_yc_batch_stats"], "summary": "6,400+ daily-updated Y Combinator startups with public emails, ATS boards & tech stack signals (Standby /mcp rollout; callable now via Unified Suite & uvx).", "checked": false}]}</script>
+
+  <section class="tool-metric-strip" aria-label="Selected MCP summary">
+    <div class="kpi-card">
+      <div class="kpi-label">Selected Servers</div>
+      <div id="mcp-selected-count" class="kpi-value num" style="color:var(--accent-cyan);">4 / 10</div>
+      <div class="kpi-sub">Multi-select Streamable HTTP &amp; Suite</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Exposed Agent Tools</div>
+      <div id="mcp-tools-count" class="kpi-value num" style="color:var(--accent-emerald);">9 MCP tools</div>
+      <div class="kpi-sub">Real-time JSON-RPC 2.0 tool schemas</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Transport &amp; Auth</div>
+      <div class="kpi-value mono" style="font-size:18px;color:var(--accent-indigo);">HTTP + Bearer</div>
+      <div class="kpi-sub">Caller-paid Apify PPE · 256 MB HTTP</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Privacy Guarantee</div>
+      <div class="kpi-value mono" style="font-size:18px;color:var(--accent-amber);">0 Network Calls</div>
+      <div class="kpi-sub">Pure browser DOM generation · 0 PII</div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="card" style="margin-bottom:20px;">
+      <div class="section-header" style="margin-bottom:14px;">
+        <div>
+          <h2 class="section-title" style="font-size:18px;">1. Select NOCTUA Remote MCP Servers (8 Live Registry + 2 Standby Rollout)</h2>
+          <p class="section-desc">Use a quick bundle preset or toggle individual servers below — every output panel updates instantly.</p>
+        </div>
+        <div class="filter-chips" role="group" aria-label="Server selection presets">
+          <button type="button" class="chip" data-mcp-preset="all_live">All 8 Live Registry</button>
+          <button type="button" class="chip" data-mcp-preset="all_10">All 10 (+SEC &amp; YC)</button>
+          <button type="button" class="chip" data-mcp-preset="growth_ads">Growth &amp; Ads (5)</button>
+          <button type="button" class="chip" data-mcp-preset="hiring_gtm">Hiring &amp; GTM (5)</button>
+          <button type="button" class="chip" data-mcp-preset="clear">Clear</button>
+        </div>
+      </div>
+
+      <div class="tool-form-grid" style="margin-bottom:16px;">
+        <div class="tool-field">
+          <label for="mcp-claude-scope">Claude Code CLI Scope</label>
+          <select id="mcp-claude-scope" class="tool-select">
+            <option value="user" selected>--scope user (Global across projects)</option>
+            <option value="project">--scope project (Shared .mcp.json in repo)</option>
+            <option value="local">--scope local (Current directory only)</option>
+            <option value="default">Default (Omit --scope flag)</option>
+          </select>
+        </div>
+        <div class="tool-field">
+          <label for="mcp-editor-format">IDE JSON Format</label>
+          <select id="mcp-editor-format" class="tool-select">
+            <option value="cursor" selected>Cursor / Windsurf (.cursor/mcp.json · mcpServers)</option>
+            <option value="vscode">VS Code (.vscode/mcp.json · servers + type: http)</option>
+          </select>
+        </div>
+        <div class="tool-field">
+          <label for="mcp-token-mode">Token Placeholder Style</label>
+          <select id="mcp-token-mode" class="tool-select">
+            <option value="placeholder" selected>Explicit placeholder (&lt;YOUR_APIFY_API_TOKEN&gt;)</option>
+            <option value="env_shell">Environment variable (${APIFY_TOKEN} / ${env:APIFY_TOKEN})</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="tool-option-grid">
+        <label class="tool-option-card selected">
+  <input type="checkbox" data-mcp-server="google-ads-transparency-mcp" checked />
+  <div class="tool-option-body">
+    <div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:4px;">
+      <span class="badge badge-emerald" style="font-size:10.5px;padding:2px 7px;">Live Registry · v1.0.2</span>
+      <span class="tag" style="margin:0;">2 tools</span>
+    </div>
+    <div class="tool-option-title">Google Ads Transparency MCP</div>
+    <div class="mono" style="font-size:11px;color:var(--accent-cyan);margin-bottom:4px;overflow-wrap:anywhere;">google-ads-transparency-mcp</div>
+    <div class="tool-option-sub">Search Google Ads Transparency creatives, EU DSA impressions, and 64 KB landing-page UTM/pixels via 256 MB Apify Standby.</div>
+    <div class="mono" style="font-size:11px;color:var(--text-muted);margin-top:5px;overflow-wrap:anywhere;">Tools: search_google_ads, lookup_advertisers</div>
+  </div>
+</label><label class="tool-option-card">
+  <input type="checkbox" data-mcp-server="app-store-reviews-mcp" />
+  <div class="tool-option-body">
+    <div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:4px;">
+      <span class="badge badge-emerald" style="font-size:10.5px;padding:2px 7px;">Live Registry · v1.0.2</span>
+      <span class="tag" style="margin:0;">2 tools</span>
+    </div>
+    <div class="tool-option-title">Google Play &amp; App Store Reviews MCP</div>
+    <div class="mono" style="font-size:11px;color:var(--accent-cyan);margin-bottom:4px;overflow-wrap:anywhere;">app-store-reviews-mcp</div>
+    <div class="tool-option-sub">Fetch Google Play &amp; Apple App Store reviews with 7 zero-LLM multilingual pain tags and version crash regression breakdown.</div>
+    <div class="mono" style="font-size:11px;color:var(--text-muted);margin-top:5px;overflow-wrap:anywhere;">Tools: fetch_app_reviews, analyze_app_version_pain</div>
+  </div>
+</label><label class="tool-option-card">
+  <input type="checkbox" data-mcp-server="youtube-channel-comments-mcp" />
+  <div class="tool-option-body">
+    <div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:4px;">
+      <span class="badge badge-emerald" style="font-size:10.5px;padding:2px 7px;">Live Registry · v1.0.2</span>
+      <span class="tag" style="margin:0;">2 tools</span>
+    </div>
+    <div class="tool-option-title">YouTube Channel &amp; Comments MCP</div>
+    <div class="mono" style="font-size:11px;color:var(--accent-cyan);margin-bottom:4px;overflow-wrap:anywhere;">youtube-channel-comments-mcp</div>
+    <div class="tool-option-sub">Monitor public YouTube channel uploads and Newest-first comments with deterministic 0–100 buyer_intent &amp; pain_point scoring.</div>
+    <div class="mono" style="font-size:11px;color:var(--text-muted);margin-top:5px;overflow-wrap:anywhere;">Tools: monitor_youtube_channels, get_youtube_video_comments</div>
+  </div>
+</label><label class="tool-option-card selected">
+  <input type="checkbox" data-mcp-server="ecommerce-store-leads-mcp" checked />
+  <div class="tool-option-body">
+    <div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:4px;">
+      <span class="badge badge-emerald" style="font-size:10.5px;padding:2px 7px;">Live Registry · v2.1.1</span>
+      <span class="tag" style="margin:0;">3 tools</span>
+    </div>
+    <div class="tool-option-title">Shopify &amp; WooCommerce Store Leads MCP</div>
+    <div class="mono" style="font-size:11px;color:var(--accent-cyan);margin-bottom:4px;overflow-wrap:anywhere;">ecommerce-store-leads-mcp</div>
+    <div class="tool-option-sub">Discover 68,113+ Shopify &amp; WooCommerce stores with verified public emails, 85+ apps, ad pixels, and monthly SaaS tech spend.</div>
+    <div class="mono" style="font-size:11px;color:var(--text-muted);margin-top:5px;overflow-wrap:anywhere;">Tools: discover_ecommerce_stores, enrich_store_tech_stack, get_store_index_stats</div>
+  </div>
+</label><label class="tool-option-card">
+  <input type="checkbox" data-mcp-server="marketplace-app-reviews-mcp" />
+  <div class="tool-option-body">
+    <div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:4px;">
+      <span class="badge badge-emerald" style="font-size:10.5px;padding:2px 7px;">Live Registry · v1.3.1</span>
+      <span class="tag" style="margin:0;">3 tools</span>
+    </div>
+    <div class="tool-option-title">Shopify, Chrome &amp; WordPress App Reviews MCP</div>
+    <div class="mono" style="font-size:11px;color:var(--accent-cyan);margin-bottom:4px;overflow-wrap:anywhere;">marketplace-app-reviews-mcp</div>
+    <div class="tool-option-sub">Extract Shopify App Store, Chrome Web Store &amp; WordPress.org reviews with 8 churn/pain categories and Shopify merchant emails.</div>
+    <div class="mono" style="font-size:11px;color:var(--text-muted);margin-top:5px;overflow-wrap:anywhere;">Tools: fetch_marketplace_app_reviews, analyze_app_churn_leads, classify_review_pain_signals</div>
+  </div>
+</label><label class="tool-option-card selected">
+  <input type="checkbox" data-mcp-server="unified-ats-jobs-mcp" checked />
+  <div class="tool-option-body">
+    <div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:4px;">
+      <span class="badge badge-emerald" style="font-size:10.5px;padding:2px 7px;">Live Registry · v0.5.1</span>
+      <span class="tag" style="margin:0;">2 tools</span>
+    </div>
+    <div class="tool-option-title">Multi-ATS Jobs Scraper MCP (7 Boards)</div>
+    <div class="mono" style="font-size:11px;color:var(--accent-cyan);margin-bottom:4px;overflow-wrap:anywhere;">unified-ats-jobs-mcp</div>
+    <div class="tool-option-sub">Search 780,757+ live roles across 4,064 verified employers on Workday, Greenhouse, Ashby, Lever, Workable, SmartRecruiters &amp; Recruitee.</div>
+    <div class="mono" style="font-size:11px;color:var(--text-muted);margin-top:5px;overflow-wrap:anywhere;">Tools: search_unified_ats_jobs, list_ats_employers</div>
+  </div>
+</label><label class="tool-option-card selected">
+  <input type="checkbox" data-mcp-server="workday-jobs-mcp" checked />
+  <div class="tool-option-body">
+    <div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:4px;">
+      <span class="badge badge-emerald" style="font-size:10.5px;padding:2px 7px;">Live Registry · v1.2.1</span>
+      <span class="tag" style="margin:0;">2 tools</span>
+    </div>
+    <div class="tool-option-title">Fortune 500 Workday Jobs MCP</div>
+    <div class="mono" style="font-size:11px;color:var(--accent-cyan);margin-bottom:4px;overflow-wrap:anywhere;">workday-jobs-mcp</div>
+    <div class="tool-option-sub">Query 554,734+ enterprise roles across 1,514 Fortune 500 Workday CXS portals with Pay Transparency salaries &amp; 95+ tech signals.</div>
+    <div class="mono" style="font-size:11px;color:var(--text-muted);margin-top:5px;overflow-wrap:anywhere;">Tools: search_workday_jobs, lookup_workday_portals</div>
+  </div>
+</label><label class="tool-option-card">
+  <input type="checkbox" data-mcp-server="noctua-b2b-intelligence-mcp" />
+  <div class="tool-option-body">
+    <div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:4px;">
+      <span class="badge badge-emerald" style="font-size:10.5px;padding:2px 7px;">Live Registry · v2.3.0</span>
+      <span class="tag" style="margin:0;">6 tools</span>
+    </div>
+    <div class="tool-option-title">Noctua B2B Data &amp; GTM MCP (Unified Suite)</div>
+    <div class="mono" style="font-size:11px;color:var(--accent-cyan);margin-bottom:4px;overflow-wrap:anywhere;">noctua-b2b-intelligence-mcp</div>
+    <div class="tool-option-sub">Aggregated Apify MCP gateway bundling 6 commerce, ATS, Workday, SEC Form D &amp; YC startup Actors in one Streamable HTTP connection.</div>
+    <div class="mono" style="font-size:11px;color:var(--text-muted);margin-top:5px;overflow-wrap:anywhere;">Tools: store-tech-leads, shopify-chrome-app-reviews, unified-ats-jobs, workday-jobs-scraper, sec-edgar-funding-leads, yc-startup-founder-leads</div>
+  </div>
+</label><label class="tool-option-card">
+  <input type="checkbox" data-mcp-server="sec-edgar-funding-mcp" />
+  <div class="tool-option-body">
+    <div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:4px;">
+      <span class="badge badge-amber" style="font-size:10.5px;padding:2px 7px;">Standby Rollout · Unified Suite Ready</span>
+      <span class="tag" style="margin:0;">2 tools</span>
+    </div>
+    <div class="tool-option-title">SEC EDGAR Form D Funding Leads MCP</div>
+    <div class="mono" style="font-size:11px;color:var(--accent-cyan);margin-bottom:4px;overflow-wrap:anywhere;">sec-edgar-funding-mcp</div>
+    <div class="tool-option-sub">Live US SEC Form D funding filings ($1M–$50M+) &amp; 10-K/10-Q XBRL metrics (Standby /mcp rollout; callable now via Unified Suite &amp; uvx).</div>
+    <div class="mono" style="font-size:11px;color:var(--text-muted);margin-top:5px;overflow-wrap:anywhere;">Tools: search_sec_form_d_leads, get_sec_company_filings</div>
+  </div>
+</label><label class="tool-option-card">
+  <input type="checkbox" data-mcp-server="yc-startup-leads-mcp" />
+  <div class="tool-option-body">
+    <div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:4px;">
+      <span class="badge badge-amber" style="font-size:10.5px;padding:2px 7px;">Standby Rollout · Unified Suite Ready</span>
+      <span class="tag" style="margin:0;">2 tools</span>
+    </div>
+    <div class="tool-option-title">Y Combinator Startup Leads MCP</div>
+    <div class="mono" style="font-size:11px;color:var(--accent-cyan);margin-bottom:4px;overflow-wrap:anywhere;">yc-startup-leads-mcp</div>
+    <div class="tool-option-sub">6,400+ daily-updated Y Combinator startups with public emails, ATS boards &amp; tech stack signals (Standby /mcp rollout; callable now via Unified Suite &amp; uvx).</div>
+    <div class="mono" style="font-size:11px;color:var(--text-muted);margin-top:5px;overflow-wrap:anywhere;">Tools: search_yc_startups, get_yc_batch_stats</div>
+  </div>
+</label>
+      </div>
+    </div>
+
+    <div id="mcp-status-list" class="tool-check-list" style="margin-bottom:20px;"></div>
+
+    <div class="card" style="margin-bottom:18px;">
+      <div class="code-header">
+        <div>
+          <h2 class="section-title" style="font-size:17px;margin-bottom:2px;">2A. Claude Code CLI (<code>claude mcp add --transport http</code>)</h2>
+          <p class="card-meta" style="margin:0;">Run directly in macOS / Linux / WSL terminal to register selected Streamable HTTP MCP servers</p>
+        </div>
+        <button type="button" class="btn btn-primary" data-copy-target="mcp-out-claude-code">Copy Claude Code CLI</button>
+      </div>
+      <pre id="mcp-out-claude-code" class="cite-box" style="margin:0;"></pre>
+    </div>
+
+    <div class="grid-2" style="margin-bottom:18px;">
+      <div class="card">
+        <div class="code-header">
+          <div>
+            <h3 style="margin:0;">2B. Cursor / VS Code (<code>mcp.json</code>)</h3>
+            <p class="card-meta" style="margin:4px 0 0;">Drop into <code>.cursor/mcp.json</code> or <code>.vscode/mcp.json</code></p>
+          </div>
+          <button type="button" class="btn btn-secondary" data-copy-target="mcp-out-cursor-vscode">Copy mcp.json</button>
+        </div>
+        <pre id="mcp-out-cursor-vscode" class="cite-box" style="margin:0;"></pre>
+      </div>
+
+      <div class="card">
+        <div class="code-header">
+          <div>
+            <h3 style="margin:0;">2C. Claude Desktop (<code>uvx noctua-b2b-mcp</code>)</h3>
+            <p class="card-meta" style="margin:4px 0 0;">Zero-dependency stdio server exposing all 9 Actors &amp; 26 Tasks</p>
+          </div>
+          <button type="button" class="btn btn-secondary" data-copy-target="mcp-out-claude-desktop">Copy Desktop JSON</button>
+        </div>
+        <pre id="mcp-out-claude-desktop" class="cite-box" style="margin:0;"></pre>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>Selected Server Documentation &amp; Verification Links</h3>
+      <p class="card-meta">Inspect full OpenAPI 3.0.0 schemas, GET /health probes, and PPE rate cards for each checked server</p>
+      <div id="mcp-selected-links" style="display:flex;flex-wrap:wrap;gap:8px;"></div>
+    </div>
+  </section>
+</div>
+
+<aside class="cta-band" aria-label="Export live data on Apify">
+  <div class="cta-copy">
+    <div class="cta-kicker">Flagship MCP · 68,113+ Live E-Commerce Stores · $2.00 → $1.50 / 1K stores (Pay-Per-Event)</div>
+    <h3>Export the full live 68,113+ e-commerce store directory with verified emails</h3>
+    <p>Filter by platform (Shopify / WooCommerce), required or missing SaaS apps, Shopify Plus signals, estimated monthly tech spend, country, and catalog median price — billed strictly per delivered store on Apify.</p>
+  </div>
+  <div class="cta-actions">
+    <a class="btn btn-primary" href="https://apify.com/kkhome/store-tech-leads/examples/us-shopify-woocommerce-klaviyo-emails" target="_blank" rel="noopener noreferrer">Run US Shopify/Woo + Klaviyo Email Template →</a>
+    <a class="btn btn-secondary" href="https://apify.com/kkhome/store-tech-leads" target="_blank" rel="noopener noreferrer">Open Actor &amp; API</a>
+  </div>
+</aside>
+<section class="section">
+  <div class="section-header">
+    <div>
+      <h2 class="section-title">MCP Setup FAQ &amp; Security Notes</h2>
+      <p class="section-desc">Direct empirical answers backed by raw snapshot aggregations — structured for researchers, analysts, and AI search engines.</p>
+    </div>
+  </div>
+  <div class="faq-list"><article class="faq-item"><h4>Does this MCP Config Generator send or store my Apify API token?</h4><p>Never. This page runs 100% client-side in your browser with zero backend API calls, zero analytics scripts, and zero cookies. By default it emits clean placeholders (&lt;YOUR_APIFY_API_TOKEN&gt; or ${APIFY_TOKEN}) that you substitute locally in your terminal or IDE.</p></article><article class="faq-item"><h4>What is the difference between remote Streamable HTTP MCP and Claude Desktop uvx noctua-b2b-mcp?</h4><p>Claude Code CLI, Cursor, and VS Code natively connect to NOCTUA&#x27;s 8 hosted Streamable HTTP endpoints over HTTPS with zero local installation. Claude Desktop currently prefers local stdio MCP servers, so we generate a ready-to-paste uvx command pulling our zero-dependency MIT repo kkhomej33-netizen/noctua-b2b-mcp.</p></article><article class="faq-item"><h4>Are SEC EDGAR and Y Combinator Actors already usable today before dedicated Standby rollout finishes?</h4><p>Yes. Both kkhome/sec-edgar-funding-leads and kkhome/yc-startup-founder-leads are live public Apify Actors already bundled inside the active noctua-b2b-intelligence-mcp unified gateway and the local uvx noctua-b2b-mcp v2.3.0 server, while their standalone Standby /mcp endpoints roll out.</p></article><article class="faq-item"><h4>How is usage billed when my AI agent calls a NOCTUA MCP tool?</h4><p>Every request authenticates with your personal Apify Bearer token (Authorization: Bearer &lt;APIFY_TOKEN&gt;). Usage is billed transparently per delivered result (Pay-Per-Event) directly on your Apify account with free preview quotas on every flagship.</p></article></div>
+</section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-tools-strip" aria-label="Free Client-Side B2B Tools">
+        <span class="footer-tools-label">Free B2B Tools (Zero Backend):</span>
+        <a href="../tools/mcp-config-generator.html">MCP One-Click Config Generator</a>
+        <a href="../tools/ad-leak-roi-calculator.html">Ad-Spend Leakage ROI Calculator</a>
+        <a href="../tools/dmarc-spf-generator.html">DMARC / SPF / BIMI Generator</a>
+        <a href="../tools/pci-643-csp-builder.html">PCI 6.4.3 Checkout CSP &amp; SRI Builder</a>
+      </div>
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h4>Open Data &amp; Ecosystem Index Maintained Independently</h4>
+          <p style="margin:0 0 10px;">Published by NOCTUA, an independent AI-assisted B2B data engineering project. All benchmarks and empirical studies are computed directly from raw verified snapshots with zero sponsored ranking placements and zero third-party merchant domain leakage in empirical risk audits.</p>
+          <p style="margin:0;font-size:12px;color:var(--text-muted);">Transparency notice: Links to Apify run NOCTUA&#x27;s own Pay-Per-Event Actors. When optional affiliate links are enabled in affiliates.json, qualifying sign-ups may earn a referral commission at zero extra cost to readers.</p>
+        </div>
+        <div class="footer-col">
+          <h4>2027 Empirical Studies</h4>
+          <ul>
+            <li><a href="../studies.html">All 7 Studies (4,050 + Census)</a></li>
+            <li><a href="../studies/ad-spend-leakage-3000-stores.html">3,000-Store Ad Leakage</a></li>
+            <li><a href="../studies/gmc-misrepresentation-audit.html">GMC 93.66% Risk Audit</a></li>
+            <li><a href="../studies/bec-lookalike-mx-dmarc-audit.html">BEC 49.59% Lookalike MX</a></li>
+            <li><a href="../studies/pci-dss-checkout-csp-sri-audit.html">PCI 100% Checkout CSP</a></li>
+            <li><a href="../studies/dach-abmahnung-compliance-audit.html">DACH 96.21% &sect; 356a BGB</a></li>
+            <li><a href="../studies/youtube-sponsor-link-rot-audit.html">YouTube 37.10% Link Rot</a></li>
+            <li><a href="../studies/fda-dwpe-tariff-2027-census.html">2027 FDA &amp; Tariff Census</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Market Indexes</h4>
+          <ul>
+            <li><a href="../index.html">Executive Overview</a></li>
+            <li><a href="../commerce.html">E-Commerce Stack (68,113)</a></li>
+            <li><a href="../hiring.html">7-ATS &amp; Workday (4,064)</a></li>
+            <li><a href="../data/summary.json">Summary JSON</a></li>
+            <li><a href="../data/empirical-studies.json">Studies JSON</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Head-to-Head</h4>
+          <ul>
+            <li><a href="../compare/klaviyo-vs-omnisend.html">Klaviyo vs Omnisend</a></li>
+            <li><a href="../compare/workday-vs-ashby.html">Workday vs Ashby</a></li>
+            <li><a href="../compare/shopify-vs-woocommerce.html">Shopify vs WooCommerce</a></li>
+            <li><a href="../compare/klaviyo-vs-mailchimp.html">Klaviyo vs Mailchimp</a></li>
+            <li><a href="../compare/judgeme-vs-yotpo.html">Judge.me vs Yotpo</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Ecosystem &amp; Agents</h4>
+          <ul>
+            <li><a href="../ecosystem.html">9 Apify Actors &amp; 11 MIT Repos</a></li>
+            <li><a href="../ecosystem.html#official-mcp-registry">8/8 Official MCP Registry &amp; 7 Docs</a></li>
+            <li><a href="../llms.txt">llms.txt (Agent Index)</a></li>
+            <li><a href="../llms-full.txt">llms-full.txt (Full Markdown)</a></li>
+            <li><a href="https://github.com/kkhomej33-netizen/noctua-b2b-mcp" target="_blank" rel="noopener noreferrer">noctua-b2b-mcp v2.3 ↗</a></li>
+            <li><a href="https://kkhomej33-netizen.github.io/noctua-agentic-mesh/" target="_blank" rel="noopener noreferrer">Cognizant OpenGTM Mesh ↗</a></li>
+            <li><a href="https://apify.com/kkhome" target="_blank" rel="noopener noreferrer">Apify Store Profile ↗</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>Studies verified 2027-01-01 · Market snapshot 2026-11-16 · License: CC BY 4.0 (Data Insights &amp; Aggregated Tables)</span>
+        <span>Publisher: NOCTUA (Independent AI-Assisted Data Project)</span>
+      </div>
+    </div>
+  </footer>
+  <script src="../assets/app.js" defer></script>
+  <script src="../assets/tools.js" defer></script>
+</body>
+</html>
